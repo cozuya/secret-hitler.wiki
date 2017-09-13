@@ -1,7 +1,9 @@
-![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
-***
+# ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
+
 **[Secret Hitler Site](https://www.secrethitler.io/)**
+
 **[Discord](https://discord.gg/wCfXkMd)**
+
 **[Bug Report](https://docs.google.com/forms/d/e/1FAIpQLSf_pq4xipbxyb8s84eGaazK0itPZmdKSTvMAH9eIHj2hyz0BQ/viewform?c=0&w=1)**
 - *Feel free to report issues here on [GitHub](https://github.com/cozuya/secret-hitler/issues) as well!*
 
