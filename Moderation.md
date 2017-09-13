@@ -4,14 +4,14 @@
 
 **Absolutely no tolerance for:**
 
-* Racism/sexism/homophobia/spamming/harassment/hate speech/antisemitism (or other religions but calling that one out for obvious reasons)/cheating/multi-accounting aka multi-windowing.  We want these people banned right away - if someone who needs to be banned is playing in a game, please be nice and wait until that game is done.  If you don't have time for that, please *at least* inform the game through observer chat.
+* Racism/sexism/homophobia/spamming/harassment/hate speech/antisemitism (or other religions but calling that one out for obvious reasons)/cheating/multi-accounting aka multi-windowing.  We want these people banned right away - if someone who needs to be banned is playing in a game, please be nice and wait until that game is done.  If you do not have time for that, please *at least* inform the game through observer chat.
 
 * Player uploaded cardbacks should be safe for work, contain no nazi imagery whatsoever, and not look like part of the game to fool people.
 
 **Moderator discretion:**
 
-* Bad manners: afking, throwing games, tilt, chat abuse, etc. Case by case basis here especially if they're a rainbow player (which they *hopefully* won't be).
-* Tongue in cheek WWII references in user names and game names.  Lets face it its a game about (lizard) nazis, a memey user name like "HutlerDidNothingWrong" is probably OK if they don't push it.  4chan will be here regardless.
+* Bad manners: afking, throwing games, tilt, chat abuse, etc. Case by case basis here especially if they are a rainbow player (which they *hopefully* will not be).
+* Tongue in cheek WWII references in user names and game names.  Lets face it its a game about (lizard) nazis, a memey user name like "HutlerDidNothingWrong" is probably OK if they do not push it.  4chan will be here regardless.
 
 [Blacklisted word fragments list](https://github.com/cozuya/secret-hitler/blob/master/iso/blacklistwords.js) - let me know if you can think of obvious ones that need to be added here.  Patterns that match any of these cannot be used for usernames or game names.
 
@@ -29,13 +29,13 @@ Basically, just enforce the terms of use found on /about.
 
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
 
-A page in the main section that has a list of all logged in players.  Players that have an IP that match another logged in player are in yellow with the IP next to them, if you see those, please take a look at what they're doing and respond appropriately, if they're in different games it is probably fine.  There is a checkbox next to each player. 
+A page in the main section that has a list of all logged in players.  Players that have an IP that match another logged in player are in yellow with the IP next to them, if you see those, please take a look at what they are doing and respond appropriately, if they are in different games it is probably fine.  There is a checkbox next to each player. 
 
 Below that list is an input field for Moderators to type in a player name.
 
 At the bottom of the page are the following primary buttons:
 
-**Ban player** - Effectively, this will just scramble their password in the database and then send the "redirect browser to /observe" event to their client, if they are logged in, logging them out.  Whether or not you want to inform them in gen or game chat I don't really care, its 2017 people know what they're doing.  
+**Ban player** - Effectively, this will just scramble their password in the database and then send the "redirect browser to /observe" event to their client, if they are logged in, logging them out.  Whether or not you want to inform them in gen or game chat I do not really care, its 2017 people know what they are doing.  
 
 **Comment without action** - Use this to add info to the mod log.
 
@@ -87,4 +87,4 @@ IP bans should be used *sparingly*, in cases of users making multiple new accoun
 
 In certain situations one can understand that if the offense happens a second time then, a ban is in place. So take it case by case, as long as they receive the first warning.
 
-However there are special situations that should be banned right away (as long as they aren't in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.
+However there are special situations that should be banned right away (as long as they are not in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.
