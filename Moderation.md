@@ -76,7 +76,7 @@ Then see for yourself (whether in game or through screen shots) if the claims ap
 
 Then make sure you have the users attention and inform them that their behavior is bannable and that they need to shape up
 
-Then make note of this both on the Discord's private moderation chat (https://discord.gg/FXDxP2m) and in the mod log on site
+Then make note of this both on the [Discord's private moderation chat](https://discord.gg/FXDxP2m) and in the mod log on site
 
 If this is a second offense give stern warning and make second note 
 
