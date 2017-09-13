@@ -2,59 +2,58 @@
 
 **To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)**
 
-Absolutely no tolerance for:
+**Absolutely no tolerance for:**
 
-* Racism/sexism/homophobia/spamming/harassment/hate speech/antisemitism (or other religions but calling that one out for obvious reasons)/cheating/multi-accounting aka multi-windowing.  I want these people banned right away - if someone who needs to be banned is playing in a game, it'd be nice to wait until that game is done.  If you don't have time for that, please at least inform the game through observer chat.
+* Racism/sexism/homophobia/spamming/harassment/hate speech/antisemitism (or other religions but calling that one out for obvious reasons)/cheating/multi-accounting aka multi-windowing.  We want these people banned right away - if someone who needs to be banned is playing in a game, please be nice and wait until that game is done.  If you don't have time for that, please *at least* inform the game through observer chat.
 
 * Player uploaded cardbacks should be safe for work, contain no nazi imagery whatsoever, and not look like part of the game to fool people.
 
-Moderator discretion:
+**Moderator discretion:**
 
-* Bad manners: afking, throwing games, tilt, chat abuse, etc. Case by case basis here especially if they're rainbow (which they probably won't be).
+* Bad manners: afking, throwing games, tilt, chat abuse, etc. Case by case basis here especially if they're a rainbow player (which they *hopefully* won't be).
 * Tongue in cheek WWII references in user names and game names.  Lets face it its a game about (lizard) nazis, a memey user name like "HutlerDidNothingWrong" is probably OK if they don't push it.  4chan will be here regardless.
 
 [Blacklisted word fragments list](https://github.com/cozuya/secret-hitler/blob/master/iso/blacklistwords.js) - let me know if you can think of obvious ones that need to be added here.  Patterns that match any of these cannot be used for usernames or game names.
 
-Moderator guidelines:
+**Moderator guidelines:**
 
-I would prefer moderators play with the "show right sidebar in game" setting on so they can keep an eye on gen chat but not a huge deal since you'll see it after games are done.
+We would prefer moderators play with the "Show Right Sidebar in Game" setting on so they can keep an eye on general chat but not a huge deal since you will see it after games are done.
 
-I want moderators to be subscribed to the bug/feedback report (I'll need your email address for this) and get emails when I get them and try and deal with it if you are available.  Right now I'm getting ~2-5 per day.  I would also like mods to have a github account and subscribe to this thread (and probably the entire repo) for updates.
+We want Moderators to be subscribed to the bug/feedback report (We will need your email address for this) and get emails when we get them and try and deal with it if you are available.  We would also like mods to have a GitHub account and subscribe to the entire repository for updates.
 
-I'd like all moderators to be ambassadors for the game and to behave respectfully at all times towards players new and old, other mods, and even people who need to be banned.
+We would like all Moderators to be ambassadors for the game and to behave respectfully at all times towards players new and old, other moderators, and even people who need to be banned.
 
-Basically just enforce the terms of use found on /about.
+Basically, just enforce the terms of use found on /about.
 
 ## Current moderator panel UI details:
 
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
 
+A page in the main section that has a list of all logged in players.  Players that have an IP that match another logged in player are in yellow with the IP next to them, if you see those, please take a look at what they're doing and respond appropriately, if they're in different games it is probably fine.  There is a checkbox next to each player. 
 
-A page in the main section that has a list of all logged in players.  Players that have an IP that match another logged in player are in yellow with the IP next to them, if you see those, please take a look at what they're doing and respond appropriately, if they're in different games its probably fine.  There's a checkbox next to each player. 
-
-Below that list is an input field for moderators to type in a player name.
+Below that list is an input field for Moderators to type in a player name.
 
 At the bottom of the page are the following primary buttons:
 
-Ban player - effectively this will just scramble their password in the database and then send the "redirect browser to /observe" event to their client, if they're logged in, logging them out.  Whether or not you want to inform them in gen or game chat I don't really care, its 2017 people know what they're doing.  
+**Ban player** - Effectively, this will just scramble their password in the database and then send the "redirect browser to /observe" event to their client, if they are logged in, logging them out.  Whether or not you want to inform them in gen or game chat I don't really care, its 2017 people know what they're doing.  
 
-Comment without action - use this to add info to the mod log.
+**Comment without action** - Use this to add info to the mod log.
 
-Delete user - only use this to help restore someone who was banned and either that was a mistake or by consensus will be given another chance. 
+**Delete user** - Only use this to help restore someone who was banned and either that was a mistake or by consensus will be given another chance. 
 
-Set wins/losses - instead of a comment, put a number to set a players stats.   Please do not misuse this for fun.  Too much.
+**Set wins/losses** - Instead of a comment, put a number to set a players stats.   *Please do not misuse this for fun*.  Too much.
 
-Set R (rainbow) wins/losses - same with setting a user's wins/losses except this will set their rainbow games wins/losses
+**Set R (rainbow) wins/losses** - Same with setting a user's wins/losses except this will set their rainbow games' wins/losses.
 
-Timeout - This IP bans a player for 18 hours without applying a normal ban which scrambles the password
+**Timeout** - This IP bans a player for 18 hours without applying a normal ban which scrambles the password allowing for a softer punishment.
 
-Delete player cardback and log them out - use this for mildly inappropriate cardbacks.
+**Delete player cardback and log them out** - Use this for mildly inappropriate cardbacks.
 
-Ban & IP ban player for 18 hours - does the ban action and then adds that player's IP to a list that is checked against whenever a player attempts to log in or make a new account.  This should only be used in extreme circumstances like serial griefing/trolling.
+**Ban & IP ban player for 18 hour**s - Does the ban action and then adds that player's IP to a list that is checked against whenever a player attempts to log in or make a new account.  *This should only be used in extreme circumstances like serial griefing/trolling.*
 
-Ban & IP ban player for 1 week - only admins can make this action, if you feel this is necessary contact the admins.
+**Ban & IP ban player for 1 week** - Only admins can make this action, if you feel this is necessary contact the admins.
 
-There is an input field so that mods can explain why they took this action that is logged, as well as who did it, and which action it was. On submit of any of these buttons the component refreshes and the checkboxes clear. 
+There is an input field so that Moderators can explain why they took this action that is logged, as well as who did it, and which action it was. Upon pressing submit with any of these buttons, the component refreshes and the checkboxes clear. 
 
 In the upper left corner is a link to broadcast a message to all users (all games and generalchat).  Use this if there is a troll attack i.e. "please be careful when joining games with 0/0 players as we are having some trolls that we are attempting to deal with" or something like that.  Admins will be using this for patch/downtime alerts as well.
 
@@ -64,28 +63,28 @@ Mods will have a blue user name with a red "(M)" after their name in userlist (a
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
 
 
-There is a yellow chat bubble button in the upper right corner.  If a player has made a report in a game, and no mods have clicked on the chat bubble, it will be glowing for all mods, even if they weren't logged in.  After a mod has clicked on it sending them to the reports page, it will no longer glow until a new report is made.
+There is a yellow chat bubble button in the upper right corner.  If a player has made a report in a game, and no Moderators have clicked on the chat bubble, it will be glowing for all mods, even if they were not logged in.  After a Moderator has clicked on it, sending them to the reports page, it will no longer glow until a new report is made.
 
 Clicking on the yellow chat bubble brings them to the reports panel detailing all reports made.
 
 ## Current Ban Procedure
 
-Here is the agreed upon banning procedure
+**Here is the agreed upon banning procedure**
 
-When you become aware of an issue of a user first go to the mod log and search (use F3 key) their name to see if they have done something before
+When you become aware of an issue of a user first go to the Moderation Log and search (using F3 key) their name to see if they have done something before.
 
-Then see for yourself (whether in game or through screen shots) if the claims appear to be true
+See for yourself (whether in game or through screen shots) if the claims appear to be true.
 
-Then make sure you have the users attention and inform them that their behavior is bannable and that they need to shape up
+Make sure you have the users attention and inform them that their behavior is bannable and that they need to shape up.
 
-Then make note of this both on the [Discord's private moderation chat](https://discord.gg/FXDxP2m) and in the mod log on site
+Make note of this both on the [Discord's private moderation chat](https://discord.gg/FXDxP2m) and in the Moderation Log on the site.
 
-If this is a second offense give stern warning and make second note 
+If this is a second offense give a stern warning and make second note.
 
-If third time use the normal ban ONLY
+If third time use the normal ban *ONLY*.
 
-IP bans should be used sparingly, in cases of users making multiple new accounts and spamming with them or any situation which makes sense for the user to not be allowed back on for 18 hours.
+IP bans should be used *sparingly*, in cases of users making multiple new accounts and spamming with them, or any situation which makes sense for the user to not be allowed back on for 18 hours.
 
-In certain situations one can understand that if the offense happens a second time then, a ban is in place, so take it case by case, as long as they receive the first warning.
+In certain situations one can understand that if the offense happens a second time then, a ban is in place. So take it case by case, as long as they receive the first warning.
 
 However there are special situations that should be banned right away (as long as they aren't in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.
