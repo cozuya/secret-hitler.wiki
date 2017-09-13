@@ -1,6 +1,43 @@
 ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
 ***
-#**Can you find and stop the Secret Hitler?**
+# **Can you find and stop the Secret Hitler?**
 
 Welcome to The Secret Hitler GitHub page!
+
+*Go ahead and fork us and give us a star!*
+
+**Current Version:** *0.7.5 "shadow" released 9-10-2017*
+
+### Changelog
+
+***Over 50,000 games have been played!***
+
+**New feature: game notes**
+
+Click on the note icon next to the lock button to pop out a new component you can take notes on, scratchpad style. You can drag and drop this to any location. Not currently resizable as that's a bit tough.
+
+**New feature: sticky chat v2**
+
+Now, when chat is scrolled from the bottom, the lock is automatically set, meaning it will no longer "jump" every time someone chats something new. Conversely the lock is unset when you scroll back to the bottom. Hopefully this will go better than last time which was bugged for many players/browsers/zoom levels I believe.
+
+**Other items**
+
+New [polls](https://www.secrethitler.io/polls) have been added, please use them.
+
+The terms of use has been updated - TOR users are no longer permitted. If you have a legitimate reason to use TOR, contact a moderator.
+
+Per the polls result, fascist players can no longer shoot hitler.
+
+The home page now shows how many players are online.
+
+Swastika symbols can no longer be used for game names..
+
+Player profiles now include cardbacks.
+
+Games now show the name and player count.
+
+Some more attempts to fix sorting bugs have been implemented.
+
+The link to [discord](https://discord.gg/wCfXkMd) on the default screen & homepage has been fixed.
+
