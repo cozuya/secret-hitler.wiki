@@ -9,7 +9,7 @@ Welcome to The Secret Hitler GitHub page!
 
 **Current Version:** *0.7.5 "shadow" released 9-10-2017*
 
-### Changelog
+## Changelog
 
 ***Over 50,000 games have been played!***
 
