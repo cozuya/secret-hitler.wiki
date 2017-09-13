@@ -1,6 +1,6 @@
 # Moderation guidelines (living document) v12 9/11/2017:
 
----Absolutely no tolerance for:
+Absolutely no tolerance for:
 
 * Racism/sexism/homophobia/spamming/harassment/hate speech/antisemitism (or other religions but calling that one out for obvious reasons)/cheating/multi-accounting aka multi-windowing.  I want these people banned right away - if someone who needs to be banned is playing in a game, it'd be nice to wait until that game is done.  If you don't have time for that, please at least inform the game through observer chat.
 
