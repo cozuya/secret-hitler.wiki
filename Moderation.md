@@ -86,6 +86,7 @@ IP bans should be used sparingly, in cases of users making multiple new accounts
 
 In certain situations one can understand that if the offense happens a second time then, a ban is in place, so take it case by case, as long as they receive the first warning.
 
-However there are special situations that should be banned right away (as long as they aren't in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.
+However there are special situations that should be banned right away (as long as they aren't in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.  
+
 
 **To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)**
