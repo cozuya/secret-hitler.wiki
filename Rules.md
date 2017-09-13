@@ -28,10 +28,12 @@ Players on the Fascist team win if either:
 
 ## SET UP
 
+The 11 Fascist Policy tiles and the 6 Liberal Policy tiles are shuffled into a single Policy deck.
+
+Each player will receive a Secret Role card. The table below determines the correct distribution of roles.
+
 ![Player Number Table](https://cdn.discordapp.com/attachments/342005757400842242/357623364149575692/Screenshot_2017-09-13_16.26.05.png)
 
-The 11 Fascist Policy tiles and the 6 Liberal Policy tiles are shuffled into a single Policy deck.
-Each player will receive a Secret Role card. The table below determines the correct distribution of roles.
 
 ### WHY ARE THERE SECRET ROLE AND PARTY MEMBERSHIP CARDS?
 
