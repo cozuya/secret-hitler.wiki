@@ -1,1 +1,1 @@
-Welcome to the secret-hitler wiki!
+Welcome to The Secret Hitler GitHub page!
