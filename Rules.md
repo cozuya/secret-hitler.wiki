@@ -35,7 +35,7 @@ Each player will receive a Secret Role card. The table below determines the corr
 ![Player Number Table](https://cdn.discordapp.com/attachments/342005757400842242/357623364149575692/Screenshot_2017-09-13_16.26.05.png)
 
 
-*### WHY ARE THERE SECRET ROLE AND PARTY MEMBERSHIP CARDS?
+### *WHY ARE THERE SECRET ROLE AND PARTY MEMBERSHIP CARDS?
 
 Secret Hitler features an investigation mechanic that allows some players to find out what team other players are on, and this mechanic only works if Hitler’s special role is not revealed. To prevent that from happening, every player has both a Secret Role card and a Party membership card. Hitler’s Party Membership card shows a Fascist party loyalty, but gives no hint about a special role. Liberals who uncover Fascists must work out for themselves whether they’ve found an ordinary Fascist or their leader.*
  
@@ -58,7 +58,7 @@ The Presidential Candidate chooses a Chancellor Candidate by selecting any other
 
 The last elected President and Chancellor are "term-limited", and ineligible to be nominated as Chancellor Candidate.
 
-***ON ELIGIBILITY:**
+* **ON ELIGIBILITY:**
 - Term limits apply to the President and Chancellor who were last elected, not to the last pair nominated.
 - Term limits only affect nominations to the Chancellorship; anyone can be President, even someone who was just Chancellor.
 - If there are only five players left in the game, only the last elected Chancellor is ineligible to be Chancellor Candidate; the last President may be nominated.
