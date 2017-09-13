@@ -1,5 +1,7 @@
 # Moderation guidelines (living document) v12 9/11/2017:
 
+**To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)**
+
 Absolutely no tolerance for:
 
 * Racism/sexism/homophobia/spamming/harassment/hate speech/antisemitism (or other religions but calling that one out for obvious reasons)/cheating/multi-accounting aka multi-windowing.  I want these people banned right away - if someone who needs to be banned is playing in a game, it'd be nice to wait until that game is done.  If you don't have time for that, please at least inform the game through observer chat.
@@ -86,7 +88,4 @@ IP bans should be used sparingly, in cases of users making multiple new accounts
 
 In certain situations one can understand that if the offense happens a second time then, a ban is in place, so take it case by case, as long as they receive the first warning.
 
-However there are special situations that should be banned right away (as long as they aren't in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.  
-
-
-**To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)**
+However there are special situations that should be banned right away (as long as they aren't in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.
