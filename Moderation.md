@@ -112,5 +112,5 @@ List of current Moderators:
 - Ophxlia
 - safi
 - snake69sus
-- stine (Admin)
+- Stine (Admin)
 - wizzy
