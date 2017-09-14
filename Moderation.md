@@ -6,6 +6,8 @@
 
 **To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)**
 
+>[List of current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#list-of-current-moderators)
+
 **Absolutely no tolerance for:**
 
 * Racism/sexism/homophobia/spamming/harassment/hate speech/antisemitism (or other religions but calling that one out for obvious reasons)/cheating/multi-accounting aka multi-windowing.  We want these people banned right away - if someone who needs to be banned is playing in a game, please be nice and wait until that game is done.  If you do not have time for that, please *at least* inform the game through observer chat.
