@@ -14,14 +14,14 @@
 
 * Player uploaded cardbacks should be safe for work, contain no nazi imagery whatsoever, and not look like part of the game to fool people.
 
-**Moderator discretion:**
+### **Moderator discretion:**
 
 * Bad manners: afking, throwing games, tilt, chat abuse, etc. Case by case basis here especially if they are a rainbow player (which they *hopefully* will not be).
 * Tongue in cheek WWII references in user names and game names.  Lets face it its a game about (lizard) nazis, a memey user name like "HutlerDidNothingWrong" is probably OK if they do not push it.  4chan will be here regardless.
 
 [Blacklisted word fragments list](https://github.com/cozuya/secret-hitler/blob/master/iso/blacklistwords.js) - let me know if you can think of obvious ones that need to be added here.  Patterns that match any of these cannot be used for usernames or game names.
 
-**Moderator guidelines:**
+### **Moderator guidelines:**
 
 We would prefer moderators play with the "Show Right Sidebar in Game" setting on so they can keep an eye on general chat but not a huge deal since you will see it after games are done.
 
@@ -93,7 +93,7 @@ IP bans should be used *sparingly*, in cases of users making multiple new accoun
 
 In certain situations one can understand that if the offense happens a second time then, a ban is in place. So take it case by case, as long as they receive the first warning.
 
-However there are special situations that should be banned right away (as long as they are not in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.  
+However there are special situations that should be banned right away (as long as they are not in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the ["Absolute No Tolerance For"](https://github.com/cozuya/secret-hitler/wiki/Moderation#absolutely-no-tolerance-for) section.  
 
 ***
 ### List of current Moderators:
