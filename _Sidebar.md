@@ -1,5 +1,7 @@
 # ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
+# Pages
+
 **[Home](https://github.com/cozuya/secret-hitler/wiki)**
 
 **[Moderator](https://github.com/cozuya/secret-hitler/wiki/Moderation)**
