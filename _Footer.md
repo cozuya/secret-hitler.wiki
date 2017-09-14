@@ -1,0 +1,1 @@
+![footer](https://cdn.discordapp.com/attachments/306209668374593536/357685592940740619/QULB7732.JPG)
