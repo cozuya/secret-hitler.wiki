@@ -124,4 +124,72 @@ Mods can now delete users, set wins and losses, and delete cardbacks. Also they 
 
 - The "chat a blank line" bug was fixed.
 - Observer count was removed as it never worked right anyways.
-- Moderators can chat in observer chat in private games.
+- Moderators can chat in observer chat in private games.  
+
+***
+
+> *Version 0.6.6 "tuotuc" released 8-2-2017*
+
+**Small patch to fix a bug that could be used to crash the server thanks to player veggiemanz who now has a shiny orange name. Also these things:**
+
+- Shuffling of the deck when its less than 3 should now happen before any election, as per the rules. This will prevent the "nein all" problem when there's few policies left.
+- As you probably saw, there is a notice on the sign in/sign up modals to use Chrome or Firefox for the best experience.
+- Fascists who investigate Hitler will not have Hitler's name change to fascist color.
+-Hid the card back section on settings as that is work in progress.
+-Gamelist sort should be better and no longer bounce around as much.
+-Confetti should no longer prevent the winners from being able to type in chat while its raining down.
+-A fix to chancellor discards not showing up in replays.  
+
+***
+
+> *Version 0.6.0 "noise" released 6-12-2017*
+
+**New feature: Player profiles**
+
+Click on a player in the lobby/player list to get detailed information about games they've played. You can access your own stats that way, or through the game settings screen ("gear" icon in upper right corner).
+
+A big change to the back end, and will allow for some more interesting features (like game replays) and analysis in the future.
+
+This is an epoch event, meaning that only games from here on out will be seen in your profile.
+
+**New feature: notification for patch notes**
+
+As you've probably seen, the lizard image in the middle will glow until you click it, showing this changelog.
+
+Both features courtesy of contributor jbasrai.
+
+*Please welcome new moderators Jazz and Max.*  
+
+***
+
+> *Version 0.5.0 "glow" released 6-10-2017*
+
+**New feature: Player moderation**
+
+Some players have volunteered to be moderators. They are empowered to have the ability to ban non-rainbow players for griefing and trolling, and to check for cheating. Hopefully this (and some more advanced powers from admins) will be a permanent solution to problems that may come up. Moderators will have a red (M) next to their names.
+
+**Other updates:**
+
+- A fix to the rainbow game icon on the gamelist only being there for games that haven't started yet.
+- A fix (finally) to dead players being able to chat by leaving the game and coming back.
+- A 3 second delay has been implemented between the enactment of a policy by the chancellor, and the ability for the government to make a claim (for non-experienced games only). This should change game play a lot I think..
+- Various tooltips have been added to some items and will continue to be addded in the future.
+- A fix to rainbow losses also adding to normal losses, but not the other way around. I'll see if there's a way to credit those.
+- Contribution by player sethe: a fix to the (relatively rare) problem of the election tracker not working right with vetos and neins.
+
+Up next: player profiles. This is just about ready to go and will be released within the next 2 days.  
+
+***
+
+> *Version 0.4.0 "chestnut" released 6-5-2017*
+**New feature: Rainbow games.**
+
+While creating a game, players with more than 50 completed games ("rainbow players") will now be able to create games that only other rainbow players can be seated in. These games have a special symbol in the sidebar.
+
+![gamelist rainbow](https://cdn.discordapp.com/attachments/342005757400842242/358021948716089344/gamelist-rainbow.png)
+
+In the lobby, a new icon appears showing what game style you are filter and sorting the userlist by. Click it to switch 
+between "regular" and "rainbow". Effectively, rainbow players get to "start over" in an optional hard mode with a 0-0 score.
+For rainbow games, your wins and losses are in a different tier, that does not affect your regular game winrate or player color. "Rainbow rewards" may come in at some point.
+
+Also in this release, the karma system has been temporarily disabled due to griefers exploiting it. The next major feature is player moderation, where I will be enlisting some of our regular players to help out in getting rid of griefers and trolls. This isn't all that hard and will be coming soon, and hopefully guarantee a better playing experience for everyone. Please check the GitHub issue if you are interested in helping out.
