@@ -8,5 +8,4 @@
 - *Feel free to report issues here on [GitHub](https://github.com/cozuya/secret-hitler/issues) as well!*  
 
 # 
-
 ![footer](https://cdn.discordapp.com/attachments/306209668374593536/357686424918818816/XBFN5404.JPG)
