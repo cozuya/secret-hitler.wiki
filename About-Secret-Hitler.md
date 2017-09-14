@@ -2,7 +2,7 @@
 
 ***
 
-# About Secret Hitler
+# [About Secret Hitler](https://www.secrethitler.io/about)
 
 Application designed and developed from the original board game by [Chris Ozols](http://www.twolongos.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Use [this webform](https://docs.google.com/forms/d/e/1FAIpQLSf_pq4xipbxyb8s84eGaazK0itPZmdKSTvMAH9eIHj2hyz0BQ/viewform?c=0&w=1) or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
 
