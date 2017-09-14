@@ -7,9 +7,9 @@
 
 *Go ahead and fork us and give us a star!*
 
->**Current Version:** *0.7.5 "shadow" released 9-10-2017*
-
 ## Changelog
+
+>**Current Version:** *0.7.5 "shadow" released 9-10-2017*
 
 ### ***Over 50,000 games have been played!***
 
