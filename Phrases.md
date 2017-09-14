@@ -12,10 +12,10 @@
 
 ## Policy Powers
 
-:pps_inv:**INVESTIGATION** - The president *investigates* a player's party.
+![IN](https://cdn.discordapp.com/attachments/342005757400842242/357949191529562112/image.jpg)**INVESTIGATION** - The president *investigates* a player's party.
 
-:pps_peek:**POLICY PEEK** - The president *examines* the top three policy cards.
+![PP](https://cdn.discordapp.com/attachments/342005757400842242/357949161511059457/image.jpg)**POLICY PEEK** - The president *examines* the top three policy cards.
 
-:pps_se:**PRESIDENTIAL SUCCESSION (SE)** - The president picks the *next* presidential candidate.
+![SE](https://cdn.discordapp.com/attachments/342005757400842242/357949146994311178/image.jpg)**PRESIDENTIAL SUCCESSION (SE)** - The president picks the *next* presidential candidate.
 
-:pps_execute:**EXECUTION** - The president *must* kill a player
+![EX](https://cdn.discordapp.com/attachments/342005757400842242/357949179760345090/image.jpg)**EXECUTION** - The president *must* kill a player
