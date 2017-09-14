@@ -6,7 +6,7 @@
 
 **To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)**
 
->[List of current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#list-of-current-moderators)
+> - [List of current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#list-of-current-moderators)
 
 ### **Absolutely no tolerance for:**
 
@@ -30,6 +30,14 @@ We want Moderators to be subscribed to the bug/feedback report (We will need you
 We would like all Moderators to be ambassadors for the game and to behave respectfully at all times towards players new and old, other moderators, and even people who need to be banned.
 
 Basically, just enforce the terms of use found on [The About page.](https://www.secrethitler.io/about)
+
+> ### Terms of Use *(general)*
+> 
+>Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the game chat or screenshotting/uploading your role. No TOR users - if you have a legitimate issue where you need to use TOR, contact the Moderators. No homophobic/racist/sexist/Nazi/hate speech/anti-Semitic stuff. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
+> 
+> ### Terms of Use *(player uploaded cardbacks)*
+> 
+>Everything in the general terms of use, plus: no pornography or anything nsfw, no Nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is...)
 
 ## Current moderator panel UI details:
 
