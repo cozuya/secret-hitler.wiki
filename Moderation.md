@@ -94,7 +94,7 @@ In certain situations one can understand that if the offense happens a second ti
 However there are special situations that should be banned right away (as long as they are not in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the "Absolute No Tolerance For" section.  
 
 ***
-List of current Moderators:
+### List of current Moderators:
 
 - cayseron
 - cbell
