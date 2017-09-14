@@ -1,5 +1,17 @@
 # ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
+**[Home](https://github.com/cozuya/secret-hitler/wiki)**
+
+**[Moderator](https://github.com/cozuya/secret-hitler/wiki/Moderation)**
+
+**[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
+
+**[Strategy Notes](https://github.com/cozuya/secret-hitler/wiki/Strategy-Notes)**
+
+***
+
+**Useful Links:**
+
 **>[Secret Hitler Site](https://www.secrethitler.io/)**
 
 **>[Discord](https://discord.gg/wCfXkMd)**
