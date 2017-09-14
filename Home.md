@@ -7,6 +7,8 @@
 
 *Go ahead and fork us and give us a star!*
 
+![banner](https://cdn.discordapp.com/attachments/342005757400842242/357750392970412033/shio.jpg)
+
 ## Changelog
 
 >**Current Version:** *0.7.5 "shadow" released 9-10-2017*
