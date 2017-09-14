@@ -12,6 +12,8 @@
 
 **[About Secret Hitler](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
 
+**[Phrases](https://github.com/cozuya/secret-hitler/wiki/Phrases)**
+
 ***
 
 **Useful Links:**
