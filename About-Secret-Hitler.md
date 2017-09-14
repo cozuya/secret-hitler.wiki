@@ -14,7 +14,7 @@ React, Redux, Sass, SemanticUI, jQuery, SocketIO.
 
 NodeJS v6, Express, Pug, Passport, Mongodb with Mongoose, SocketIO.
 
-###Build
+### Build
 
 Gulp, Browserify, Babel (front end).
 
