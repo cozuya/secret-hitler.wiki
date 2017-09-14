@@ -43,3 +43,23 @@ Now, when chat is scrolled from the bottom, the lock is automatically set, meani
 
 - The link to [discord](https://discord.gg/wCfXkMd) on the default screen & homepage has been fixed.
 
+> *Version 0.7.4 "grey2" released 9-2-2017*
+
+**New feature: [polls page](https://www.secrethitler.io/polls).**
+
+I'd like to start getting more feedback from the community so will start adding polls and see how it goes.
+
+**New feature: player reports now also get sent to a new discord channel. Internet is magic.**
+
+**New feature: sticky chat**
+
+Now, when chat is scrolled from the bottom, the lock is automatically set, meaning it will no longer "jump" every time someone chats something new. Conversely the lock is unset when you scroll back to the bottom.
+
+**Other items**
+
+- Experienced mode is now correctly changed to speed mode in the games list.
+- Mod notes now show players.
+- Players can no longer chat blank lines by hitting space.
+- Banned players will have their general chats instantly deleted.
+- Note that the way this app works on the dev side has changed slightly, if you are playing along at home please check the [README](https://github.com/cozuya/secret-hitler#secret-hitler). You'll also need to do npm i this patch.
+
