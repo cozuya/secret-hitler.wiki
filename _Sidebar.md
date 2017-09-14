@@ -18,6 +18,8 @@
 
 **>[Discord](https://discord.gg/wCfXkMd)**
 
+**>[Polls](https://www.secrethitler.io/polls)**
+
 **>[Bug Report](https://docs.google.com/forms/d/e/1FAIpQLSf_pq4xipbxyb8s84eGaazK0itPZmdKSTvMAH9eIHj2hyz0BQ/viewform?c=0&w=1)**
 - *Feel free to report issues here on [GitHub](https://github.com/cozuya/secret-hitler/issues) as well!*  
 
