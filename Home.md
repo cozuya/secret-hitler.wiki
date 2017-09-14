@@ -41,7 +41,9 @@ Now, when chat is scrolled from the bottom, the lock is automatically set, meani
 
 - Some more attempts to fix sorting bugs have been implemented.
 
-- The link to [discord](https://discord.gg/wCfXkMd) on the default screen & homepage has been fixed.
+- The link to [discord](https://discord.gg/wCfXkMd) on the default screen & homepage has been fixed.  
+
+***
 
 > *Version 0.7.4 "grey2" released 9-2-2017*
 
@@ -61,5 +63,6 @@ Now, when chat is scrolled from the bottom, the lock is automatically set, meani
 - Mod notes now show players.
 - Players can no longer chat blank lines by hitting space.
 - Banned players will have their general chats instantly deleted.
-- Note that the way this app works on the dev side has changed slightly, if you are playing along at home please check the [README](https://github.com/cozuya/secret-hitler#secret-hitler). You'll also need to do npm i this patch.
+- Note that the way this app works on the dev side has changed slightly, if you are playing along at home please check the [README](https://github.com/cozuya/secret-hitler#secret-hitler). You'll also need to do npm i this patch.  
 
+***
