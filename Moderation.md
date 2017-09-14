@@ -29,7 +29,7 @@ We want Moderators to be subscribed to the bug/feedback report (We will need you
 
 We would like all Moderators to be ambassadors for the game and to behave respectfully at all times towards players new and old, other moderators, and even people who need to be banned.
 
-Basically, just enforce the terms of use found on [The About page.](https://www.secrethitler.io/about)
+Basically, just enforce the terms of use found on [The About page.](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)
 
 > ### Terms of Use *(general)*
 > 
