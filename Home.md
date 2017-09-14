@@ -66,3 +66,62 @@ Now, when chat is scrolled from the bottom, the lock is automatically set, meani
 - Note that the way this app works on the dev side has changed slightly, if you are playing along at home please check the [README](https://github.com/cozuya/secret-hitler#secret-hitler). You'll also need to do npm i this patch.  
 
 ***
+> *Version 0.7.3 "grey" released 9-1-2017*
+
+**New feature: player reports**
+Double click a player's name in game (not card) to bring up an input field to alert moderators of bad behavior. Moderators now see a new icon that shows player reports and will respond when available.
+
+**Feature: stats page**
+The [stats page](https://secrethitler.io/stats) has been (mostly) restored, still needs a little work (undefined/not a number).
+
+**Other items:**
+
+- Bug fix: a long standing bug preventing moderators from properly banning users who are not in game has been fixed.
+- Bug fix: the italic font is no longer semibold.
+
+***Over 400 players have cardbacks! Wow!***  
+
+***
+
+> *Version 0.7.2 "black3" released 8-10-2017*
+
+- New game setting: disable player cardbacks. For those who find them distracting.
+- New game setting: application width slider. Prefer the old (or custom) width of the application? Move this slider as desired.
+- Bug fix: winning players can now click leave game as before. Sorry about that!
+
+*New mods: snake69sus & Ecoturtle*  
+
+***
+
+> *Version 0.7.1 "black2" released 8-10-2017*
+
+- Players that have a custom cardback now correctly shows the red X when dead.
+- General chat width is now working correctly.  
+
+***
+
+> *Version 0.7.0 "black" released 8-7-2017*
+
+**New feature: player uploaded custom cardbacks!**
+
+In the settings view (cog icon in upper right), players now have the option to upload a new cardback that will be shown in-game. The details are:
+
+- Image uploaded must be 70px by 95px, or it will not look right. Do not trust the previewer - it will crunch to fit the box, the game itself won't do that.
+- Rainbow players only.
+- For today only, you can upload an image every 30 seconds. Then it will be limited to once upload an image once per 18 hours. Be careful before hitting save.
+- Only png, jpg, and jpeg are permitted. Must be below 40kb.
+- No NSFW images, nazi anything, or images from the site itself to be tricky. The terms of service page has been updated.
+
+**New feature: better support for large width monitors.**
+
+The application is no longer fixed width, and will stretch to fit the entire screen. Chat boxes will take up the remaining space. I recommend turning "show right sidebar in game" on.
+
+**New feature: enhanced moderator actions**
+
+Mods can now delete users, set wins and losses, and delete cardbacks. Also they can now type in player names to affect offline players. Lets hope they're not fascists.
+
+**Other stuff:**
+
+- The "chat a blank line" bug was fixed.
+- Observer count was removed as it never worked right anyways.
+- Moderators can chat in observer chat in private games.
