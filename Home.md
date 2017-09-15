@@ -9,9 +9,21 @@
 
 ![banner](https://cdn.discordapp.com/attachments/342005757400842242/357750392970412033/shio.jpg)
 
-## Changelog
+## Changelog  
 
->**Current Version:** *0.7.5 "shadow" released 9-10-2017*
+> **Current Version** *Version 0.7.7 "shadow2" released 9-14-2017*
+
+- Terms of use have been updated - if you're playing a public game, you must converse in a language everyone understands.
+- Fix to gamenotes being cleared/deleted every time its dismissed. It will now persist until you leave the site/reload.
+- Gamechat text for the veto policy power has been clarified/expanded for the president & chancellor.
+- More attempted fixes to sort issues in general.
+- The minimum width of this application has been lowered by 30px, meaning it will fit on a laptop like a macbook better without small horizontal scrolling.
+- Some crash fixes attempted.
+- Players can only make one account per day per IP.
+
+***
+
+> *0.7.5 "shadow" released 9-10-2017*
 
 ### ***Over 50,000 games have been played!***
 
