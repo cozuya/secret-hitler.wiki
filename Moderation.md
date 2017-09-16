@@ -2,7 +2,7 @@
 
 ***
 
-# Moderation guidelines (living document) v12 9/11/2017:
+# Moderation Guidelines (living document) v13 9/14/2017:
 
 ***To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)***
 
