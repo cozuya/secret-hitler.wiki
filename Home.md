@@ -25,7 +25,7 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> **Current Version** *Version 0.7.7 "shadow2" released 9-14-2017*
+### > **Current Version** *Version 0.7.7 "shadow2" released 9-14-2017*
 
 - Terms of use have been updated - if you're playing a public game, you must converse in a language everyone understands.
 - Fix to gamenotes being cleared/deleted every time its dismissed. It will now persist until you leave the site/reload.
@@ -37,7 +37,7 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ***
 
-> *0.7.5 "shadow" released 9-10-2017*
+### > *0.7.5 "shadow" released 9-10-2017*
 
 ### ***Over 50,000 games have been played!***
 
@@ -71,7 +71,7 @@ Now, when chat is scrolled from the bottom, the lock is automatically set, meani
 
 ***
 
-> *Version 0.7.4 "grey2" released 9-2-2017*
+### > *Version 0.7.4 "grey2" released 9-2-2017*
 
 **New feature: [polls page](https://www.secrethitler.io/polls).**
 
@@ -92,7 +92,7 @@ Now, when chat is scrolled from the bottom, the lock is automatically set, meani
 - Note that the way this app works on the dev side has changed slightly, if you are playing along at home please check the [README](https://github.com/cozuya/secret-hitler#secret-hitler). You'll also need to do npm i this patch.  
 
 ***
-> *Version 0.7.3 "grey" released 9-1-2017*
+### > *Version 0.7.3 "grey" released 9-1-2017*
 
 **New feature: player reports**
 Double click a player's name in game (not card) to bring up an input field to alert moderators of bad behavior. Moderators now see a new icon that shows player reports and will respond when available.
@@ -109,7 +109,7 @@ The [stats page](https://secrethitler.io/stats) has been (mostly) restored, stil
 
 ***
 
-> *Version 0.7.2 "black3" released 8-10-2017*
+### > *Version 0.7.2 "black3" released 8-10-2017*
 
 - New game setting: disable player cardbacks. For those who find them distracting.
 - New game setting: application width slider. Prefer the old (or custom) width of the application? Move this slider as desired.
@@ -119,14 +119,14 @@ The [stats page](https://secrethitler.io/stats) has been (mostly) restored, stil
 
 ***
 
-> *Version 0.7.1 "black2" released 8-10-2017*
+### > *Version 0.7.1 "black2" released 8-10-2017*
 
 - Players that have a custom cardback now correctly shows the red X when dead.
 - General chat width is now working correctly.  
 
 ***
 
-> *Version 0.7.0 "black" released 8-7-2017*
+### > *Version 0.7.0 "black" released 8-7-2017*
 
 **New feature: player uploaded custom cardbacks!**
 
@@ -154,7 +154,7 @@ Mods can now delete users, set wins and losses, and delete cardbacks. Also they 
 
 ***
 
-> *Version 0.6.6 "tuotuc" released 8-2-2017*
+### > *Version 0.6.6 "tuotuc" released 8-2-2017*
 
 **Small patch to fix a bug that could be used to crash the server thanks to player veggiemanz who now has a shiny orange name. Also these things:**
 
@@ -168,7 +168,7 @@ Mods can now delete users, set wins and losses, and delete cardbacks. Also they 
 
 ***
 
-> *Version 0.6.0 "noise" released 6-12-2017*
+### > *Version 0.6.0 "noise" released 6-12-2017*
 
 **New feature: Player profiles**
 
@@ -188,7 +188,7 @@ Both features courtesy of contributor jbasrai.
 
 ***
 
-> *Version 0.5.0 "glow" released 6-10-2017*
+### > *Version 0.5.0 "glow" released 6-10-2017*
 
 **New feature: Player moderation**
 
@@ -207,7 +207,7 @@ Up next: player profiles. This is just about ready to go and will be released wi
 
 ***
 
-> *Version 0.4.0 "chestnut" released 6-5-2017*
+### > *Version 0.4.0 "chestnut" released 6-5-2017*
 **New feature: Rainbow games.**
 
 While creating a game, players with more than 50 completed games ("rainbow players") will now be able to create games that only other rainbow players can be seated in. These games have a special symbol in the sidebar.
