@@ -108,20 +108,20 @@ However there are special situations that should be banned right away (as long a
 ### List of current Moderators:
 
 - cayseron
-- cbell
-- coz (Admin)
-- DFinn
+- cbell (Editor)
+- coz (Administrator)
+- DFinn (Editor)
 - Ecoturtle
-- Faaiz1999
+- Faaiz1999 (Editor)
 - Idrissa
 - jazz
 - Knownall
 - maki2
-- Max
+- Max (Editor)
 - MilkMan
 - morewhales
 - Ophxlia
 - safi
 - snake69sus
-- Stine (Admin)
+- Stine (Administrator)
 - wizzy
