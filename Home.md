@@ -15,13 +15,13 @@
 
 **Lobby and player color info:**
 
-Players in the lobby, general chat, and game chat are grey/white until they reach 50 games played. These are known as "rainbow players" ![rainbowicon](https://cdn.discordapp.com/attachments/342005757400842242/359438502712049674/rainbow.png) and have access to play in special rainbow player only games.
+Players in the lobby, general chat, and game chat are **grey/white** until they reach 50 games played. These are known as ***"rainbow players"*** ![rainbowicon](https://cdn.discordapp.com/attachments/342005757400842242/359438502712049674/rainbow.png) and have access to play in special rainbow player only games.
 
-After that, if they have less than 52% win rate, their player color varies between light green and dark green, depending on how many games played they have.
+After that, if they have less than 52% win rate, their player color varies between **light green** and **dark green**, depending on how many games played they have.
 
-Additionally, if a player has at least 50 games played and a win rate of 52% or higher, their player color ranges from light purple to dark purple depending on how high it is. The highest tier is 70%.
+Additionally, if a player has at least 50 games played *and* a win rate of 52% or higher, their player color ranges from **light purple** to **dark purple** depending on how high it is. The highest tier is 70%.
 
-Also admins, red, are always on top; mods are blue with a red (M) and also appear at the top, and contributors get a special orange color as well!
+Also, Administrators have a **red** color and are always on top; Editors, placed under Administrators, have an **aqua** color with a red (E); and Moderators, placed under Editors, have a **blue** color with a red (M). Contributors get a special **orange** color as well!
 
 ## Changelog  
 
