@@ -4,6 +4,8 @@
 
 **[Home](https://github.com/cozuya/secret-hitler/wiki)**
 
+**[Read Me Page](https://github.com/cozuya/secret-hitler/wiki/Read-Me)
+
 **[Moderator](https://github.com/cozuya/secret-hitler/wiki/Moderation)**
 
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
