@@ -28,8 +28,7 @@
 
 **>[Polls](https://www.secrethitler.io/polls)**
 
-**>[Bug Report](https://docs.google.com/forms/d/e/1FAIpQLSf_pq4xipbxyb8s84eGaazK0itPZmdKSTvMAH9eIHj2hyz0BQ/viewform?c=0&w=1)**
-- *Feel free to [report issues here](https://github.com/cozuya/secret-hitler/issues) on **GitHub** as well!*  
+**>[Bug Report](https://github.com/cozuya/secret-hitler/issues)**  
 
 **>Contact us: *secrethitlerio@gmail.com***
 
