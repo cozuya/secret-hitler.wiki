@@ -30,7 +30,21 @@
 
 **>[Bug Report](https://github.com/cozuya/secret-hitler/issues)**  
 
-**>Contact us: *secrethitlerio@gmail.com***
+**>Contact us: *secrethitlerio@gmail.com***  
+
+***
+![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458543092367371/Poster_3.gif)  
+***  
+![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458543449145344/Poster_1.jpg)  
+***
+![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458543763718174/Poster_6.png)  
+***
+![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458543440625675/Poster_2.png)  
+***
+![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458544027697152/Poster_5.png)  
+***
+![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458548775649290/Poster_4.gif)  
+***
 
 # 
-![footer](https://cdn.discordapp.com/attachments/306209668374593536/357686424918818816/XBFN5404.JPG)
+![footer](https://cdn.discordapp.com/attachments/306209668374593536/357686424918818816/XBFN5404.JPG) 
