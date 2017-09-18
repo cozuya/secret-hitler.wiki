@@ -15,7 +15,7 @@
 
 **Lobby and player color info:**
 
-Players in the lobby, general chat, and game chat are grey/white until they reach 50 games played. These are known as "rainbow players"![rainbowicon](https://cdn.discordapp.com/attachments/342005757400842242/359438502712049674/rainbow.png) and have access to play in special rainbow player only games.
+Players in the lobby, general chat, and game chat are grey/white until they reach 50 games played. These are known as "rainbow players" ![rainbowicon](https://cdn.discordapp.com/attachments/342005757400842242/359438502712049674/rainbow.png) and have access to play in special rainbow player only games.
 
 After that, if they have less than 52% win rate, their player color varies between light green and dark green, depending on how many games played they have.
 
