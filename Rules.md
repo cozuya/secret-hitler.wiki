@@ -4,15 +4,21 @@
 
 # [The Rules of Secret Hitler](https://www.secrethitler.io/rules)
 
+![What is SH](https://cdn.discordapp.com/attachments/342005757400842242/359492558457667594/1887705b84384a2763bf42e148e4e72d_original1.png)
+
 *The year is 1932. The place is pre-WWII Germany. In Secret Hitler, players are German politicians attempting to hold a fragile Liberal government together and stem the rising tide of Fascism. Watch out though—there are secret Fascists among you, and one player is Secret Hitler.*
 
 ## OVERVIEW
+
+![the rules](https://imgur.com/a/zA4Tu)
 
 At the beginning of the game, each player is secretly assigned to one of three roles: **Liberal, Fascist, or Hitler.** The Liberals have a majority, but they don’t know for sure who anyone is; Fascists must resort to secrecy and sabotage to accomplish their goals. Hitler plays for the Fascist team, and the Fascists know Hitler’s identity from the outset, but Hitler doesn’t know the Fascists and must work to figure them out.
 
 **The Liberals win by enacting five Liberal Policies or killing Hitler. The Fascists win by enacting six Fascist Policies, or if Hitler is elected Chancellor after three Fascist Policies have been enacted.**
 
 Whenever a Fascist Policy is enacted, the government becomes more powerful, and the President is granted a single-use power which must be used before the next round can begin. It doesn’t matter what team the President is on; in fact, even Liberal players might be tempted to enact a Fascist Policy to gain new powers.
+
+![PPS](https://cdn.discordapp.com/attachments/342005757400842242/359492910716157963/73725430ab516d42d6955d991d6da354_original1.png)
 
 ## OBJECT
 
@@ -27,6 +33,8 @@ Players on the Fascist team win if either:
 - Hitler is elected Chancellor any time after the third Fascist Policy has been enacted.
 
 ## SET UP
+
+![Policies](https://cdn.discordapp.com/attachments/342005757400842242/359490369043300352/gif_card_shuffle.gif)
 
 The 11 Fascist Policy tiles and the 6 Liberal Policy tiles are shuffled into a single Policy deck.
 
@@ -84,6 +92,8 @@ If three or more Fascist Policies have been enacted already:
 If the new Chancellor is Hitler, the game is over and the Fascists win. Otherwise, other players know for sure the Chancellor is not Hitler.
 
 ### LEGISLATIVE SESSION
+
+
 
 During the Legislative Session, the President and Chancellor work together to enact a new Policy in secret. The President draws the top three tiles from the Policy deck, looks at them in secret, and discards one tile face down into the Discard pile. The remaining two tiles go to the Chancellor, who looks in secret, discards one Policy tile face down, and enacts the remaining Policy by placing the tile face up on the corresponding track.
 
