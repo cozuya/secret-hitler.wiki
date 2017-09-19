@@ -10,8 +10,6 @@
 
 ## OVERVIEW
 
-![the rules](https://imgur.com/a/zA4Tu)
-
 At the beginning of the game, each player is secretly assigned to one of three roles: **Liberal, Fascist, or Hitler.** The Liberals have a majority, but they don’t know for sure who anyone is; Fascists must resort to secrecy and sabotage to accomplish their goals. Hitler plays for the Fascist team, and the Fascists know Hitler’s identity from the outset, but Hitler doesn’t know the Fascists and must work to figure them out.
 
 **The Liberals win by enacting five Liberal Policies or killing Hitler. The Fascists win by enacting six Fascist Policies, or if Hitler is elected Chancellor after three Fascist Policies have been enacted.**
@@ -33,8 +31,6 @@ Players on the Fascist team win if either:
 - Hitler is elected Chancellor any time after the third Fascist Policy has been enacted.
 
 ## SET UP
-
-![Policies](https://cdn.discordapp.com/attachments/342005757400842242/359490369043300352/gif_card_shuffle.gif)
 
 The 11 Fascist Policy tiles and the 6 Liberal Policy tiles are shuffled into a single Policy deck.
 
