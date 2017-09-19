@@ -45,4 +45,6 @@
 ***
 ![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458548775649290/Poster_4.gif)  
 ***
+![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359534961952555009/Poster_7.png)  
+***
 ![Footer](https://cdn.discordapp.com/attachments/326820032116162561/359528294015827971/Footer.jpeg)
