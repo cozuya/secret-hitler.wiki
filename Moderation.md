@@ -118,7 +118,8 @@ However there are special situations that should be banned right away (as long a
 - Knownall
 - maki2
 - Max (Editor)
-- MilkMan
+- Milkman
+- Moranki
 - morewhales
 - Ophxlia
 - safi
