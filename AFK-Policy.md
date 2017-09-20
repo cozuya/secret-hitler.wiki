@@ -1,4 +1,6 @@
+![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
+***
 # AFK Policy for Secret Hitler
 
 ## General Rule
@@ -13,7 +15,7 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 - ... (Following the pattern of adding 5)
 
 
->  ***Serial akf'ers  (more than 3 instances in a short span of time (1.5 days)) still risk being banned!
+>  ***Serial akf'ers  (more than 3 instances in a short span of time (1.5 days)) still risk being banned!***
 
 ***Note:*** your case will be inspected and we will determine if you are actually 'afk' (up to AEM's discretion)
 
