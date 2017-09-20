@@ -14,10 +14,9 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 - 15
 - ... (Following the pattern of adding 5)
 
+**Serial akf'ers  (more than 3 instances in a short span of time (1.5 days)) still risk being banned!**
 
->  ***Serial akf'ers  (more than 3 instances in a short span of time (1.5 days)) still risk being banned!***
-
-***Note:*** your case will be inspected and we will determine if you are actually 'afk' (up to AEM's discretion)
+> ***Note:*** *your case will be inspected and we will determine if you are actually 'afk' (up to AEM's discretion)*
 
 ## FAQS
 
