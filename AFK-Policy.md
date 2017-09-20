@@ -3,7 +3,7 @@
 ***
 # AFK Policy for Secret Hitler
 
-*AFK'ers ruin games and are no fun to deal with! This is the plan to combat the issue and nuisance of AFK'ers* 
+*People who go AFK (away from keyboard) for too long ruin games and are no fun to deal with! This is the plan to combat the issue and nuisance of AFK'ers* 
 
 ## General Rule
 
