@@ -3,6 +3,8 @@
 ***
 # AFK Policy for Secret Hitler
 
+*AFK'ers ruin games and are no fun to deal with! This is the plan to combat the issue and nuisance of AFK'ers* 
+
 ## General Rule
 
 If Administrators, Editors, and/or Moderators (here on out referred to as 'we' or 'AEM' [pronounced aim]) see you (the player) are afk in a game we will begin adding losses onto your score in the following manner:
