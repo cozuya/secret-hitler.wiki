@@ -33,6 +33,8 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
 ### TL;DR:
 
-**Don't go AFK...**
+     Don't go AFK...  
+
+***
 
 
