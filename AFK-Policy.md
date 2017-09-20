@@ -21,7 +21,7 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
 > ***Note:*** *your case will be inspected and we will determine if you are actually "afk" (up to AEM's discretion)*
 
-## FAQS
+## FAQs
 
 - "What if I am only afk for a bit?"
   -  If you are afk for longer than 3 minutes, it is considered an offense
