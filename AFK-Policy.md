@@ -5,18 +5,18 @@
 
 ## General Rule
 
-If Administrators, Editors, and/or Moderators (here on out referred to as 'we' or 'AEM') see you (the player) are afk in a game we will begin adding losses onto your score in the following manner:
+If Administrators, Editors, and/or Moderators (here on out referred to as 'we' or 'AEM' [pronounced aim]) see you (the player) are afk in a game we will begin adding losses onto your score in the following manner:
 
-- First time: O
-- Second time: 1
-- Third time: 5 
-- 10
-- 15
-- ... (Following the pattern of adding 5)
+- First time: +O
+- Second time: +1
+- Third time: +5 
+- +10
+- +15
+- +... (Following the pattern of adding 5)
 
-**Serial akf'ers  (more than 3 instances in a short span of time (1.5 days)) still risk being banned!**
+**Serial akf'ers  (more than 3 instances in a short span of time ~ 1.5 days) still risk being banned!**
 
-> ***Note:*** *your case will be inspected and we will determine if you are actually 'afk' (up to AEM's discretion)*
+> ***Note:*** *your case will be inspected and we will determine if you are actually "afk" (up to AEM's discretion)*
 
 ## FAQS
 
