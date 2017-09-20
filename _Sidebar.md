@@ -10,6 +10,8 @@
 
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
 
+**[AFK Policy](https://github.com/cozuya/secret-hitler/wiki/AFK-Policy)**
+
 **[Strategy Notes](https://github.com/cozuya/secret-hitler/wiki/Strategy-Notes)**
 
 **[About Secret Hitler](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
