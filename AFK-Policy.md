@@ -14,7 +14,8 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 - Third time: +5 
 - +10
 - +15
-- +... (Following the pattern of adding 5)
+- +*x* 
+  -  (where *x* = previous number + 5)
 
 **Serial akf'ers  (more than 3 instances in a short span of time ~ 1.5 days) still risk being banned!**
 
