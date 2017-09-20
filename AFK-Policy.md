@@ -32,7 +32,21 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 - "I was afk and believe I received punishment unfairly! Who do I talk to?"
   -  Please, contact an AEM right away, we are on your side but still have to deal out punishment fairly to all players.  Be respectful and understanding to the AEM member you are dealing with (all final cases can be appealed to an Editor, but after that, no more arguing your point)
 
-### 
-     TL;DR: Don't go AFK...  
+## AEM Notes
+
+- Copy user's ign (in game name) and head over to the Moderation Log
+- Hit 'F3' key and paste
+- Look for the latest instance of "AFK - ___ "
+- Add the next number to their losses and make separate comment saying "AFK - (*insert number of losses you gave*)"
+###
+     Ex:
+         |  Mod  |      Date      | Action |    User     |      IP       |    Comment   |
+         |  coz  |  x/x/x  xx:xx  |        |    DFinn    | xx.xxx.xxx.xx |   AFK - 10   |
+
+  -  If player isn't online (so you are unable to add losses at the time), make another, separate comment from "AFK - ___ " and say something along the lines of "Please add *x* losses to user *x* when they are next online"  
+
+***
+
+> **TL;DR: Don't go AFK...**  
 
 ***
