@@ -51,16 +51,16 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
 The following are issues that must be implemented before this can officially role out:
 
-- *Access to Player Profiles even when they are not Online*
+- *Access to Player Profiles even when they are not Online* :o:
   -  https://github.com/cozuya/secret-hitler/issues/249
 
-- *Allow Linking to Discord Account*
+- *Allow Linking to Discord Account* :o:
   -  https://github.com/cozuya/secret-hitler/issues/248
 
-- *Ability for AEM to add Specific Number of Wins/Losses*
+- *Ability for AEM to add Specific Number of Wins/Losses* :o:
   -  https://github.com/cozuya/secret-hitler/issues/238
 
-- *Remake Game Ability (To Finish Game Early)*
+- *Remake Game Ability (To Finish Game Early)* :o:
   -  https://github.com/cozuya/secret-hitler/issues/229
 
 ***
