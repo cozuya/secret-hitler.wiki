@@ -10,7 +10,7 @@
 
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
 
-**WIP - [AFK Policy](https://github.com/cozuya/secret-hitler/wiki/WIP-AFK-Policy)**
+**WIP - [AFK Policy](https://github.com/cozuya/secret-hitler/wiki/AFK-Policy)**
 
 **[Strategy Notes](https://github.com/cozuya/secret-hitler/wiki/Strategy-Notes)**
 
