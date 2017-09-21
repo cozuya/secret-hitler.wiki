@@ -47,6 +47,22 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
   -  If player isn't online (so you are unable to add losses at the time), make another, separate comment from "AFK - ___ " and say something along the lines of "Please add *x* losses to user *x* when they are next online"  
 
+## Issues to be Implemented
+
+The following are issues that must be implemented before this can officially role out:
+
+- *Access to Player Profiles even when they are not Online*
+  -  https://github.com/cozuya/secret-hitler/issues/249
+
+- *Allow Linking to Discord Account*
+  -  https://github.com/cozuya/secret-hitler/issues/248
+
+- *Ability for AEM to add Specific Number of Wins/Losses*
+  -  https://github.com/cozuya/secret-hitler/issues/238
+
+- *Remake Game Ability (To Finish Game Early)*
+  -  https://github.com/cozuya/secret-hitler/issues/229
+
 ***
 
 > **TL;DR: Don't go AFK...**  
