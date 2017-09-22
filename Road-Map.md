@@ -1,0 +1,84 @@
+
+
+# Road Map
+
+### version 0.1 released 11/11/2016 (alpha)
+
+- all known game breaking bugs eliminated
+
+
+### version 0.2
+
+- fix/address issues found in alpha
+
+- implement automated claims system
+
+
+### version 0.3
+
+- implement stats page and graphs
+
+
+### version 0.4
+
+- implement karma system
+
+- implement rainbow games
+
+
+### version 0.5
+
+- implement moderation system
+
+
+### version 0.6
+
+- implement in-game player stats ***jbasrai***
+
+- implement replays ***jbasrai***
+
+- upgrade dependencies
+
+
+
+### version 0.7
+
+- player uploaded cardbacks
+
+- wide screen support/options
+
+- player report feature
+
+- polls page
+
+- gamenotes feature
+
+- sticky scroll feature
+
+
+
+### near future:
+
+- (#205) player notes
+
+- (#195) disable players from making more than one account per day per IP
+
+- (#189) allow players to change votes on government
+
+
+
+### farther future:
+
+- (#204) gamenotes enhancements
+
+- (#184) tournament mode - still need to decide on requirements for this
+
+- (#198) game creator should have extra powers - kick/pause timer/etc
+
+
+
+### version 1.0
+
+- convert to webpack/create-react-app for builds - will resolve safari problems
+
+- all desired features in all bugs fixed
