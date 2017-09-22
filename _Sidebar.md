@@ -14,7 +14,7 @@
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
   -  Rules for how to play.
 
-**WIP - [AFK Policy](https://github.com/cozuya/secret-hitler/wiki/AFK-Policy)**
+**[AFK Policy](https://github.com/cozuya/secret-hitler/wiki/AFK-Policy) - WIP**
   -  How we handle AFK'ers.
 
 **[Strategy Notes](https://github.com/cozuya/secret-hitler/wiki/Strategy-Notes)**
