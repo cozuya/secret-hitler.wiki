@@ -103,4 +103,8 @@
  
 **VoteJa** - ![VoteJa](https://github.com/andy013/secret-hitler/blob/master/public/images/emotes/VoteJa.png)
  
-**VoteNein** - ![VoteNein](https://github.com/andy013/secret-hitler/blob/master/public/images/emotes/VoteNein.png) 
+**VoteNein** - ![VoteNein](https://github.com/andy013/secret-hitler/blob/master/public/images/emotes/VoteNein.png)  
+
+***
+
+> **Want to see an emote that we don't currently have? Request it [here!](https://github.com/cozuya/secret-hitler/issues/207)** 
