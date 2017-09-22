@@ -13,6 +13,7 @@
 - **CNH** - *Confirmed not Hitler* - Chancellor elected in HZ and the game continues. Player shot and the game continues
 - **INV** - *Investigation* - Checking a player's loyalty, i.e fasc/lib
 - **CONF** - *Conflict* - A dispute between two players
+- **AEM** - Administrator/Editor/Moderator
 
 ## Policy Powers
 
