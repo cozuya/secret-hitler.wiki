@@ -2,7 +2,12 @@
 
 ***
 
-# Emotes for Secret Hitler
+# **Emotes for Secret Hitler**
+
+**Emotes are a fun way to share how you are feeling during game! Whether you're confused ![BigNose](https://github.com/andy013/secret-hitler/blob/a0ae463f4cff4d76abd97c3addad489ebd9cb476/public/images/emotes/BigNose.png), making a claim ![LibPolicy2](https://github.com/andy013/secret-hitler/blob/a0ae463f4cff4d76abd97c3addad489ebd9cb476/public/images/emotes/LibPolicy2.png)![FasPolicy2](https://github.com/andy013/secret-hitler/blob/a0ae463f4cff4d76abd97c3addad489ebd9cb476/public/images/emotes/FasPolicy2.png)![LibPolicy2](https://github.com/andy013/secret-hitler/blob/a0ae463f4cff4d76abd97c3addad489ebd9cb476/public/images/emotes/LibPolicy2.png), Saying hi ![HeyFas](https://github.com/andy013/secret-hitler/blob/a0ae463f4cff4d76abd97c3addad489ebd9cb476/public/images/emotes/HeyFas.png) , or celebrating your victory ![LiberalBird](https://github.com/andy013/secret-hitler/blob/a0ae463f4cff4d76abd97c3addad489ebd9cb476/public/images/emotes/LiberalBird.png) , these emotes will add another fun layer to communication on the Secret Hitler site! So go hope in a game and share how you're feeling in a whole new way! ![SecretHitler](https://github.com/andy013/secret-hitler/blob/a0ae463f4cff4d76abd97c3addad489ebd9cb476/public/images/emotes/SecretHitler.png)**  
+***
+
+![banner-new](https://cdn.discordapp.com/attachments/342005757400842242/360588690768134145/banner-new.png)
 
 **Below is listed all the emote command, along with pictures, of the current emoticons that are available [on the site](http://www.secrethitler.io/) as of *Version 0.8.0 "eight"***
 
