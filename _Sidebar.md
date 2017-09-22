@@ -3,22 +3,34 @@
 ## Pages
 
 **[Home](https://github.com/cozuya/secret-hitler/wiki)**
+  -  Home page for wiki
 
 **[Read Me Page](https://github.com/cozuya/secret-hitler/wiki/Read-Me)**
+  -  Development read me info.
 
 **[Moderator](https://github.com/cozuya/secret-hitler/wiki/Moderation)**
+  -  Moderation guidelines.
 
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
+  -  Rules for how to play.
 
 **WIP - [AFK Policy](https://github.com/cozuya/secret-hitler/wiki/AFK-Policy)**
+  -  How we handle AFK'ers.
 
 **[Strategy Notes](https://github.com/cozuya/secret-hitler/wiki/Strategy-Notes)**
+  -  Helpful strategy notes.
 
 **[About Secret Hitler](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
+  -  About the game and site.
 
 **[Phrases](https://github.com/cozuya/secret-hitler/wiki/Phrases)**
+  -  Phrases used in game.
 
 **[Road Map](https://github.com/cozuya/secret-hitler/wiki/Road-Map)**
+  -  Road map of where the game is headed.
+
+**[Emotes](https://github.com/cozuya/secret-hitler/wiki/Emotes)**
+  -  List of emotes on site
 
 ***
 ![banner](https://cdn.discordapp.com/attachments/342005757400842242/357989085047947264/banner.jpg)  
