@@ -41,42 +41,36 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 >Everything in the general terms of use, plus: no pornography or anything nsfw, no Nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is...)
 
 ## Current moderator panel UI details:
-
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
 
-A page in the main section that has a list of all logged in players.  Players that have an IP that match another logged in player are in yellow with the IP next to them, if you see those, please take a look at what they are doing and respond appropriately, if they are in different games it is probably fine.  There is a checkbox next to each player. 
+A page in the main section that has a list of all logged in players.  Players that have an IP that match another logged in player are in yellow with the IP next to them, if you see those, please take a look at what they are doing and respond appropriately, if they are in different games it is probably fine. Those using TOR have a red name and should be investigated and probably banned (As using TOR is against our Terms of Use) There is a checkbox next to each player. 
 
 Below that list is an input field for Moderators to type in a player name.
 
-At the bottom of the page are the following primary buttons:
-
-**Ban player** - Effectively, this will just scramble their password in the database and then send the "redirect browser to /observe" event to their client, if they are logged in, logging them out.  Whether or not you want to inform them in gen or game chat I do not really care, its 2017 people know what they are doing.  
+At the bottom of the page are the following primary buttons (Moderators have access to all buttons above the line:
 
 **Comment without action** - Use this to add info to the mod log.
 
-**Delete user** - Only use this to help restore someone who was banned and either that was a mistake or by consensus will be given another chance. 
-
-**Set wins/losses** - Instead of a comment, put a number to set a players stats.   *Please do not misuse this for fun*.  Too much.
-
-**Set R (rainbow) wins/losses** - Same with setting a user's wins/losses except this will set their rainbow games' wins/losses.
+**Clear/delete general chat** - Use this to clear all of general chat.
 
 **Timeout** - This IP bans a player for 18 hours without applying a normal ban which scrambles the password allowing for a softer punishment.
 
 **Delete player cardback and log them out** - Use this for mildly inappropriate cardbacks.
 
-**Ban & IP ban player for 18 hour**s - Does the ban action and then adds that player's IP to a list that is checked against whenever a player attempts to log in or make a new account.  *This should only be used in extreme circumstances like serial griefing/trolling.*
+**Delete game** - Yo use this go into target game and copy the UID and paste in the player/game box - Use this to get rid of games that are cluttering the sidebar and are actively being used
 
-**Ban & IP ban player for 1 week** - Only admins can make this action, if you feel this is necessary contact the admins.
+**Toggle: Disable account creation** - Turn on to Disable account creation 
+
+**Toggle: Disable ipbans including new account restrictions** - Turn on to Disable ipbans including new account restrictions
 
 There is an input field so that Moderators can explain why they took this action that is logged, as well as who did it, and which action it was. Upon pressing submit with any of these buttons, the component refreshes and the checkboxes clear. 
 
 In the upper left corner is a link to broadcast a message to all users (all games and generalchat).  Use this if there is a troll attack i.e. "please be careful when joining games with 0/0 players as we are having some trolls that we are attempting to deal with" or something like that.  Admins will be using this for patch/downtime alerts as well.
 
-Mods will have a blue user name with a red "(M)" after their name in userlist (and put on top regardless of win %) and game (observer only) and gen chat.
+Mods will have a blue user name with an off white "(M)" after their name in userlist (and put on top regardless of win %) and game (observer only) and gen chat.
 
 ## Current reports panel UI details:
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
-
 
 There is a yellow chat bubble button in the upper right corner.  If a player has made a report in a game, and no Moderators have clicked on the chat bubble, it will be glowing for all mods, even if they were not logged in.  After a Moderator has clicked on it, sending them to the reports page, it will no longer glow until a new report is made.
 
