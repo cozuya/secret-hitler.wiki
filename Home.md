@@ -66,7 +66,9 @@ Check out our [wiki page](https://github.com/cozuya/secret-hitler/wiki) kindly s
 - The footer bar in the default view has been updated to include our wiki.
 - No new polls this release.
 
-*Next up: its high time some more effort was put in to prevent or at least lesson the pain of AFKing players. Also player notes and tournament mode coming soon!*
+*Next up: its high time some more effort was put in to prevent or at least lesson the pain of AFKing players. Also player notes and tournament mode coming soon!*  
+
+***
 
 > ### *Version 0.7.7 "shadow2" released 9-14-2017*
 
