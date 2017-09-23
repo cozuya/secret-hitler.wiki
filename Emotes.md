@@ -9,9 +9,9 @@
 
 ![banner-new](https://cdn.discordapp.com/attachments/342005757400842242/360588690768134145/banner-new.png)
 
-**Below is listed all the emote command, along with pictures, of the current emoticons that are available [on the site](http://www.secrethitler.io/) as of *Version 0.8.0 "citehtseawen"*** 
+**Below is listed all the emote commands, along with pictures of the current emoticons that are available [on the site](http://www.secrethitler.io/) as of *Version 0.8.0 "citehtseawen"*** 
 
-### Remember that emotes must have spaces around them (or beginning of chat).
+## **Remember that emotes must have spaces around them (or beginning of chat).**
 
 > ***NOTE:*** *Some of these emotes also appear on our [Discord!](https://discord.gg/wCfXkMd) Go ahead and join us there as well!*
 
