@@ -27,7 +27,48 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version** *Version 0.7.7 "shadow2" released 9-14-2017*
+> ### **Current Version** *Version 0.8.0 "citehtseawen" released 9-23-2017*
+
+**New feature: UI overhaul**
+
+Thanks to contributor andy013, most of the cards and images in game have been upgraded and colorized. Neat!
+
+Also fonts redone, many other UI tweaks in. Let us know what you think. Change is good people.
+
+**New feature: chat emotes!**
+
+In twitch.tv style, players can chat small word fragments which will turn into icons inside of chat, such as:
+
+![Emotes InGame Example](https://cdn.discordapp.com/attachments/342005757400842242/361212679953842188/emotes_example.png)
+
+Typically a clickable popup will be available and selectable.. I didn't get to that - next patch. For now, please check out our [emote reference](https://github.com/cozuya/secret-hitler/wiki/Emotes). Thanks goes out to contributor andy013!
+
+**New feature: election voting rework (changable votes)**
+
+Previously, a vote on a government was immediate and permanent. Now, clicking on ja or nein will remove your loader gif, but you can either a) click the selected one again to bring back the loader and prevent vote tallying or just b) select the other option to switch your vote. Votes are tallied as usual when all players have selected their vote.
+
+**New feature: 2nd tier of player moderators (editors) and many new helpful moderation tools implemented.**
+
+Editors will have an (E) next to their name, and mysterious expanded mod powers! Like assign roles to players, and reveal all roles to themselves. Just kidding. Editors and mods can now do helpful things like temporarily turn off account creation in case of troll attack and disable ip bans so that a group from one location can get around the 1 account per day limit.
+
+**New feature: wiki page**
+
+Check out our [wiki page](https://github.com/cozuya/secret-hitler/wiki) kindly set up by editor DFinn. Useful and topical information will be kept there, keep an eye on it if you are interested in the future of this site.
+
+**Other issues**
+
+- Home page and about us page text has been updated and the webform deprecated. If you have feedback/issues, a new email address has been set up in the about page and we are always available via discord and the player report feature.
+- Gamenotes clear button now works.
+- Thanks to contributor jonnybest, hovering on a game on the list in the left sidebar now shows you who is seated in that game.
+- A bug in "blind mode" (no gamechat) was causing fascists to get credit for winning the game when Hitler was shot, this mode was previously disabled via hotfix, now that bug has been fixed and that mode has been re-enabled.
+- Private games "P" icon in the upper left corner of a gamelist was disappearing after the game started - thanks to contributor jonnybest, this has been fixed.
+- Players can now search/type in other players to look at their profile just like clicking on them. The player settings page (gear icon) has this new input field.
+- The footer bar in the default view has been updated to include our wiki.
+- No new polls this release.
+
+*Next up: its high time some more effort was put in to prevent or at least lesson the pain of AFKing players. Also player notes and tournament mode coming soon!*
+
+> ### *Version 0.7.7 "shadow2" released 9-14-2017*
 
 - Terms of use have been updated - if you're playing a public game, you must converse in a language everyone understands.
 - Fix to gamenotes being cleared/deleted every time its dismissed. It will now persist until you leave the site/reload.
