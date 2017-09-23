@@ -82,7 +82,7 @@ Check out our [wiki page](https://github.com/cozuya/secret-hitler/wiki) kindly s
 
 ***
 
-> ### *0.7.5 "shadow" released 9-10-2017*
+> ### *Version 0.7.5 "shadow" released 9-10-2017*
 
 ***Over 50,000 games have been played!***
 
