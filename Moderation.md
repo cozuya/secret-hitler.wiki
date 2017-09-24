@@ -110,7 +110,7 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 
 **Delete user** - Deletes the specific user, username, and password from database.  Should be used to restore/remake accounts.
 
-**Delete/reset player profile** - As player profiles are stored separate from username and password, this deleted the specific user's profile.  Should be used to completely reset a player and/or clear all of a players mark on the game.
+**Delete/reset player profile** - As player profiles are stored separate from username and password, this deletes the specific user's profile.  Should be used to completely reset a player and/or clear all of a player's mark on the game.
 
 **Reset server (double click)** - Resets the server. Use sparingly!
 
