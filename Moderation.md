@@ -98,6 +98,22 @@ In certain situations one can understand that if the offense happens a second ti
 
 However there are special situations that should be banned right away (as long as they are not in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the ["Absolute No Tolerance For"](https://github.com/cozuya/secret-hitler/wiki/Moderation#absolutely-no-tolerance-for) section.  
 
+## Editor
+
+Editors are a tier above Moderators and therefore have more powers and overall influence.  Below are listed the extra powers Editors have:
+
+**Set wins/losses** - Instead of a comment, put a number to set a players stats.  Please do not misuse this for fun.  *Too much.*
+
+**Set R (rainbow) wins/losses** - Same with setting a user's wins/losses except this will set their rainbow games' wins/losses.
+
+**Ban & IP ban player for: 18 hours/one week** - Does the ban action and then adds that player's IP to a list that is checked against whenever a player attempts to log in or make a new account.  This should only be used in extreme circumstances like serial griefing/trolling.
+
+**Delete user** - Deletes the specific user, username, and password from database.  Should be used to restore/remake accounts.
+
+**Delete/reset player profile** - As player profiles are stored separate from username and password, this deleted the specific user's profile.  Should be used to completely reset a player and/or clear all of a players mark on the game.
+
+**Reset server (double click)** - Resets the server. Use sparingly!
+
 ***
 ### List of current Moderators:
 
