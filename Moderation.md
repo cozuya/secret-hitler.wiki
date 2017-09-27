@@ -130,6 +130,7 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 - Max (Editor)
 - Moranki
 - morewhales
+- Number5
 - Ophxlia
 - safi
 - snake69sus
