@@ -27,7 +27,25 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version** *Version 0.8.0 "citehtseawen" released 9-23-2017*
+> ### **Current Version** *Version 0.8.1 "silver" released 9-28-2017*
+
+Cleanup/bug fix patch, the following was affected:
+
+- Games should start and stop better now - if a 5th player is seated in a 5-10 player game, and then leaves, previously it would count down from 20 and then stall, now it will correctly not count down and go back to the waiting phase. Awesome!
+- Ages old fix to a special election president being able to nominate a chancellor who was in the last elected government, in opposition to the printed rules.
+- You can now claim after a veto.
+- Fixed a bug where sometimes a president can not select a card to veto, hanging the game.
+- Some more attempts to fix the various small sorting/jumping issues that are still out there.
+- The link in the signup modal on the main page is finally working..
+- Generalchat sticky scroll should work/work better
+- Moderators have ban back, and hopefully some issues fixed with IPs.
+- The info icon on the lobby has been updated.
+- Profile search now works on Edge.
+- There's a new discord webhook to ping admins when the site crashes. -_-
+
+The first 6 issues all done by contributor andy013 on GitHub!
+
+> ### *Version 0.8.0 "citehtseawen" released 9-23-2017*
 
 **New feature: UI overhaul**
 
