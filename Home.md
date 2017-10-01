@@ -27,9 +27,10 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version** *Version 0.8.2 "blue steel" released 9-30-2017*
+> ### **Current Version:** *Version 0.8.2 "blue steel" released 9-30-2017*
 
 **New feature: player selectable fonts**
+
 ![fonts](https://cdn.discordapp.com/attachments/362000237209845780/363869012024623104/fonts.png)
 These can be found on the usual place (player settings, cog icon in upper right) and save on click. You will probably want to tweak your gamechat font size slider as well.
 
@@ -40,7 +41,7 @@ These can be found on the usual place (player settings, cog icon in upper right)
 
 ***
 
-> *Version 0.8.1 "silver" released 9-28-2017*
+> ### *Version 0.8.1 "silver" released 9-28-2017*
 
 Cleanup/bug fix patch, the following was affected:
 
