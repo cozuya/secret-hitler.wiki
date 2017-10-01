@@ -27,7 +27,20 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version** *Version 0.8.1 "silver" released 9-28-2017*
+> ### **Current Version** *Version 0.8.2 "blue steel" released 9-30-2017*
+
+**New feature: player selectable fonts**
+![fonts](https://cdn.discordapp.com/attachments/362000237209845780/363869012024623104/fonts.png)
+These can be found on the usual place (player settings, cog icon in upper right) and save on click. You will probably want to tweak your gamechat font size slider as well.
+
+- The "game countdown is negative" bug should be fixed.
+- An issue with some players cannot remake an account after it being deleted has been addressed. Contact a moderator if you have been affected.
+- All new images from 0.8.0 have had their saturation knocked down by 25%, and new colors in gamechat muted more.
+- Broadcasts now echo through webhook to [discord](https://discord.gg/zGWtW64).
+
+***
+
+> *Version 0.8.1 "silver" released 9-28-2017*
 
 Cleanup/bug fix patch, the following was affected:
 
@@ -43,7 +56,9 @@ Cleanup/bug fix patch, the following was affected:
 - Profile search now works on Edge.
 - There's a new discord webhook to ping admins when the site crashes. -_-
 
-The first 6 issues all done by contributor andy013 on GitHub!
+The first 6 issues all done by contributor andy013 on GitHub!  
+
+***
 
 > ### *Version 0.8.0 "citehtseawen" released 9-23-2017*
 
