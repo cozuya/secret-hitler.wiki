@@ -119,6 +119,7 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 
 - cayseron
 - cbell (Editor)
+- Costley
 - coz (Administrator)
 - DFinn (Editor)
 - Ecoturtle
