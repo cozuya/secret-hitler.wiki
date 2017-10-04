@@ -123,6 +123,7 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 - DFinn (Editor)
 - Ecoturtle
 - Faaiz1999 (Editor)
+- FreeLaxative
 - Idrissa
 - jazz
 - Knownall
