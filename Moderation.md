@@ -9,7 +9,8 @@
 
 > - [List of current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#list-of-current-moderators)
 
-***Please Note: We only have room for 20 AEM members*** 
+### 20 person clause
+     ***Please Note: We only have room for 20 AEM members*** 
  
 ### **Absolutely no tolerance for:**
 
