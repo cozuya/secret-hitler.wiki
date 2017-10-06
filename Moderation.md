@@ -9,7 +9,7 @@
 
 > - [List of current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#list-of-current-moderators)
 
-***Please Note: We only have room for 20 AEM members*** *not including Stine, she's just the wife*
+***Please Note: We only have room for 20 AEM members*** 
  
 ### **Absolutely no tolerance for:**
 
