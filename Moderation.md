@@ -56,15 +56,19 @@ At the bottom of the page are the following primary buttons (Moderators have acc
 
 **Clear/delete general chat** - Use this to clear all of general chat.
 
+**Ban** - This permanently scrambles a user's password, rendering their account unusable.
+
 **Timeout** - This IP bans a player for 18 hours without applying a normal ban which scrambles the password allowing for a softer punishment.
 
 **Delete player cardback and log them out** - Use this for mildly inappropriate cardbacks.
 
-**Delete game** - Yo use this go into target game and copy the UID and paste in the player/game box - Use this to get rid of games that are cluttering the sidebar and are actively being used
+**Delete game** - Yo use this go into target game and copy the UID and paste in the player/game box - Use this to get rid of games that are cluttering the sidebar and are actively being used.
 
-**Toggle: Disable account creation** - Turn on to Disable account creation 
+**Toggle: Disable account creation** - Turn on to disable account creation.
 
-**Toggle: Disable ipbans including new account restrictions** - Turn on to Disable ipbans including new account restrictions
+**Toggle: Disable ipbans including new account restrictions** - Turn on to disable ipbans including new account restrictions.
+
+**Toggle: Disable game creation** - Turn on to disable game creation; use sparingly, only before a server reset.
 
 There is an input field so that Moderators can explain why they took this action that is logged, as well as who did it, and which action it was. Upon pressing submit with any of these buttons, the component refreshes and the checkboxes clear. 
 
@@ -109,7 +113,7 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 
 **Set R (rainbow) wins/losses** - Same with setting a user's wins/losses except this will set their rainbow games' wins/losses.
 
-**Ban & IP ban player for: 18 hours/one week** - Does the ban action and then adds that player's IP to a list that is checked against whenever a player attempts to log in or make a new account.  This should only be used in extreme circumstances like serial griefing/trolling.
+**IP ban player for: 18 hours/one week** - Does the ban action and then adds that player's IP to a list that is checked against whenever a player attempts to log in or make a new account.  This should only be used in extreme circumstances like serial griefing/trolling.
 
 **Delete user** - Deletes the specific user, username, and password from database.  Should be used to restore/remake accounts.
 
