@@ -62,7 +62,7 @@ At the bottom of the page are the following primary buttons (Moderators have acc
 
 **Delete player cardback and log them out** - Use this for mildly inappropriate cardbacks.
 
-**Delete game** - Yo use this go into target game and copy the UID and paste in the player/game box - Use this to get rid of games that are cluttering the sidebar and are actively being used.
+**Delete game** - To use this, go into target game and copy the UID and paste in the player/game box. Use this to get rid of games that are cluttering the sidebar and are actively being used.
 
 **Toggle: Disable account creation** - Turn on to disable account creation.
 
