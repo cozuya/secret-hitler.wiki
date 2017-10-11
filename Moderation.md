@@ -2,7 +2,7 @@
 
 ***
 
-# Moderation Guidelines (living document) v13 9/14/2017:
+# 🌀Moderation Guidelines (living document) v13 9/14/2017:
 
 ***To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)***
 
@@ -105,7 +105,7 @@ In certain situations one can understand that if the offense happens a second ti
 
 However there are special situations that should be banned right away (as long as they are not in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the ["Absolute No Tolerance For"](https://github.com/cozuya/secret-hitler/wiki/Moderation#absolutely-no-tolerance-for) section.  
 
-## Editor
+## 🔰Editor
 
 Editors are a tier above Moderators and therefore have more powers and overall influence.  Below are listed the extra powers Editors have:
 
@@ -124,24 +124,24 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 ***
 ### List of current Moderators:
 
-- cayseron
-- cbell (Editor)
-- Costley
-- coz (Administrator)
-- DFinn (Editor)
-- Ecoturtle
-- Faaiz1999 (Editor)
-- FreeLaxative
-- Idrissa
-- jazz
-- TheJustStopO
-- Knownall
-- maki2
-- Max (Editor)
-- Moranki
-- morewhales
-- Number5
-- Ophxlia
-- safi
-- snake69sus
-- Stine (Administrator)
+- cayseron 🌀
+- cbell (Editor) 🔰
+- Costley 🌀
+- coz (Administrator) 📛
+- DFinn (Editor) 🔰
+- Ecoturtle 🌀
+- Faaiz1999 (Editor)🔰
+- FreeLaxative 🌀
+- Idrissa 🌀
+- jazz 🌀
+- TheJustStopO 🌀
+- Knownall 🌀
+- maki2 🌀
+- Max (Editor) 🔰
+- Moranki 🌀
+- morewhales 🌀
+- Number5 🌀
+- Ophxlia 🌀
+- safi 🌀
+- snake69sus 🌀
+- Stine (Administrator) 📛
