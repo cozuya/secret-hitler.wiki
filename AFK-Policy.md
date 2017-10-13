@@ -15,7 +15,7 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 - Second time: +1
 - Third time: +5 
 - Fourth time: ban
-  -  **Serial akf'ers  (more than 3 instances in a short span of time ~ 1 day) still risk being banned!**
+  -  **Serial akf'ers  (more than 3 instances in a short span of time ~ 1 day) will be banned!**
 
 > ***Note:*** *your case will be inspected and we will determine if you are actually "afk" (up to AEM's discretion)*
 
