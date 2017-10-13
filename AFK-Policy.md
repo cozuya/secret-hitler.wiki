@@ -14,12 +14,8 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 - First time: +O
 - Second time: +1
 - Third time: +5 
-- +10
-- +15
-- +*x* 
-  -  (where *x* = previous number + 5)
-
-**Serial akf'ers  (more than 3 instances in a short span of time ~ 1.5 days) still risk being banned!**
+- Fourth time: ban
+  -  **Serial akf'ers  (more than 3 instances in a short span of time ~ 1 day) still risk being banned!**
 
 > ***Note:*** *your case will be inspected and we will determine if you are actually "afk" (up to AEM's discretion)*
 
@@ -42,10 +38,12 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 - Add the next number to their losses and make separate comment saying "AFK - (*insert number of losses you gave*)"
 ###
      Ex:
-         |  Mod  |      Date      | Action |    User     |      IP       |    Comment   |
-         |  coz  |  x/x/x  xx:xx  |        |    DFinn    | xx.xxx.xxx.xx |   AFK - 10   |
+         |  Mod  |      Date      | Action      |    User     |      IP       |     Comment    |
+         |  coz  |  x/x/x  xx:xx  |             |    DFinn    | xx.xxx.xxx.xx |    AFK - 'x'   |
+         |  coz  |  x/x/x  xx:xx  | setLosses-x |    DFinn    | xx.xxx.xxx.xx |      -'x'      |
 
-  -  If player isn't online (so you are unable to add losses at the time), make another, separate comment from "AFK - ___ " and say something along the lines of "Please add *x* losses to user *x* when they are next online"  
+
+- *Please take advantage of the ability to add specific losses instead of having to recalculate the value itself.*
 
 ## Issues to be Implemented
 
