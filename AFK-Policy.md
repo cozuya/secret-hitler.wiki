@@ -49,7 +49,7 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
 ## Issues to be Implemented
 
-The following are issues that must be implemented before this can officially role out:
+The following are issues that must be implemented before this is process is perfectly smooth:
 
 - *Access to Player Profiles even when they are not Online* ✔️ 
   -  https://github.com/cozuya/secret-hitler/issues/249
