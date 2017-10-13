@@ -34,8 +34,8 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
 - Copy user's ign (in game name) and head over to the Moderation Log
 - Hit 'F3' key and paste
-- Look for the latest instance of "AFK - ___ "
-- Add the next number to their losses and make separate comment saying "AFK - (*insert number of losses you gave*)"
+- Look for the latest instance of "AFK - ___ " from that day (EST)
+- Add the next number to their losses and make separate comment saying " AFK - 'x' "
 ###
      Ex:
          |  Mod  |      Date      | Action      |    User     |      IP       |     Comment    |
