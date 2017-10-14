@@ -43,6 +43,12 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 > 
 >Everything in the general terms of use, plus: no pornography or anything nsfw, no Nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is...)
 
+## Being an Active Moderator
+
+In order to keep the role of Moderator, one must be active on the site.  This involves playing games with new and old players, investigating player reports, and using the Moderation log and powers.  It also helps tremendously if you are also active on the discord as well (preference on being a level "Bad Fascist" or higher).  If you appear to be inactive you are subject to having your role revoked.
+
+This is to ensure all our Moderators are **actively** helping the site and community, and to make room for those who wish to have the role of Moderator.
+
 ## Current moderator panel UI details:
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
 
