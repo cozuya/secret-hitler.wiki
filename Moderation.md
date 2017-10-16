@@ -45,7 +45,7 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 
 ## Being an Active Moderator
 
-In order to keep the role of Moderator, one must be active on the site.  This involves playing games with new and old players, investigating player reports, and using the Moderation log and powers.  It also helps tremendously if you are also active on the discord as well (preference on being a level "Bad Fascist" or higher).  If you appear to be inactive you are subject to having your role revoked.
+In order to keep the role of Moderator, one must be active on the site.  This involves playing the occasional game with new and old players, investigating player reports, and using the Moderation log and powers.  It also helps tremendously if you are also active on the discord as well (preference on being a level "Bad Fascist" or higher).  If you appear to be inactive you are subject to having your role revoked.
 
 This is to ensure all our Moderators are **actively** helping the site and community, and to make room for those who wish to have the role of Moderator.
 
