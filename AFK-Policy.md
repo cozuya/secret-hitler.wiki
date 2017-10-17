@@ -1,7 +1,7 @@
 ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
 ***
-***This is currently still a Work In Progress, all statements are subject to change and this does not officially role out until all AEM are on the same page with how the issue of afk'ers should be handled and when all necessary issues are implemented into the game, Thank you!***
+***This is currently still a Work In Progress, all statements are subject to change and this does not officially role out until all Editors are on the same page with how the issue of afk'ers should be handled and when all vital issues are implemented into the game, Thank you!***
 
 # AFK Policy for Secret Hitler
 
