@@ -36,11 +36,11 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 - Copy user's ign (in game name) and head over to the Moderation Log
 - Hit 'F3' key and paste
 - Look for the latest instance of "AFK - ___ " from that day (EST)
-- Add the next number to their losses and make separate comment saying " AFK - 'x' "
+- Add the next number to their losses and make separate comment saying " AFK - 'xth' "
 ###
      Ex:
          |  Mod  |      Date      | Action      |    User     |      IP       |    Comment   |
-         |  coz  |  x/x/x  xx:xx  |             |    DFinn    | xx.xxx.xxx.xx |   AFK - 'x'  |
+         |  coz  |  x/x/x  xx:xx  |             |    DFinn    | xx.xxx.xxx.xx |  AFK - 'xth' |
          |  coz  |  x/x/x  xx:xx  | setLosses-x |    DFinn    | xx.xxx.xxx.xx |     -'x'     |
 
 
