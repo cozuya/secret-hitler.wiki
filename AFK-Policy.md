@@ -11,9 +11,9 @@
 
 If Administrators, Editors, and/or Moderators (here on out referred to as 'we' or 'AEM' [pronounced aim]) see you (the player) are afk in a game we will begin compounding losses on a daily basis to your score in the following manner:
 
-- First time: +O
-- Second time: +1
-- Third time: +5 
+- First time: ignore
+- Second time: warning
+- Third time: warning and +1 loss 
 - Fourth time: ban
   -  **Serial akf'ers  (more than 3 instances in a short span of time ~ 1 day) will be banned!**
 
