@@ -27,7 +27,43 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.8.2 "blue steel" released 9-30-2017*
+> ### **Current Version:** *Version 0.9.0 "dim" released 10-28-2017*
+
+**New feature: player bios**
+
+![bio](https://cdn.discordapp.com/attachments/342005757400842242/374314464549273600/bio.png)
+
+Visit your profile page to write something brief about yourself that others can see. Links are allowed, but SEO unfriendly (google "nofollow noreferrer noopener"). Obviously still subject to the site terms of use...
+
+**New feature: optional rebalancing for 6 and 9 player games**
+
+There's a new create game option (default: on) that, when a 6 or 9p game has begun, a facist and liberal policy have already been enacted, respectively. You'll get it. While these are being recorded correctly, there are no stats/graphs for this yet - next minor update.
+
+**New feature: URL routing**
+
+What this means is the URL of your browser now accurately shows the state of the application. The big takeaway is games, replays, and profiles are now all deep linkable! Make a private game and want your friends to join? Just send them the link. The browser back and forward buttons now work in the way you would expect as well. If you link a game that no longer exists, you will instead be routed to the replay. This required a large change to the front end and may not be perfect, please update if so. Also using gfycat style naming convention for game IDs!
+
+**New feature: actual private games**
+
+Private games have been changed - they no longer show up on the list of games on the left sidebar, and are only accessible through the new URL linking mechanism. In addition, private games no longer count towards a player's win and loss rate. Note: moderators can still see private games. I realize that it may be somewhat difficult to play additional private games - next minor patch will have a remake game feature which will help with that.
+
+**Other issues:**
+
+- Overall UI has been tweaked color wise mostly. If you've been playing here at all in the past year (yikes), you'd know I am not at all a designer, but I can at least attempt to make things more fluid and contiguous. If you ARE a designer (and want to work for free..), let me know.
+- Links in general chat to sh.io itself, or to this site's github repository, are now clickable. Other links are still not.
+- Hovering on a chat in general chat will show a timestamp of when it was said.
+- The whitelist feature now correctly has a scroll bar.
+- If you have a custom width or font, the application no longer "flashes" when you load the page.
+- A fix to players being able to make accounts with the same name but different capitalization has been implemented.
+- The stats page is finally working right - it updates once per day, and the undefined/NaN stuff is gone.
+- There is a now a slight UI difference between players who have left a game, and players who are disconnected.
+- All dependencies updated including moving to the latest version of React (16). What this means is hopefully some better front-end performance.
+
+**Up next: the remake game functionality will be finished up and rolled out in 0.9.1. Also new stats graphs for the rebalanced game feature.**  
+
+***
+
+> ### *Version 0.8.2 "blue steel" released 9-30-2017*
 
 **New feature: player selectable fonts**
 
