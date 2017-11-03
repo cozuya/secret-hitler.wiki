@@ -49,18 +49,18 @@
 **>Contact us: *secrethitlerio@gmail.com***  
 
 ***
-![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458543092367371/Poster_3.gif)  
+![Red](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
+***
+![Orange](https://cdn.discordapp.com/attachments/326820032116162561/376017452582043649/image.jpg)  
+***
+![Yellow](https://cdn.discordapp.com/attachments/326820032116162561/375862055556743168/image.jpg)  
+***
+![Green](https://cdn.discordapp.com/attachments/326820032116162561/375862060631719937/image.jpg)  
+***
+![Blue](https://cdn.discordapp.com/attachments/326820032116162561/375862068303364097/image.jpg)  
+***
+![Violet](https://cdn.discordapp.com/attachments/326820032116162561/375862078008983552/image.jpg)  
+***
+![Grey](https://cdn.discordapp.com/attachments/326820032116162561/376017422358151180/image.jpg)
 ***  
-![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458543449145344/Poster_1.jpg)  
-***
-![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458543763718174/Poster_6.png)  
-***
-![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458543440625675/Poster_2.png)  
-***
-![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458544027697152/Poster_5.png)  
-***
-![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359458548775649290/Poster_4.gif)  
-***
-![Poster](https://cdn.discordapp.com/attachments/342005757400842242/359534961952555009/Poster_7.png)  
-***
 ![Footer](https://cdn.discordapp.com/attachments/326820032116162561/359528294015827971/Footer.jpeg)
