@@ -9,7 +9,7 @@
 
 > **Contact us: secrethitlerio@gmail.com**
 
-![banner](https://cdn.discordapp.com/attachments/342005757400842242/357750392970412033/shio.jpg)  
+![banner](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
 ***
 
 
