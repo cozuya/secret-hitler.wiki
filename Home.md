@@ -27,7 +27,25 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.9.0 "dim" released 10-28-2017*
+> ### **Current Version:** *Version 0.9.1 "dim2" released 11-2-2017*
+
+**New feature: remake game button**
+
+![remake](https://cdn.discordapp.com/attachments/342005757400842242/375836350223745026/remake.png)
+
+Your game is dead or afk'ed on, or you just want to play again with the same team? Hit this button in the lower left corner of the fascist track to show that you'd like to remake the game. When (number of fascists in game +1, or +2 in 8, 9 and 10p games) have also hit the button, the game is remade with the same rules and name and updated UID/link, and will start when its requirements are met as usual.
+
+**New feature: rerebalanced 9p games**
+
+In what should speak volumes about what I know about game design, having an already-enacted liberal policy in 9p games.. actually makes fascists win more. So now that's gone, but there is one less fascist policy in the deck (so starting at 16). We'll see what happens there.
+
+**Other issues:**
+- Thanks to a contribution, "blind mode" aka no gamechat mode now correctly will let other fascists see who is on their team.
+- Stats/charts should work with the new rerebalanced 9p starting tomorrow when data collection fires at 4am.  
+
+***
+
+> ### *Version 0.9.0 "dim" released 10-28-2017*
 
 **New feature: player bios**
 
