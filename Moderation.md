@@ -70,6 +70,8 @@ At the bottom of the page are the following primary buttons (Moderators have acc
 
 **Delete game** - To use this, go into target game and copy the UID and paste in the player/game box. Use this to get rid of games that are cluttering the sidebar.
 
+**Set general chat sticky** - creates a 'sticky' message that sticks to the top of general chat.  Can be used on broadcasts as well.  To remove a sticky, set sticky with a space in the comment box.
+
 **Toggle: Disable account creation** - Turn on to disable account creation.
 
 **Toggle: Disable ipbans including new account restrictions** - Turn on to disable ipbans including new account restrictions.
