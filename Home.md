@@ -27,7 +27,34 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.9.1 "dim2" released 11-2-2017*
+> ### **Current Version:** *Version 0.9.2 "dim3" released 11-5-2017*
+
+**New feature: discord integration in general chat.**
+
+Click the new discord icon (while logged in) to replace the site's general chat with our discord channel's general chat.
+
+**New feature: disable confetti user setting.**
+
+For those of you that hate fun.
+
+**New feature: moderator sticky notes on general chat.**
+
+Dismiss in usual way, will be used to impart useful information that is less temporary than broadcasts.
+
+**New feature: reverted private games visibility.**
+
+Having them totally hidden was probably too difficult to find for some players that didn't have the URL. So now everyone can see private games again, but only those who are seated (and mods) can see gamechats. A decent compromise I think.
+
+**Other issues:**
+
+- Clicking on a player's name in general chat takes you to their profile page.
+- The remake button's gamechat now tells you how many votes you need to remake a game.
+- A fix to moderation timeout ability is in.
+- Players can only make one player report per game. I'm lazy and there's no failure state for this, so just keep it in mind: *more than one attempt per game will not go through to mods.*
+
+***
+
+> ### *Version 0.9.1 "dim2" released 11-2-2017*
 
 **New feature: remake game button**
 
