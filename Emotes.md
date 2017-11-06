@@ -13,7 +13,7 @@
 
 ## **Remember that emotes must have spaces around them (or beginning of chat).**
 
-> ***NOTE:*** *Some of these emotes also appear on our [Discord!](https://discord.gg/wCfXkMd) Go ahead and join us there as well!*
+> ***NOTE:*** *Some of these emotes also appear on our [Discord!](https://discord.gg/secrethitlerio) Go ahead and join us there as well!*
 
 ****
  
