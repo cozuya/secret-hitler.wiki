@@ -40,7 +40,7 @@
 
 **>[Secret Hitler Site](https://www.secrethitler.io/)**
 
-**>[Discord](https://discord.gg/wCfXkMd)**
+**>[Discord](https://discord.gg/secrethitlerio)**
 
 **>[Polls](https://www.secrethitler.io/polls)**
 
