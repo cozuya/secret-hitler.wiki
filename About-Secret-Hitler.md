@@ -6,7 +6,7 @@
 
 You can contact the team at secrethitlerio@gmail.com
 
-Application designed and developed from the original board game by [Chris Ozols](http://www.twolongos.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Contact us via email, [discord channel](https://discord.gg/wCfXkMd), or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
+Application designed and developed from the original board game by [Chris Ozols](http://www.twolongos.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Contact us via email, [discord channel](https://discord.gg/secrethitlerio), or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
 
 ### Front end
 
