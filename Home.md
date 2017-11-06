@@ -7,7 +7,7 @@
 
 *Go ahead and fork us and give us a star!*
 
-> **Contact us: secrethitlerio@gmail.com**
+> **Contact us: secrethitlerio@gmail.com** | **Join us on [Discord!](https://discord.gg/secrethitlerio)**
 
 ![banner](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
 ***
