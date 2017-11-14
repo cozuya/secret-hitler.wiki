@@ -29,9 +29,6 @@
 **[Road Map](https://github.com/cozuya/secret-hitler/wiki/Road-Map)**
   -  Road map of where the game is headed.
 
-**[Emotes](https://github.com/cozuya/secret-hitler/wiki/Emotes)**
-  -  List of emotes on site
-
 ***
 ![banner](https://cdn.discordapp.com/attachments/342005757400842242/357989085047947264/banner.jpg)  
 ***
