@@ -17,7 +17,7 @@
 
 **Lobby and player color info:**
 
-Players in the lobby, general chat, and game chat are **grey/white** until they reach 50 games played. These are known as ***"rainbow players"*** ![rainbowicon](https://cdn.discordapp.com/attachments/342005757400842242/359438502712049674/rainbow.png) and have access to play in special rainbow player only games.
+Players in the lobby, general chat, and game chat are **grey/white** until they reach 50 games played. These are known as ***"rainbow players"*** ![rainbow icon](https://cdn.discordapp.com/attachments/323243744914571264/380130085254070273/rainbownewsmall.png) and have access to play in special rainbow player only games.
 
 After that, if they have less than 52% win rate, their player color varies between **light green** and **dark green**, depending on how many games played they have.
 
@@ -27,7 +27,35 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.9.2 "dim3" released 11-5-2017*
+> ### **Current Version:** *Version 0.10.1 released 11-14-2017*
+
+**Bug fix patch:**
+- Removed tourney and blind mode from create game - they're not ready yet.
+- Moved some assets from a source (cloudflare) that is not accessible in some countries.
+- You can now scroll while viewing chats in replays.
+- A bug with the way this was deployed for production was resulting in giant js to download, that has been fixed.
+- New favicon! New rainbow icon!
+
+**Next up: more bug fixes...**  
+
+***
+
+> ### *Version 0.10.0 released 11-13-2017*
+
+**New feature: UI overhaul thanks to contributor Wi1son**
+Huge changes! Also updates to some of the more irritating front-end issues like blank screens/bouncing back and forth. Please report any issues you see.
+
+**New feature: see chats in replays.**
+There's a new button on replays to toggle between the replay tools and the chats in that game.
+
+**New feature: rebalanced 7p games.**
+7p games have the optional rebalance treatment now - same as 9p, a fascist policy has been removed to start the game.
+
+**Up next: blind mode and tournament mode!**  
+
+***
+
+> ### *Version 0.9.2 "dim3" released 11-5-2017*
 
 **New feature: discord integration in general chat.**
 
