@@ -1,7 +1,6 @@
 ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
 ***
-***This is currently still a Work In Progress, all statements are subject to change and this does not officially role out until all Editors are on the same page with how the issue of afk'ers should be handled and when all vital issues are implemented into the game, Thank you!***
 
 # AFK Policy for Secret Hitler
 
@@ -44,24 +43,6 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
 
 - *Please take advantage of the ability to add specific losses instead of having to recalculate the value itself.*
-
-## Issues to be Implemented
-
-The following are issues that must be implemented before this is process is perfectly smooth:
-
-- *Access to Player Profiles even when they are not Online* ✔️ 
-  -  https://github.com/cozuya/secret-hitler/issues/249
-
-- *Allow Linking to Discord Account* :o:
-  -  https://github.com/cozuya/secret-hitler/issues/248
-
-- *Ability for AEM to add Specific Number of Wins/Losses* ✔️ 
-  -  https://github.com/cozuya/secret-hitler/issues/238
-
-- *Remake Game Ability (To Finish Game Early)* :o:
-  -  https://github.com/cozuya/secret-hitler/issues/229
-
-***
 
 > **TL;DR: Don't go AFK...**  
 
