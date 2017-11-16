@@ -17,6 +17,7 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
   -  **Serial akf'ers  (more than 3 instances in a short span of time ~ 1 day) will be banned!**
 
 > ***Note:*** *your case will be inspected and we will determine if you are actually "afk" (up to AEM's discretion)*
+
 > ***Note:*** *If you going afk becomes a habit over a few days (even if just once a day), you will also be subject to a ban*
 ## FAQs
 
