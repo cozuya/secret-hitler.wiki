@@ -9,7 +9,7 @@
 
 Be sure to follow our **[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler#terms-of-use-general)** otherwise you can be subject to a ban.
 
-> **Contact us: secrethitlerio@gmail.com** | **Join us on [Discord!](https://discord.gg/secrethitlerio)**
+> **Contact us: secrethitlerio@gmail.com** | **Join us on [Discord!](https://discord.gg/secrethitlerio)** | **Follow us on Twitter @Secrethitlerio**
 
 ![banner](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
 ***
