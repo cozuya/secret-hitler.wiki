@@ -32,6 +32,7 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
 ## AEM Notes
 
+- Check the #player-reports channel in the [discord](discord.gg/secrethitlerio) for instances of afk
 - Copy user's ign (in game name) and head over to the Moderation Log
 - Hit 'F3' key and paste
 - Look for the latest instance of "AFK - ___ " from that day (EST)
@@ -44,6 +45,8 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 
 
 - *Please take advantage of the ability to add specific losses instead of having to recalculate the value itself.*
+- Be sure to use the correct emojis to "fill out" the player report of the afk
+     -add the ✅ when completed along with the corresponding number of times afk in the particular day using: :one: ; :two: ; etc... *remember to use* 🔁 *for repeats of previous reports*
 
 > **TL;DR: Don't go AFK...**  
 
