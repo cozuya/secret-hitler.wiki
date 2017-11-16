@@ -141,6 +141,7 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 - FreeLaxative 🌀
 - Idrissa 🌀
 - jazz 🌀
+- jdudle3 🌀
 - TheJustStopO 🌀
 - maki2 🌀
 - Max (Editor) 🔰
