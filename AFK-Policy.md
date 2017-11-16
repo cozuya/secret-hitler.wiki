@@ -44,9 +44,9 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
          |  coz  |  x/x/x  xx:xx  | setLosses-x |    DFinn    | xx.xxx.xxx.xx |     -'x'     |
 
 
-- *Please take advantage of the ability to add specific losses instead of having to recalculate the value itself.*
+*Please take advantage of the ability to add specific losses instead of having to recalculate the value itself.*
 - Be sure to use the correct emojis to "fill out" the player report of the afk
-     -add the ✅ when completed along with the corresponding number of times afk in the particular day using: :one: ; :two: ; etc... *remember to use* 🔁 *for repeats of previous reports*
+  -  add the ✅ when completed along with the corresponding number of times afk in the particular day using: :one: ; :two: ; etc... *remember to use* 🔁 *for repeats of previous reports*
 
 > **TL;DR: Don't go AFK...**  
 
