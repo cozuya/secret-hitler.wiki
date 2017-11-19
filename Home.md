@@ -29,7 +29,16 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.10.1 released 11-14-2017*
+> ### **Current Version:** *Version 0.10.2 released 11-19-2017*
+
+**Bug fix patch:**
+Mobile devices should work better, hopefully fixes to some of the chat scrolling issues, start game sound should be back, gamenotes text readable again.
+
+**Next up: more bug fixes...**   
+
+***
+
+> ### *Version 0.10.1 released 11-14-2017*
 
 **Bug fix patch:**
 - Removed tourney and blind mode from create game - they're not ready yet.
