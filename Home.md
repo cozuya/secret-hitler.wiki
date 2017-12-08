@@ -32,7 +32,7 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 > ### **Current Version:** *Version 0.10.4 released 12-6-2017*
 
 **New feature: private-game-only accounts**
-![Private Account Sign-up](https://cdn.discordapp.com/attachments/342005757400842242/388724291039920130/Screenshot_2017-12-08_11.03.31.png)
+![Private Account Sign-up](https://cdn.discordapp.com/attachments/342005757400842242/388725255109214212/Screenshot_2017-12-08_11.03.31.png)
 When signing up for an account, you can now make a new type of account - one that can only create and sit in private games. That account name does not appear in the userlist on the right sidebar, cannot use general chat, cannot set custom game names, and when a non-moderator views a game that player is playing in, their real username is obscured. Please use these if you're just visiting. Please note that I'm not condoning breaking the site rules, but this is just easier for everyone…
 
 **New feature: gamelist checkbox filters**
