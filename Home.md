@@ -29,7 +29,25 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.10.2 released 11-19-2017*
+> ### **Current Version:** *Version 0.10.4 released 12-6-2017*
+
+**New feature: private-game-only accounts**
+![Private Account Sign-up](https://cdn.discordapp.com/attachments/342005757400842242/388724291039920130/Screenshot_2017-12-08_11.03.31.png)
+When signing up for an account, you can now make a new type of account - one that can only create and sit in private games. That account name does not appear in the userlist on the right sidebar, cannot use general chat, cannot set custom game names, and when a non-moderator views a game that player is playing in, their real username is obscured. Please use these if you're just visiting. Please note that I'm not condoning breaking the site rules, but this is just easier for everyone…
+
+**New feature: gamelist checkbox filters**
+Self explanatory - the increased traffic from our new clover friends have made these necessary. Because I'm lazy and did this quickly you'll have to redo these every time you revert to the gamelist view, sorry. I'll make it persist next patch.
+
+**Other:**
+•	Bug fix: Players seated in a game that has been remade can no longer hit the remake button, screwing everything up/bouncing between games.
+•	Bug fix: Private games that get remade now correctly transfers over the old game's password, as expected.
+•	Bug fix: Observing a game when someone is executed no longer crashes your browser..
+•	Players in private games can no longer report players.
+•	Game UIDs always start with a capital letter.   
+
+***
+
+> ###*Version 0.10.2 released 11-19-2017*
 
 **Bug fix patch:**
 Mobile devices should work better, hopefully fixes to some of the chat scrolling issues, start game sound should be back, gamenotes text readable again.
