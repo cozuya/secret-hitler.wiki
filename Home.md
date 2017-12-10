@@ -29,7 +29,22 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.10.4 released 12-6-2017*
+> ### **Current Version:** *Version 0.10.5 released 12-9-2017*
+
+**New feature: player blacklist**
+If you'd like to blacklist a player, go to their profile via the playerlist or search from your settings page, and click the new button. This has 2 effects: it prevents them from joining games you have made, and also gives them a new color for you so that you can avoid games they are in. Abuse of this feature for public games will result in a ban.
+
+**New setting and moderation action: converting a player from normal/public to private-game-only**
+If you'd like to be an anonymous player (or not be) you can now toggle this gamesetting (cog icon in upper right) - this can only happen once every 18 hours. This action will log you out.
+
+**New gametype: only private-game-only players allowed**
+For anonymous players, there is a new checkbox while creating a game that only allows other anonymous players to take a seat. Non-anonymous players will not see these games on the list.
+- Private, and private only games now have an icon on the gameslist and in games themselves.
+- Gamelist filters will now remember your settings when leaving and then returning to the gamelist view.   
+
+***
+
+> ### *Version 0.10.4 released 12-6-2017*
 
 **New feature: private-game-only accounts**
 ![Private Account Sign-up](https://cdn.discordapp.com/attachments/342005757400842242/388725255109214212/Screenshot_2017-12-08_11.03.31.png)
