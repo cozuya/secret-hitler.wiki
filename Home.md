@@ -77,7 +77,7 @@ Self explanatory - the increased traffic from our new clover friends have made t
 
 ***
 
-> ###*Version 0.10.2 released 11-19-2017*
+> ### *Version 0.10.2 released 11-19-2017*
 
 **Bug fix patch:**
 Mobile devices should work better, hopefully fixes to some of the chat scrolling issues, start game sound should be back, gamenotes text readable again.
