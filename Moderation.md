@@ -101,7 +101,7 @@ See for yourself (whether in game or through screen shots) if the claims appear 
 
 Make sure you have the users attention and inform them that their behavior is bannable and that they need to shape up.
 
-Make note of this both on the [Discord's private moderation chat](https://discord.gg/FXDxP2m) and in the Moderation Log on the site.
+Make note of this both on the [Discord's private moderation chat](https://discord.gg/secrethitlerio) and in the Moderation Log on the site.
 
 If this is a second offense give a stern warning and make second note.
 
