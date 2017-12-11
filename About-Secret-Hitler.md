@@ -32,6 +32,14 @@ Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to
 
 Everything in the general terms of use, plus: no pornography or anything nsfw, no nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is..).
 
+### Terms of Use *(IP addresses)*
+
+Moderators have access to see your IP address on a private moderation panel. This is used solely to guard against cheating and is never publically available.
+
+### Terms of Use *(private games)*
+
+While some leeway may be given at moderator discretion, private games are still subject to the above site rules. Private games are not really private in that anyone can observe them, but only seated players and moderators can see chat.
+
 ### Attribution
 
 **Secret Hitler** is designed by Max Temkin (Cards Against Humanity, Humans vs. Zombies) Mike Boxleiter (Solipskier, TouchTone), Tommy Maranges (Philosophy Bro) and illustrated by Mackenzie Schubert (Letter Tycoon, Penny Press).
