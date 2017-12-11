@@ -32,7 +32,9 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 > ### **Current Version:** *Version 0.10.6 released 12-10-2017*
 
 **New game type: blind mode**
+
 ![blind](https://cdn.discordapp.com/attachments/342005757400842242/389599349660844034/blind.png)
+
 Games with this option enabled will anonymize players - players do not have their names displayed (or colors/cardbacks) until the game is complete.
 
 **New gamelist filters**
