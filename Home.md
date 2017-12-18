@@ -29,7 +29,29 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.10.6 released 12-10-2017*
+> ### **Current Version:** *Version 0.10.7 released 12-18-2017*
+
+**Rebalance update in create game**
+When creating a game, you no longer have the option to rebalance all 6/7/9p games - instead, you can pick individually via new checkboxes which game sizes you would like rebalanced.
+![new-rebalance](https://cdn.discordapp.com/attachments/342005757400842242/392440960174522368/new-rebalance.png)
+
+**Blind mode update**
+Blind mode now assigns every player a random adjective + animal name, instead of just being blank/their number. Please let me know if you find this to be more playable/any other feedback. Also, it no longer shows who is seated or their cardbacks in the gamelist/lobby.
+
+**New create game option: disable observer chat**
+Toggle this on to prevent observers from chatting at all in your new game. No icon for this as thats starting to get huge (though you will see that in these games, the internal chat filter for observers is not present).
+
+**Other items**
+- Gamelist filters now correctly show the toggled state after leaving and coming back to the list, and there is new and obvious UI for that feature.
+- "Show chats" button in replays should work now (no longer crash the browser/require refresh).
+- When you search for a profile from the settings view, your URL will correctly update to show the player's name.
+- Moderators now have a new sitewide "disable game creation" setting - this will be used when planned updates are about to happen. I'm lazy and there's no UI for it, the button will just not do anything so uh don't panic.
+- Players with exactly 50 games played are no longer grey in the player list.
+- There's some chance I completely broke replays in this update... if so please don't hassle me/the mods, I will work on a fix immediately.   
+
+***
+
+> ### *Version 0.10.6 released 12-10-2017*
 
 **New game type: blind mode**
 
