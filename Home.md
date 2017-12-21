@@ -33,16 +33,19 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 **New feature: tournament mode!**
 When making a game, you now have the option to instead make a new tournament lobby.
+
 ![tournament-creategame-slider](https://cdn.discordapp.com/attachments/342005757400842242/393534540787744768/tournament-creategame-slider.png)
+
 The tournament feature will start 2 tables of a game when 14, 16, or 18 people have signed up. When the 2nd game completes, a final table is created with the winners of both games. Please make sure you have the time set aside to play 2 full games before joining a tournament queue. If you're good. ;)
 
-Winners of the final table receive a new crown icon next to their name that lasts for 3 hours, and are sorted to top of the player list under mods. Yes, you can accumulate multiple crowns. Get 3+ and you'll be above mods and editors! But not admins :)
+Winners of the final table receive a new crown icon next to their name that lasts for 3 hours, and are sorted to top of the player list under mods. Yes, you can accumulate multiple crowns. Get 3+ and you'll be above mods and editors! But not admins :) ~ >:(
 
 In tournament round one tables, the remake button has turned into a "cancel tournament" button, please use this if there is an afk and both tables will be stopped. Its not an ideal solution but its what we can do.
 
 This feature is a big change, and there's likely going to be issues with it, as my professional QA department is my cat. Other than disable observer chat, you can use all other normal game settings for tournament mode with one caveat - in the unlikely event that you play a 6p final table, it will always be rebalanced.
 
 **New player setting: disable tournament crowns**
+
 Duh.
 
 **Other items**
