@@ -29,7 +29,31 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.10.7 released 12-18-2017*
+> ### **Current Version:** *Version 0.11.0 released 12-21-2017*
+
+**New feature: tournament mode!**
+When making a game, you now have the option to instead make a new tournament lobby.
+![tournament-creategame-slider](https://cdn.discordapp.com/attachments/342005757400842242/393534540787744768/tournament-creategame-slider.png)
+The tournament feature will start 2 tables of a game when 14, 16, or 18 people have signed up. When the 2nd game completes, a final table is created with the winners of both games. Please make sure you have the time set aside to play 2 full games before joining a tournament queue. If you're good. ;)
+
+Winners of the final table receive a new crown icon next to their name that lasts for 3 hours, and are sorted to top of the player list under mods. Yes, you can accumulate multiple crowns. Get 3+ and you'll be above mods and editors! But not admins :)
+
+In tournament round one tables, the remake button has turned into a "cancel tournament" button, please use this if there is an afk and both tables will be stopped. Its not an ideal solution but its what we can do.
+
+This feature is a big change, and there's likely going to be issues with it, as my professional QA department is my cat. Other than disable observer chat, you can use all other normal game settings for tournament mode with one caveat - in the unlikely event that you play a 6p final table, it will always be rebalanced.
+
+**New player setting: disable tournament crowns**
+Duh.
+
+**Other items**
+- Thanks to contributor Rex1234, you can now access your profile directly by clicking on your name next to the settings cog.
+- Hovering over a player's name in game now shows their name in the "report" description text (in case they have lots of crowns).
+
+**Next up**: any issues with tournaments, and most likely, a 3rd and 4th tier of playerlist sort for tournaments and rainbow tournaments. After that, probably seasons as its a small change and optional and extends the life of the game.   
+
+***
+
+> ### *Version 0.10.7 released 12-18-2017*
 
 **Rebalance update in create game**
 When creating a game, you no longer have the option to rebalance all 6/7/9p games - instead, you can pick individually via new checkboxes which game sizes you would like rebalanced.
