@@ -29,7 +29,26 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.11.0 released 12-21-2017*
+> ### **Current Version:** *Version 0.11.1 released 12-22-2017*
+
+**Tournament mode re-enabled.. we'll see how I messed it up this time.**
+
+**A bug that allowed presidents/chancellors to chat during election period by tabbing to the input bar has been fixed.**
+
+**New chat enhancements! See below.**
+
+- Words surrounded by * (single asterisk) are italic.
+- Words surrounded by ** (double asterisk) are bold.
+- Words surrounded by __ (double underscore) are underlined.
+- Words surrounded by ~~ (double tilde/grave) are stricken through.
+
+**Puts on professional chatroom application developer hat: please note that this only works on __words__, i.e. text that is separated by spaces, not multiple words. If you want that, you'll (for now..) need to surround each word with the above. Also, you can only have one of these effects per word.**
+
+**The "unchangeable election vote" thing is a bug, not a feature, I'll fix that soon.**
+
+***
+
+> ### *Version 0.11.0 released 12-21-2017*
 
 **New feature: tournament mode!**
 When making a game, you now have the option to instead make a new tournament lobby.
