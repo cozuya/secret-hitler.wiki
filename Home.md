@@ -29,7 +29,38 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.11.1 released 12-22-2017*
+> ### **Current Version:** *Version 0.12.0 released 12-31-2017*
+
+**New feature: seasonal mode!**
+
+*Important note: your stats are not gone. Read below before panicking.*
+
+Like many other esport games, seasonal mode has come to sh.io. What this means as that there are now two tiers of player records, seasonal (which starts today) and overall. At the beginning of a season, the seasonal tier is wiped of wins and losses, and should last about 3 months (some tweaking may occur).
+
+When you play a game from now on, its result is added to your overall record and your current seasonal record. Seasonal mode is opt-out, and affects you only - go to your player settings screen to disable it, and your and other player's overall records and name colors will be shown to you instead, just like before this patch. Note: players who have achieved rainbow status do not have to play 50 games to play rainbow games in new seasons, and will still have cardbacks enabled. Yes I realize this somewhat paradoxically will make rainbow games non rainbow so to speak at least for some time. Your profile will not be affected, for now.
+
+Some fun rewards/leaderboards/stats for doing well in seasons are planned for the near future.
+
+**Tournament mode re-re-enabled.. we'll see if this one takes..**
+
+**New feature: rainbow games now count towards standard winrate.**
+
+This has been requested a lot lately, we'll see how this goes/how people like it for season 1. The poll on this was split, let’s give this a shot.
+
+**Other items:**
+
+- Thanks to a pull request, the fascist/lib card icons are now randomized correctly i.e. liberal with pencil mustache/snake in a suit fascist can now appear in any game, not just 9/10p games.
+- Thanks to the same PR, claims now are filtered into the "game" internal chat filter.
+- Thanks to a PR, replays have been worked on and fixed! If you see more issues, please alert us. In addition the role cards are no longer all the same at the end of replays.
+- The above work was done by contributor STOshka/AlexSTO. Awesome!
+- In blind mode games, hovering on a player's name no longer shows you who they are..
+- You can now report players in blind mode. Reminder: blind mode is not an excuse to break site rules.
+- In a consensus vote on elections (everyone votes the same), the ja/nein cards are visible for a much shorter period of time, getting on with it.
+- A bug that prevented players from remaking a game more than once has been fixed.
+- The weird selection bug on elections ja/nein has been fixed, was hotfixed about a week ago but you had to have cleared your cache.
+- Say goodbye for now to Santa Hitler.
+
+> ### *Version 0.11.1 released 12-22-2017*
 
 **Tournament mode re-enabled.. we'll see how I messed it up this time.**
 
