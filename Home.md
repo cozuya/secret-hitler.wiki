@@ -29,7 +29,16 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.12.0 released 12-31-2017*
+> ### **Current Version:** *Version 0.12.1 released 1-3-2017*
+
+- Players with less than 5 completed games can no longer chat in general chat, chat as an observer, or make player reports.
+- Thanks to a contributor, rebalanced games now show up correctly on the status bar while in a game.
+- Blind mode no longer shows tournament crowns..
+- Please welcome new mods RavenCaps and JerMej1s.   
+
+***
+
+> ### *Version 0.12.0 released 12-31-2017*
 
 **New feature: seasonal mode!**
 
