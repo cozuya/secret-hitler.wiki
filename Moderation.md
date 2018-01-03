@@ -150,11 +150,13 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 - Idrissa 🌀
 - jazz 🌀
 - jdudle3 🌀
+- JerMej1s 🌀
 - TheJustStopO 🌀
 - maki2 🌀
 - Max (Editor) 🔰
 - Moranki 🌀
 - Number5 🌀
 - Ophxlia 🌀
+- RavenCaps 🌀
 - Rose 🌀
 - Stine (Administrator) 📛
