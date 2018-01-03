@@ -156,7 +156,6 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 - TheJustStopO 🌀
 - maki2 🌀
 - Max (Editor) 🔰
-- Moranki 🌀
 - Number5 🌀
 - Ophxlia 🌀
 - RavenCaps 🌀
