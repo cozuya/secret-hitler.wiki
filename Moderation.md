@@ -99,6 +99,8 @@ There is a yellow chat bubble button in the upper right corner.  If a player has
 
 Clicking on the yellow chat bubble brings them to the reports panel detailing all reports made.
 
+While in the report panel there is a toggle option to "check" that the report has been handled appropriately titled **Resolved**.  Feel free to make use of this feature (or use the discord report channel and appropriate emoji reactions) 
+
 ## Current Ban Procedure
 
 **Here is the agreed upon banning procedure**
