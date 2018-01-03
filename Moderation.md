@@ -43,9 +43,9 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 >
 > ### Terms of Use *(IP addresses)*
 >
->Moderators have access to see your IP address on a private moderation panel. This is used solely to guard against cheating and is never publically available.
+>Moderators have access to see your IP address on a private moderation panel. This is used solely to guard against cheating and is never publicly available.
 >
->Terms of Use *(private games)*
+> ### Terms of Use *(private games)*
 >
 >While some leeway may be given at moderator discretion, private games are still subject to the above site rules. Private games are not really private in that anyone can observe them, but only seated players and moderators can see chat.
 
