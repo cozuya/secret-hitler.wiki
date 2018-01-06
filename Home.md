@@ -29,7 +29,23 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.12.1 released 1-3-2017*
+> ### **Current Version:** *Version 0.12.2 released 1-6-2017*
+
+**New feature: gamechat shows remaining policies (in order) at end of game.**
+
+![remainingpolicies](https://cdn.discordapp.com/attachments/342005757400842242/399262824892989450/remainingpolicies.png)
+
+**New feature: blind mode now works in tournaments.**
+
+**Other items:**
+- Previous update with players with less than 5 games played being unable to chat in general chat or observer mode has been reduced to be just 1 game played.
+- More fixes to replay issues.
+- Blind mode now shows the player's alias when claiming.
+- An internal UI change has taken place, will hopefully resolve some issues with general chat bouncing around for some users and iOS problems as well.   
+
+***
+
+*Version 0.12.1 released 1-3-2017*
 
 - Players with less than 5 completed games can no longer chat in general chat, chat as an observer, or make player reports.
 - Thanks to a contributor, rebalanced games now show up correctly on the status bar while in a game.
