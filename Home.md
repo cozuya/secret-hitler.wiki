@@ -29,7 +29,17 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.12.2 released 1-6-2017*
+> ### **Current Version:** *Version 0.12.3 released 1-6-2017*
+
+**New feature: rerebalanced 9p games.**
+
+Due to 9p, even rebalanced, being way too easy for fascists, the newly rebalanced 9p games will have a "phantom" liberal policy already enacted at the start of the game, in addition to one less fascist policy. There will still be 6 liberal policies in the deck to start.
+
+- The broken UI on the playerlist has been fixed.
+- Sorting of grey players on the playerlist had a bug which caused it to be really broken - now fixed.
+- The chat lock scroll issue has been fixed.
+
+> ### *Version 0.12.2 released 1-6-2017*
 
 **New feature: gamechat shows remaining policies (in order) at end of game.**
 
