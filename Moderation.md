@@ -148,7 +148,6 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 - coz (Administrator) 📛
 - DFinn (Editor) 🔰
 - Faaiz1999 (Editor)🔰
-- FreeLaxative 🌀
 - Idrissa 🌀
 - jazz 🌀
 - jdudle3 🌀
