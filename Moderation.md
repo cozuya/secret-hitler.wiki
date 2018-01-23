@@ -149,6 +149,7 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 - DFinn (Editor) 🔰
 - Faaiz1999 (Editor)🔰
 - Idrissa 🌀
+- Invidia 🌀
 - jazz 🌀
 - jdudle3 🌀
 - JerMej1s 🌀
