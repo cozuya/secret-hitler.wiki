@@ -148,7 +148,7 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 - coz (Administrator) 📛
 - Faaiz1999 (Editor)🔰
 - Idrissa 🌀
-- Invidia 🔰
+- Invidia (Editor) 🔰
 - jazz 🌀
 - jdudle3 🌀
 - JerMej1s 🌀
