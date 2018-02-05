@@ -17,6 +17,9 @@
 **[AFK Policy](https://github.com/cozuya/secret-hitler/wiki/AFK-Policy)**
   -  How we handle AFK'ers.
 
+**[Terms and Guidelines](https://github.com/cozuya/secret-hitler/wiki/Terms-and-Guidelines)**
+  -  Additional terms and guidelines.
+
 **[Strategy Notes](https://github.com/cozuya/secret-hitler/wiki/Strategy-Notes)**
   -  Helpful strategy notes.
 
