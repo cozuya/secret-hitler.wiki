@@ -1,6 +1,9 @@
-# Terms and Guidelines
+![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
 ***
+
+# Terms and Guidelines
+
 _Note: All rights regarding play on the services of secrethitler.io are reserved. No rights can be claimed from these terms and guidelines, they only serve as a line for the team to moderate and manage the game._
 
 1. Constitution of Policies (approved 5/2/2018 in issue #652)
