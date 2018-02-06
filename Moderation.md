@@ -142,7 +142,6 @@ Editors are a tier above Moderators and therefore have more powers and overall i
 ***
 ### List of current Moderators:
 
-- cayseron 🌀
 - cbell (Editor) 🔰
 - Costley 🌀
 - coz (Administrator) 📛
