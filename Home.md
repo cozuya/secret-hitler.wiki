@@ -29,7 +29,22 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.12.3 released 1-6-2017*
+> ### **Current Version:** *Version 0.12.4 released 2-3-2018*
+
+**New feature: rebalanced 9p games (again).**
+Now, they start with 2 less fascist policies in the deck. The stats page should be updated.
+
+**Now, they start with 2 less fascist policies in the deck. The stats page should be updated.**
+
+**Other items:**
+ - The site should look a bit better at smaller screen widths outside of games.
+ - The discord widget in general chat now works again.
+ - "Show chats" button in replays works again.
+ - The how to play page on the website has been updated with new content.
+ - Many "behind the scenes" moderation tools have been implemented.
+ - Please welcome new editor Invidia.
+
+> ### *Version 0.12.3 released 1-6-2017*
 
 **New feature: rerebalanced 9p games.**
 
