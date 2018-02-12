@@ -125,7 +125,8 @@ However there are special situations that should be banned right away (as long a
 
 ## 🔰Editor
 
-Editors are a tier above Moderators and therefore have more powers and overall influence. nsff long live dfinn <3  Below are listed the extra powers Editors have:
+Editors are a tier above Moderators and therefore have more powers and overall influence.
+Below are listed the extra powers Editors have:
 
 **Set wins/losses** - Instead of a comment, put a number to set a players stats.  Please do not misuse this for fun.  *Too much.*
 
