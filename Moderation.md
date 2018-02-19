@@ -144,19 +144,20 @@ Below are listed the extra powers Editors have:
 ### List of current Moderators:
 
 - cbell (Editor) 🔰
-- Costley 🌀
 - coz (Administrator) 📛
 - Faaiz1999 (Editor)🔰
 - Idrissa 🌀
 - Invidia (Editor) 🔰
-- jazz 🌀
 - jdudle3 🌀
 - JerMej1s 🌀
 - TheJustStopO 🌀
 - maki2 🌀
 - Max (Editor) 🔰
+- MrEth3real 🌀
 - Number5 🌀
 - Ophxlia 🌀
 - RavenCaps 🌀
 - Rose 🌀
+- safi 🌀
 - Stine (Administrator) 📛
+- Wilmeister 🌀
