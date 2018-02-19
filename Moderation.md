@@ -145,7 +145,7 @@ Below are listed the extra powers Editors have:
 
 - cbell (Editor) 🔰
 - coz (Administrator) 📛
-- Faaiz1999 (Editor)🔰
+- Faaiz1999 (Editor) 🔰
 - Idrissa 🌀
 - Invidia (Editor) 🔰
 - jdudle3 🌀
