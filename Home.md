@@ -50,6 +50,8 @@ Select this to play a game where the results do not affect the player's wins or 
 **New feature: rebalanced 9p games (again).**
 Now, they start with 2 less fascist policies in the deck. The stats page should be updated.
 
+**New feature: games being remade will now show player roles briefly (thanks to Z3r0-K0ol on github.)**
+
 **Other items:**
  - The site should look a bit better at smaller screen widths outside of games.
  - The discord widget in general chat now works again.
