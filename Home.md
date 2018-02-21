@@ -29,7 +29,23 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 ## Changelog  
 
-> ### **Current Version:** *Version 0.12.4 released 2-3-2018*
+> ### **Current Version:** *Version 0.12.5 released 2-20-2018*
+
+**Bug fix: replays are back!**
+Thanks to a contribution a long standing bug in replays has been fixed and should work for all recent games.
+
+**New feature: 3 new emojis - ThumbsUp, CNH, and Shrug. Check them out.**
+
+**New feature: casual game mode setting.**
+Select this to play a game where the results do not affect the player's wins or losses.
+
+**Other items:**
+ - Thanks to a contribution, tournament crowns are no longer visible in blind mode.
+ - Please welcome new moderators safi, Wilmeister, and MrEth3real.
+ - Stats for rebalanced (-2 fascist policy) 9 player games might be working tomorrow.. (data collection occurs at 4am)
+ - There's a new poll on the polls page re: length of seasons
+
+> ### *Version 0.12.4 released 2-3-2018*
 
 **New feature: rebalanced 9p games (again).**
 Now, they start with 2 less fascist policies in the deck. The stats page should be updated.
