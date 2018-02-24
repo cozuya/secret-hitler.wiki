@@ -28,6 +28,10 @@ We securely store your encrypted password that is not accessible by anyone inclu
 
 Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the game chat or screenshotting/uploading your role. No TOR users - if you have a legitimate issue where you need to use TOR, contact the moderators. No homophobic/racist/sexist/Nazi/hate speech/anti-Semitic stuff. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
 
+### Terms of Use *(usernames)*
+
+Usernames must not consist of ethnic slurs, religious intolerance, or content that is pornographic, obscene, or abusive. Usernames that do not adhere to these rules may be toggled to private-games-only or banned by moderators, however, memey usernames such as "HutlerDidNothingWrong" or "dickbutt" are permissible. If you wish to sign up with a username that is not allowed, please do us all a favor and toggle on "Private game player only" when setting up an account.
+
 ### Terms of Use *(player uploaded cardbacks)*
 
 Everything in the general terms of use, plus: no pornography or anything nsfw, no nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is..).
