@@ -46,8 +46,6 @@
 
 **>[Bug Report](https://github.com/cozuya/secret-hitler/issues)**  
 
-**>Contact us: *secrethitlerio@gmail.com***  
-
 ***
 ![Red](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
 ***
