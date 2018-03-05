@@ -151,7 +151,6 @@ Below are listed the extra powers Editors have:
 - jdudle3 🌀
 - JerMej1s 🌀
 - TheJustStopO 🌀
-- maki2 🌀
 - Max (Editor) 🔰
 - MrEth3real 🌀
 - Number5 🌀
