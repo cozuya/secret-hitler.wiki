@@ -1,10 +1,10 @@
-![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
+﻿![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
 ***
 
-# 🌀Moderation Guidelines (living document) v15 12/10/2017:
+# 🌀Moderation Guidelines:
 
-***To apply or leave any comments please visit the issue page here: [Moderation Application Page](https://github.com/cozuya/secret-hitler/issues/66)***
+***We are NOT currently seeking applicants at this time. When we do seek applicants, a [GitHub issue](https://github.com/cozuya/secret-hitler/issues) will be opened and the direct link for that specific issue will be added to this page.***
 
 
 > - [List of current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#list-of-current-moderators)
@@ -41,9 +41,9 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 > 
 >Everything in the general terms of use, plus: no pornography or anything nsfw, no Nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is...)
 >
-> ### Terms of Use *(IP addresses)*
+> ### Terms of Use *(usernames)*
 >
->Moderators have access to see your IP address on a private moderation panel. This is used solely to guard against cheating and is never publicly available.
+>Usernames must not consist of ethnic slurs, religious intolerance, or content that is pornographic, obscene, or abusive. Usernames that do not adhere to these rules may be toggled to private-games-only or banned by moderators, however, memey usernames such as "HutlerDidNothingWrong" or "dickbutt" are probably OK. If you wish to sign up with a username that is not allowed, please do us all a favor and toggle on "Private game player only" when setting up an account.
 >
 > ### Terms of Use *(private games)*
 >
@@ -141,22 +141,27 @@ Below are listed the extra powers Editors have:
 **Reset server (double click)** - Resets the server. Use sparingly!
 
 ***
-### List of current Moderators:
+### List of the current 🔰🌀 moderators (15):
 
-- cbell (Editor) 🔰
-- coz (Administrator) 📛
-- Faaiz1999 (Editor) 🔰
-- Idrissa 🌀
-- Invidia (Editor) 🔰
-- jdudle3 🌀
-- JerMej1s 🌀
-- TheJustStopO 🌀
-- Max (Editor) 🔰
-- MrEth3real 🌀
-- Number5 🌀
-- Ophxlia 🌀
-- RavenCaps 🌀
-- Rose 🌀
-- safi 🌀
-- Stine (Administrator) 📛
-- Wilmeister 🌀
+#### 📛Administrators (2): 
+- 📛coz 
+- 📛Stine 
+
+#### 🔰Editors (4): 
+- 🔰cbell 
+- 🔰Faaiz1999 
+- 🔰Invidia 
+- 🔰Max 
+
+#### 🌀Moderators (11): 
+- 🌀Idrissa 
+- 🌀jdudle3 
+- 🌀JerMej1s  
+- 🌀MrEth3real 
+- 🌀Number5 
+- 🌀Ophxlia 
+- 🌀RavenCaps 
+- 🌀Rose 
+- 🌀safi 
+- 🌀TheJustStopO 
+- 🌀Wilmeister 
