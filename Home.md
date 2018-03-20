@@ -7,9 +7,21 @@
 
 *Go ahead and fork us and give us a star!*
 
-Be sure to follow our **[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler#terms-of-use-general)** otherwise you can be subject to a ban.
+**To clone this wiki locally, run the following command line in your cmd:**
+
+> git clone https://github.com/cozuya/secret-hitler.wiki.git
+
+*We appreciate any helpful contributions to help improve this wiki to be most useful to the Secret Hitler.io Community.*
+
+*Also by cloning the master repository for the site locally, you are provided with a secret-hitler/wiki folder with all of the wiki pages and their code to view/edit. Feel free to help contribute in this way by sending your changes as [pull requests](https://github.com/cozuya/secret-hitler/pulls) to improve this wiki.*
+
+> git clone https://github.com/cozuya/secret-hitler.git
+
+### Be sure to follow our **[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler#terms-of-use-general)** otherwise you can be subject to a ban.
 
 >**Join us on [Discord!](https://discord.gg/secrethitlerio)**
+
+>**Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
 
 ![banner](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
 ***
@@ -25,7 +37,7 @@ After that, if they have less than 52% win rate, their player color varies betwe
 
 Additionally, if a player has at least 50 games played *and* a win rate of 52% or higher, their player color ranges from **light purple** to **dark purple** depending on how high it is. The highest tier is 70%.
 
-Also, Administrators have a **red** color and are always on top; Editors, placed under Administrators, have an **aqua** color with a red (E); and Moderators, placed under Editors, have a **blue** color with a white (M). Contributors get a special **orange** color as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're orange.
+Also, Administrators have a **red** color and are always on top; Editors, placed under Administrators, have a special **rainbow** range of chosen colors with a red (E); and Moderators, placed under Editors, have a **blue** color with a light red (M). Contributors get a special **orange** color as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're orange.
 
 ## Changelog  
 
@@ -632,3 +644,4 @@ between "regular" and "rainbow". Effectively, rainbow players get to "start over
 For rainbow games, your wins and losses are in a different tier, that does not affect your regular game winrate or player color. "Rainbow rewards" may come in at some point.
 
 Also in this release, the karma system has been temporarily disabled due to griefers exploiting it. The next major feature is player moderation, where I will be enlisting some of our regular players to help out in getting rid of griefers and trolls. This isn't all that hard and will be coming soon, and hopefully guarantee a better playing experience for everyone. Please check the GitHub issue if you are interested in helping out.
+
