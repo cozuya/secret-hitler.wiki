@@ -120,6 +120,8 @@
 
 ### version 0.13:
 
+- timed game mode
+
 - saveable player notes
 
 - ping notifications for afk players
@@ -128,10 +130,6 @@
 
 
 ### future:
-
-- (#205) player notes
-
-- (#204) notes enhancements
 
 - (#198) game creator should have extra powers - kick/pause timer/etc
 
