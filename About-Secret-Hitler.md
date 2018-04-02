@@ -2,11 +2,11 @@
 
 ***
 
-# [About Secret Hitler IO](https://www.secrethitler.io/about)
+# [About Secret Hitler IO](https://secrethitler.io/about)
 
 You can contact the developer at chris.v.ozols@gmail.com. Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool orange name!
 
-Application designed and developed from the original board game by [Chris Ozols](http://www.twolongos.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Contact me via [email](mailto:chris.v.ozols@gmail.com), [discord channel](https://discord.gg/secrethitlerio), or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
+Application designed and developed from the original board game by [Chris Ozols](http://www.TwoLongOs.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Contact me via [email](mailto:chris.v.ozols@gmail.com), [discord channel](https://discord.gg/secrethitlerio), or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
 
 ### Privacy Policy
 
@@ -28,28 +28,29 @@ Everything in the general terms of use, plus: no pornography or anything not saf
 
 While some leeway may be given at moderator discretion, private games are still subject to the above site rules. Private games are not really private in that anyone can observe them, but only seated players and moderators can see chat. If you are here only to play private games and desperately need to call people NSFW things in chat or name yourself inappropriately, please make sure you check the "private game only" option when signing up, or convert yourself to that option in the game settings screen.
 
-### Attribution:
+### License and Attribution:
 
-**Secret Hitler** is designed by Max Temkin, Mike Boxleiter, Tommy Maranges and illustrated by Mackenzie Schubert.
+**Secret Hitler** is designed by Max Temkin (Cards Against Humanity, Humans vs. Zombies) Mike Boxleiter (Solipskier, TouchTone), Tommy Maranges (Philosophy Bro) and
+illustrated by Mackenzie Schubert (Letter Tycoon, Penny Press).
 
-This game is attributed as per the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
+This game is licensed as per the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
 
 ### This application is built with:
 
-#### Front End:
+#### Front end:
 
-React, Redux, Sass, SemanticUI, SocketIO.
+React, Redux, Sass, Semantic UI, jQuery, SocketIO.
 
-#### Back End:
+#### Back end:
 
 Node, Express, Pug, Passport, Mongodb with Mongoose, SocketIO.
 
 ### Alterations to the original game:
 
-- Minor image alterations and editing.
+- Minor image alterations and editing (assets available upon request).
 
 - Veto power is slightly adjusted so that chancellors need to select a policy prior to saying yes or no to vetoing that policy.
 
-- Adapted the [rules webpage](https://www.secrethitler.io/rules) slightly to account for online vs physical play.
+- Adapted the [rules explanation](https://secrethitler.io/rules) to account for online vs physical play.
 
-- There is an option when players make a game to "rebalance" the 6, 7 and 9 player games - 6p starts with a fascist policy already enacted, the other 2 starts with one less fascist policy in the deck. Players (and results from analyzing statistics) have noted that these game modes are the worst balanced and not fun to play with the original ruleset.
+- There is an option when players make a game to "rebalance" the 6, 7 and 9 player games - 6p starts with a fascist policy already enacted, 7p starts with one less fascist policy in the deck, 9p starts with two less facist policies in the deck. Players (and results from analyzing statistics) have noted that these game modes are not balanced well in the original ruleset.
