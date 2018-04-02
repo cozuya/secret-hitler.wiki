@@ -43,8 +43,7 @@ Also, Administrators have a **red** color and are always on top; Editors, placed
 
 > ### **Current Version:** *Version 0.13.0 released 4-1-2018*
 
-**Season 2 has begun**
-Seasonal awards have been implemented: the top 60 players with more than 150 wins in season 1 have been separated into 3 tiers, and receive special award flair on the lines of gold/silver/bronze.
+**Season 2 has begun.** Seasonal awards have been implemented: the top 60 players with more than 150 wins in season 1 have been separated into 3 tiers, and receive special award flair on the lines of gold/silver/bronze.
 This flair can be disabled via the disable tournament crowns setting which has been renamed to disable tournament crowns and seasonal awards.
 
 **Congratulations to the top players of season 1 (more than 150 wins):**
@@ -57,18 +56,19 @@ This flair can be disabled via the disable tournament crowns setting which has b
  - BunchOfAnima 60% wr
  - Zeek 60% wr
 
-**New feature: player notifications (pings)**
-When you enter the site for the first time, you will receive a notification that looks like this:
+**New feature: player notifications (pings)** When you enter the site for the first time, you will receive a notification that looks like this:
 
 ![Screenshot](https://secrethitler.io/images/notification-permission.png)
+
 Obviously not localhost..
+
 If you enable this feature, other seated players may now send you (and you may as well) a "wake up" notification. If someone types in "Ping5", the player in seat 5, if notifications are enabled, will see a screen like this (on their operating system, not their browser):
+
 ![Screenshot](https://secrethitler.io/images/notification.png)
 
 Players may use the ping feature only once every 3 minutes, and only in games you're seated in that have been started. This feature is only to be used for players who appear AFK - do not abuse this feature. Reminder: if you wind up finding these irritating, you can revoke permission for them in your browser settings.
 
-**New feature: one time name change.**
-Dislike your old name, but want to keep your stats and profile? Hit the big new big red button on your settings page to change your name. This only works once per account so choose wisely.
+**New feature: one time name change.** Dislike your old name, but want to keep your stats and profile? Hit the big new big red button on your settings page to change your name. This only works once per account so choose wisely.
 
 **Other items:**
  - New emotes courtesy of contributor LordVader! ThinkFace, PIZZA, ExpressionlessFace, PopCorn, RedHeart. They are in the popup menu as well of course.
