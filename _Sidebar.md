@@ -3,13 +3,16 @@
 ## Pages
 
 **[Home](https://github.com/cozuya/secret-hitler/wiki)**
-  -  Home page for wiki
+  -  Home page for wiki.
 
 **[Read Me Page](https://github.com/cozuya/secret-hitler/wiki/Read-Me)**
   -  Development read me info.
 
-**[Moderator](https://github.com/cozuya/secret-hitler/wiki/Moderation)**
+**[Moderation](https://github.com/cozuya/secret-hitler/wiki/Moderation)**
   -  Moderation guidelines.
+
+**[Contribution](https://github.com/cozuya/secret-hitler/wiki/Contribution)**
+  -  Contribution guidelines.
 
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
   -  Rules for how to play.
@@ -23,8 +26,11 @@
 **[Strategy Notes](https://github.com/cozuya/secret-hitler/wiki/Strategy-Notes)**
   -  Helpful strategy notes.
 
-**[About Secret Hitler](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
+**[About Secret Hitler IO](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
   -  About the game and site.
+
+**[Emotes](https://github.com/cozuya/secret-hitler/wiki/Emotes)**
+  -  Emotes used in game.
 
 **[Phrases](https://github.com/cozuya/secret-hitler/wiki/Phrases)**
   -  Phrases used in game.
@@ -38,13 +44,17 @@
 
 **Useful Links:**
 
-**>[Secret Hitler Site](https://www.secrethitler.io/)**
+**>[Secret Hitler Site](https://secrethitler.io/)**
 
 **>[Discord](https://discord.gg/secrethitlerio)**
 
-**>[Polls](https://www.secrethitler.io/polls)**
+**>[Polls](https://secrethitler.io/polls)**
 
-**>[Bug Report](https://github.com/cozuya/secret-hitler/issues)**  
+**>[Issues](https://github.com/cozuya/secret-hitler/issues)**  
+
+**>[Pull Requests](https://github.com/cozuya/secret-hitler/pulls)**
+
+**>[Developer Email](mailto:chris.v.ozols@gmail.com)**
 
 ***
 ![Red](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
