@@ -7,7 +7,7 @@
 ***We are NOT currently seeking applicants at this time. When we do seek applicants, a [GitHub issue](https://github.com/cozuya/secret-hitler/issues) will be opened and the direct link for that specific issue will be added to this page.***
 
 
-> - [List of current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#list-of-current-moderators)
+> - [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#list-of-the-current-moderators)
 
  
 ### **Absolutely no tolerance for:**
@@ -33,21 +33,25 @@ We would like all Moderators to be ambassadors for the game and to behave respec
 
 Basically, just enforce the terms of use found on [The About page.](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)
 
+> ### Privacy Policy
+>
+>Your encrypted password is securely stored and is not accessible by anyone. Your user name or any chats you've made is not publicly accessible and not indexed by search engines. Moderators have access to see your IP address on a private moderation panel - this is used solely to guard against cheating and is never publically available.
+>
 > ### Terms of Use *(general)*
-> 
->Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the game chat or screenshotting/uploading your role. No TOR users - if you have a legitimate issue where you need to use TOR, contact the Moderators. No homophobic/racist/sexist/Nazi/hate speech/anti-Semitic stuff. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
-> 
-> ### Terms of Use *(player uploaded cardbacks)*
-> 
->Everything in the general terms of use, plus: no pornography or anything nsfw, no Nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is...)
+>
+>Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech. Public game chat must be in a language that all players know. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
 >
 > ### Terms of Use *(usernames)*
 >
 >Usernames must not consist of ethnic slurs, religious intolerance, or content that is pornographic, obscene, or abusive. Usernames that do not adhere to these rules may be toggled to private-games-only or banned by moderators, however, memey usernames such as "HutlerDidNothingWrong" or "dickbutt" are probably OK. If you wish to sign up with a username that is not allowed, please do us all a favor and toggle on "Private game player only" when setting up an account.
 >
+> ### Terms of Use *(player uploaded cardbacks)*
+>
+>Everything in the general terms of use, plus: no pornography or anything not safe for work, no nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is..).
+>
 > ### Terms of Use *(private games)*
 >
->While some leeway may be given at moderator discretion, private games are still subject to the above site rules. Private games are not really private in that anyone can observe them, but only seated players and moderators can see chat.
+>While some leeway may be given at moderator discretion, private games are still subject to the above site rules. Private games are not really private in that anyone can observe them, but only seated players and moderators can see chat. If you are here only to play private games and desperately need to call people NSFW things in chat or name yourself inappropriately, please make sure you check the "private game only" option when signing up, or convert yourself to that option in the game settings screen.
 
 ## Being an Active Moderator
 
@@ -90,7 +94,7 @@ There is an input field so that Moderators can explain why they took this action
 
 In the upper left corner is a link to broadcast a message to all users (all games and generalchat).  Use this if there is a troll attack i.e. "please be careful when joining games with 0/0 players as we are having some trolls that we are attempting to deal with" or something like that.  Admins will be using this for patch/downtime alerts as well.
 
-Mods will have a blue user name with an off white "(M)" after their name in userlist (and put on top regardless of win %) and game (observer only) and gen chat.
+Mods will have a blue user name with a light red "(M)" after their name in userlist (and put on top regardless of win %) and game (observer only) and gen chat.
 
 ## Current reports panel UI details:
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
@@ -123,7 +127,7 @@ In certain situations one can understand that if the offense happens a second ti
 
 However there are special situations that should be banned right away (as long as they are not in game, as to not ruin an on-going game; unless everyone in said game is okay with the ban) these situations can be found on this GitHub mod page under the ["Absolute No Tolerance For"](https://github.com/cozuya/secret-hitler/wiki/Moderation#absolutely-no-tolerance-for) section.  
 
-## 🔰Editor
+## 🔰Editors
 
 Editors are a tier above Moderators and therefore have more powers and overall influence.
 Below are listed the extra powers Editors have:
@@ -141,11 +145,15 @@ Below are listed the extra powers Editors have:
 **Reset server (double click)** - Resets the server. Use sparingly!
 
 ***
-### List of the current 🔰🌀 moderators (15):
+### List of the current Moderators
 
-#### 📛Administrators (2): 
+#### 📛Administrators **(ARE NOT MODS!)** (2): 
 - 📛coz 
 - 📛Stine 
+
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (15)**  
+- We only allow (at most) 20 active Moderators. 
+- So there are 5 more available spots to reach the Max number, but we are not searching at this time to add more.
 
 #### 🔰Editors (4): 
 - 🔰cbell 
