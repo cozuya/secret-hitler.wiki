@@ -38,7 +38,20 @@ If rainbow players have a less than 52% win rate, their player color varies betw
 Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.13.0 released 4-1-2018*
+> ### **Current Version:** *Version 0.13.1 released 4-3-2018*
+
+**New game mode: Timed mode**
+In a timed mode game, a timer on all actions appears in the lower right part of the fascist board, after which the next action is chosen at random.
+
+![Screenshot](https://secrethitler.io/images/timed-mode-example.png)
+Example: in a 5 minute timed mode game, if someone does not make a required action in 5 minutes such as voting on an election, their nein or ja vote is chosen for them at random by the server. Note that in order to save stress on the server, this countdown is held client-side and will only be visible to players/observers if they are present in the game when each timer starts (but still goes on in the background on the server, of course). This mode will likely favor fascists! Feedback requested. People abusing this mode to do.. something.. will be subject to moderation action.
+
+Complicated magical changes were made in the back end in order to enable this functionality and it may be subject to.. not being perfect. Please report any problems you see. Hopefully problems != crashes.
+
+**Bug fix: game now once again works on iOS devices. Spoiler: they don't support notifications...**
+**Bug fix: blind mode players cannot reveal their names by pinging other players..**
+
+> ### *Version 0.13.0 released 4-1-2018*
 
 **Season 2 has begun.** Seasonal awards have been implemented: the top 60 players with more than 150 wins in season 1 have been separated into 3 tiers, and receive special award flair on the lines of gold/silver/bronze.
 This flair can be disabled via the disable tournament crowns setting which has been renamed to disable tournament crowns and seasonal awards.
