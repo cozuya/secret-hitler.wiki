@@ -145,15 +145,13 @@ Below are listed the extra powers Editors have:
 **Reset server (double click)** - Resets the server. Use sparingly!
 
 ***
-### List of the current Moderators
 
-#### 📛Administrators **(ARE NOT MODS!)** (2): 
+#### 📛Administrators (2): 
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (15)**  
-- We only allow (at most) 20 active Moderators. 
-- So there are 5 more available spots to reach the Max number, but we are not searching at this time to add more.
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
+- We only allow (at most) 20 active Moderators.
 
 #### 🔰Editors (4): 
 - 🔰cbell 
@@ -161,7 +159,8 @@ Below are listed the extra powers Editors have:
 - 🔰Invidia 
 - 🔰Max 
 
-#### 🌀Moderators (11): 
+#### 🌀Moderators (12): 
+- 🌀cayseron
 - 🌀Idrissa 
 - 🌀jdudle3 
 - 🌀JerMej1s  
