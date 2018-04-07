@@ -115,11 +115,12 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 🔰Invidia 
 - 🔰Max 
 
-#### 🧡Contributors (14): 
+#### 🧡Contributors (15): 
 - 🧡Auengun
 - 🧡conundrum 
 - 🧡DFinn 
 - 🧡goonbee
+- 🧡HREmperor
 - 🧡jbasari
 - 🧡JerMej1s
 - 🧡LordVader
