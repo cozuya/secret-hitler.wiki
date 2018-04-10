@@ -153,7 +153,7 @@ Below are listed the extra powers Editors have:
 ### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
 - We only allow (at most) 20 active Moderators.
 
-#### 🔰Editors (4): 
+#### 🔰Editors (5): 
 - 🔰cbell 
 - 🔰Faaiz1999 
 - 🔰Invidia 
