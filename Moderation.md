@@ -157,9 +157,10 @@ Below are listed the extra powers Editors have:
 - 🔰cbell 
 - 🔰Faaiz1999 
 - 🔰Invidia 
-- 🔰Max 
+- 🔰Max
+- 🔰TheJustStopO
 
-#### 🌀Moderators (12): 
+#### 🌀Moderators (11): 
 - 🌀cayseron
 - 🌀Idrissa 
 - 🌀jdudle3 
@@ -169,6 +170,5 @@ Below are listed the extra powers Editors have:
 - 🌀Ophxlia 
 - 🌀RavenCaps 
 - 🌀Rose 
-- 🌀safi 
-- 🌀TheJustStopO 
+- 🌀safi  
 - 🌀Wilmeister 
