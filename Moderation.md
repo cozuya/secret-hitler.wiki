@@ -150,10 +150,10 @@ Below are listed the extra powers Editors have:
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (15)**  
 - We only allow (at most) 20 active Moderators.
 
-#### 🔰Editors (5): 
+#### 🔰Editors (4): 
 - 🔰cbell  
 - 🔰Invidia 
 - 🔰Max
