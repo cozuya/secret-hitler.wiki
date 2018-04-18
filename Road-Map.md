@@ -120,22 +120,19 @@
 
 ### version 0.13:
 
-- timed game mode
+- timed mode
 
-- saveable player notes
-
-- ping notifications for afk players
-
-- one time name change option
+- player notifications
 
 
-### future:
+### version 1.0 (future):
 
-- (#198) game creator should have extra powers - kick/pause timer/etc
+- player notes
 
+- turbo mode (forced to social timed mode)
 
-### version 1.0:
+- "pending mod" role
 
-- convert to webpack/create-react-app for builds - will resolve safari problems
+- elo system
 
-- all desired features in all bugs fixed
+- fixes to various glaring issues
