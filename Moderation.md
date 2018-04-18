@@ -1,4 +1,4 @@
-﻿![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
+![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
 ***
 
@@ -39,7 +39,7 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 >
 > ### Terms of Use *(general)*
 >
->Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech. Public game chat must be in a language that all players know. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
+>Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech. Use of "retard" is also prohibited. Public game chat must be in a language that all players know. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
 >
 > ### Terms of Use *(usernames)*
 >
@@ -150,11 +150,12 @@ Below are listed the extra powers Editors have:
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (15)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
 - We only allow (at most) 20 active Moderators.
 
-#### 🔰Editors (4): 
-- 🔰cbell  
+#### 🔰Editors (5): 
+- 🔰cbell 
+- 🔰Faaiz1999 
 - 🔰Invidia 
 - 🔰Max
 - 🔰TheJustStopO
