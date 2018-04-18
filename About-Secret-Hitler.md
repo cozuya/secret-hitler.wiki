@@ -14,7 +14,7 @@ Your encrypted password is securely stored and is not accessible by anyone. Your
 
 ### Terms of Use *(general)*
 
-Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech. Public game chat must be in a language that all players know. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
+Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech. Public game chat must be in a language that all players know. Use of "retard" is prohibited. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
 
 ### Terms of Use *(usernames)*
 
