@@ -21,6 +21,8 @@
  
 **BigNose** - ![BigNose](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/BigNose.png)
 
+**CantBeBothered** - ![CantBeBothered](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/CantBeBothered.png)
+
 **CNH** - ![CNH](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/CNH.png)
 
 **ExpressionlessFace** - ![ExpressionlessFace](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/ExpressionlessFace.png)
@@ -104,6 +106,8 @@
 **RedHeart** - ![RedHeart](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/RedHeart.png)
 
 **RIP** - ![RIP](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/RIP.png) 
+
+**Salty** - ![Salty](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Salty.png)
  
 **SecretHitler** - ![Secret Hitler](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/SecretHitler.png)
 
