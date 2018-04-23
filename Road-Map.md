@@ -4,6 +4,7 @@
 
 # [Road Map](https://github.com/cozuya/secret-hitler/blob/master/docs/roadmap.txt)
 
+
 ### version 0.1 released 11/11/2016 (alpha):
 
 - all known game breaking bugs eliminated
@@ -13,31 +14,29 @@
 
 - fix/address issues found in alpha
 
-- implement automated claims system
+- automated claims system
 
 
 ### version 0.3:
 
-- implement stats page and graphs
+- stats page and graphs
 
 
 ### version 0.4:
 
-- implement karma system
-
-- implement rainbow games
+- rainbow games
 
 
 ### version 0.5:
 
-- implement moderation system
+- moderation system
 
 
 ### version 0.6:
 
-- implement in-game player stats ***jbasrai***
+- in-game player stats @jbasrai
 
-- implement replays ***jbasrai***
+- replays @jbasrai
 
 - upgrade dependencies
 
@@ -63,11 +62,11 @@
 
 - UI overhaul/fonts/images
 
-- implement chat emotes
+- chat emotes
 
 - election vote rework (changable votes)
 
-- implement editors
+- editors
 
 
 ### version 0.9:
@@ -92,7 +91,7 @@
 
 - URL routing
 
-- implement remake button
+- remake button
 
 - overhaul/fixes to moderation problems (banning/timeouts not working)
 
@@ -110,12 +109,12 @@
 
 ### version 0.11:
 
-- tournament mode implemented
+- tournament mode
 
 
 ### version 0.12:
 
-- seasonal mode implemented
+- seasonal mode
 
 
 ### version 0.13:
@@ -129,38 +128,26 @@
 
 - player notes
 	
-> https://github.com/cozuya/secret-hitler/issues/205
-
-- fix to timed mode randomly picking chancellor before its supposed to
-	
-> https://github.com/cozuya/secret-hitler/issues/758
-
-- DONE: fix to pings in blind mode revealing player name
-	
-> https://github.com/cozuya/secret-hitler/issues/777
-
-- turbo mode (forced to social timed mode)
-	
-> https://github.com/cozuya/secret-hitler/issues/760
-
-- "trial mod" role
-	
-> https://github.com/cozuya/secret-hitler/issues/782
-	
-> https://github.com/cozuya/secret-hitler/issues/776
+	https://github.com/cozuya/secret-hitler/issues/205
 
 - fix to front end crash when people are moved to final tournament table
 	
-> https://github.com/cozuya/secret-hitler/issues/779
-
-- DONE: new game filter for timed mode games
-	
-> https://github.com/cozuya/secret-hitler/issues/771
+	https://github.com/cozuya/secret-hitler/issues/779
 
 - elo system
 	
-> https://github.com/cozuya/secret-hitler/issues/741
-
-- DONE (maybe): fix to stats page being broken for 9pR
+	https://github.com/cozuya/secret-hitler/issues/741
 	
-> https://github.com/cozuya/secret-hitler/issues/658
+	https://github.com/cozuya/secret-hitler/issues/632
+
+- IP related bans do not work when a player is typed/pasted into the box (only works if they are online and you click their name on the list)
+
+	https://github.com/cozuya/secret-hitler/issues/671
+
+- HighLight Your Number In The Game Chat 
+
+	https://github.com/cozuya/secret-hitler/issues/689
+
+- Rebalanced 9p doesn't display correctly ingame, on profile, shows all 17 cards on replays, and all replays show as 9PR instead of whatever they are.
+
+	https://github.com/cozuya/secret-hitler/issues/711
