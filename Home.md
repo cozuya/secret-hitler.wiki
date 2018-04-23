@@ -38,7 +38,28 @@ If rainbow players have a less than 52% win rate, their player color varies betw
 Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.13.1 released 4-3-2018*
+> ### **Current Version:** *Version 0.13.2 released 4-22-2018*
+
+**New feature: expanded timed mode (turbo mode)**
+Want to play a super fast game (or tournament)? The timed mode slider has been changed from 30 second increments to 1 second increments, and the minimum time is now 2 seconds (due to animations, can't be 1 second)! Important note: as the game clearly wasn't meant to be played this way, timed mode games under 30 seconds are forced to be casual games. Have fun! The display in creategame page has been updated slightly.
+
+**Bug fix:** fix to issue with timed mode some times auto choosing chancellor erroneously (I hope, please update if you still see this)
+
+**Other issues**
+ - Previous "timed mode" idea credit to player HREmperor who gets orange contributor color. Contribute to this open source product to get it also! 140+ open issues on github! 😑 
+ - In your profile you can now view everyone on your blacklist, and remove them from it as well by clicking the remove icon. *For reasons I'm not going to get into this will not work if you go to your profile from a direct link/when you're not already on the site.*
+ - There's a new timed mode game filter (funnel icon next to create game button), disable this if you don't want to see timed mode games.
+ - Remake messages in chat no longer say what player has voted to remake it.
+ - The "cooldown" of the remake button being able to be vote for against remake has been moved from 2 seconds to 10 seconds.
+ - To avoid libs abandoning "lost" games, the remake threshold for 6p games is now 5, up from 4.
+ - The whole remake system that was semi-bugged and needed to be rescinded and then revoted in order to get started on remaking may have been fixed? Somehow? I swear I didn't do anything but it seems to be working as intended now. Please update if not.
+ - The stats page works again for 9p rebalanced.
+ - The one time name change feature has been removed, didn't work right and it turned out it wasn't a great idea to begin with.
+ - Replays now show the casual game icon when available.
+ - Casual game tournaments no longer award crowns.
+ - **New emotes:** CantBeBothered and Salty, thanks to contributor LordVader.
+
+*Version 0.13.1 released 4-3-2018*
 
 **New game mode: Timed mode**
 In a timed mode game, a timer on all actions appears in the lower right part of the fascist board, after which the next action is chosen at random.
