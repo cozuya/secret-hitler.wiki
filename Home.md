@@ -59,7 +59,7 @@ Want to play a super fast game (or tournament)? The timed mode slider has been c
  - Casual game tournaments no longer award crowns.
  - **New emotes:** CantBeBothered and Salty, thanks to contributor LordVader.
 
-*Version 0.13.1 released 4-3-2018*
+> ### *Version 0.13.1 released 4-3-2018*
 
 **New game mode: Timed mode**
 In a timed mode game, a timer on all actions appears in the lower right part of the fascist board, after which the next action is chosen at random.
