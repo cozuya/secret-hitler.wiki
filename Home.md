@@ -38,7 +38,25 @@ If rainbow players have a less than 52% win rate, their player color varies betw
 Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.13.2 released 4-22-2018*
+> ### **Current Version:** *Version 0.13.4 released 4-28-2018*
+
+**Tournaments temporarily disabled, see below.**
+
+**Security update**
+It was brought to my attention that there's some issues with security around certain actions. This update has addressed these issues. Its important to note that these were game related issues, not account: your password is secure and not visible by anyone including me, and important info like who is each role and what the policy deck looks like, is and always was secure.
+
+**Other items**
+ - A bug with the new blacklist modal and deleting entries has been fixed.
+ - There's some new helpful messages when you try to take actions like chat without 2 games played or chat while dead.
+ - The cooldown for remaking games has been changed to 2 seconds if remake is on, and 10 seconds if remake is off.
+ - Several fixes to issues with remaking games have occured.
+ - Some fixes to issues with player colors have been implemented.
+ - Welcome new moderators **littlebird** and **Hexicube**!
+
+**Huge callouts to contributors Hexicube and Nth for a ton of this work!**
+*We don't talk about version 0.13.3*
+
+> ### *Version 0.13.2 released 4-22-2018*
 
 **New feature: expanded timed mode (turbo mode)**
 Want to play a super fast game (or tournament)? The timed mode slider has been changed from 30 second increments to 1 second increments, and the minimum time is now 2 seconds (due to animations, can't be 1 second)! Important note: as the game clearly wasn't meant to be played this way, timed mode games under 30 seconds are forced to be casual games. Have fun! The display in creategame page has been updated slightly.
