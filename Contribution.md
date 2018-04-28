@@ -110,17 +110,22 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 #### 📛Owners (1): 
 - 📛coz 
 
-#### 🔰Collaborators (3): 
-- 🔰cbell 
+#### Collaborators (5): 
+- 🔰cbell
+- 🌀Hexicube
 - 🔰Invidia 
-- 🔰Max 
+- 🔰Max
+- NthTensor
 
-#### 🧡Contributors (15): 
+#### 🧡Contributors (18): 
 - 🧡Auengun
+- 🧡banc
+- 🧡bot
 - 🧡conundrum 
 - 🧡DFinn 
 - 🧡goonbee
 - 🧡HREmperor
+- 🔰Invidia
 - 🧡jbasari
 - 🧡JerMej1s
 - 🧡LordVader
