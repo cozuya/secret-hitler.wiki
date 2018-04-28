@@ -126,6 +126,10 @@
 
 ### version 1.0 (future):
 
+- reenable tournaments
+
+	https://github.com/cozuya/secret-hitler/issues/829
+
 - player notes
 	
 	https://github.com/cozuya/secret-hitler/issues/205
