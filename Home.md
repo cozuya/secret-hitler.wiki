@@ -38,7 +38,14 @@ If rainbow players have a less than 52% win rate, their player color varies betw
 Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.13.4 released 4-28-2018*
+> ### **Current Version:** *Version 0.13.5 released 4-29-2018*
+
+**New feature: seasonal stats page.**
+Check out the link in the normal stats page to toggle between current season and overall stats.
+
+Other bugfixes to various issues.
+
+> ### *Version 0.13.4 released 4-28-2018*
 
 **Tournaments temporarily disabled, see below.**
 
