@@ -2,12 +2,9 @@
 
 ***
 
-# 🌀Moderation Guidelines:
-
-***We are NOT currently seeking applicants at this time. When we do seek applicants, a [GitHub issue](https://github.com/cozuya/secret-hitler/issues) will be opened and the direct link for that specific issue will be added to this page.***
-
-
 > - [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators-2)
+
+# 🌀Moderation Guidelines:
 
  
 ### **Absolutely no tolerance for:**
@@ -150,7 +147,7 @@ Below are listed the extra powers Editors have:
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (15)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (17)**  
 - We only allow (at most) 20 active Moderators.
 
 #### 🔰Editors (4): 
@@ -159,12 +156,14 @@ Below are listed the extra powers Editors have:
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (11): 
+#### 🌀Moderators (13): 
+- 🌀benjamin172
 - 🌀cayseron
 - 🌀Hexicube
 - 🌀jdudle3
 - 🌀JerMej1s
 - 🌀littlebird 
+- 🌀neffni
 - 🌀Number5 
 - 🌀Ophxlia 
 - 🌀RavenCaps 
