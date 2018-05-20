@@ -6,13 +6,14 @@
 
 ## Terms
 
-- **PP** - *Powerplay* - Electing a chancellor who will be president next
-- **HZ** - *Hitler Zone* - After 3 fascist policies enacted. Fascists can win if Hitler elected as chancellor
-- **SE** - *Special Election* - The president chooses the next president
-- **TD** - *Topdeck* - To enact the top most policy in the deck after three consecutive failed elections
-- **CNH** - *Confirmed not Hitler* - Chancellor elected in HZ and the game continues. Player shot and the game continues
-- **INV** - *Investigation* - Checking a player's loyalty, i.e fasc/lib
-- **CONF** - *Conflict* - A dispute between two players
+- **PP** - *Powerplay* - Electing a chancellor who will be elected president next.
+- **HZ** - *Hitler Zone* - After 3 fascist policies are enacted. Fascists can win if Hitler is elected as chancellor.
+- **SE** - *Special Election* - The president chooses the next president. Awarded to the president playing the third fascist card in 7-10 player games.
+- **TD** - *Topdeck* - The top-most policy of the deck is enacted after three consecutive failed elections.
+- **CNH** - *Confirmed not Hitler* - Refers to a player that has either been elected chancellor or shot in HZ without game ending.
+- **INV** - *Investigation* - Checking a player's party, i.e fascist/liberal.
+- **CONF** - *Conflict* - A dispute between two or more players.
+- **TL** - *Term-locked* - Refers to a player involved in playing the most recent policy. That player isn't eligible to play the next policy. (Exception in case of president in 5 player games).
 - **AEM** - Administrator/Editor/Moderator
 
 ## Policy Powers
