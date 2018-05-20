@@ -38,7 +38,25 @@ If rainbow players have a less than 52% win rate, their player color varies betw
 Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.13.5 released 4-29-2018*
+> ### **Current Version:** *Version 0.14.0 released 5-20-2018*
+
+**New feature:** Elo system
+
+An elo system has come to sh.io. What is it/where is your winrate/why did your color change? See below.
+
+Effectively an elo system is a point-based representation of your weighted skill based off of your teammates and your opponent's elo. The easiest way to think of it is that, when you win a game, your elo will go up more if you are playing against high rated players (their collective average) than low rated players. This is adjusted for the "normal" winrate of your team and the game size.
+
+Player colors for elo mode have been redone - check the information icon on the player list. There is some drastic changes: based off percents, most players will be green. Some will be orange, and a small percent will be purple. Contributor color has been reassigned to teal.
+
+Elo changes will be communicated when a game ends. Remember that all elo is based on the average of your and your opponent's team elo.
+
+This feature can be disabled in your player settings screen.
+
+**Redone blacklists**
+
+All blacklists have been wiped, and a limit of 20 players that can be blacklisted has been applied. This will fail silently if you try to go over that. Blacklists are intended to be a way to avoid players you personally don't like playing with, not to be wielded as a weapon against players you can't control. Some players have blacklists in the hundreds and thats not what the feature was meant for - if there's a player breaking the rules, report them.
+
+> ### *Version 0.13.5 released 4-29-2018*
 
 **New feature: seasonal stats page.**
 Check out the link in the normal stats page to toggle between current season and overall stats.
