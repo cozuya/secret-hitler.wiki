@@ -38,7 +38,15 @@ If rainbow players have a less than 52% win rate, their player color varies betw
 Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.14.0 released 5-20-2018*
+> ### **Current Version:** *Version 0.14.2 released 5-22-2018*
+
+**New feature: sound effects!**
+
+Thanks to contributor Idrissa, most common sounds have a sound effect associated with them. Fun! You can disable these in player settings. This setting does not effect the starting "bong" sound.
+
+Also some bug fix attempts.
+
+> ### *Version 0.14.0 released 5-20-2018*
 
 **New feature:** Elo system
 
