@@ -105,7 +105,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 ***
 ### List of the current Contributors
 
-### 📛🔰🧡 **TOTAL CONTRIBUTORS: (24)**
+### 📛🔰🧡 **TOTAL CONTRIBUTORS: (25)**
 
 #### 📛Owners (1): 
 - 📛coz 
@@ -117,7 +117,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 🔰Max
 - NthTensor
 
-#### 🧡Contributors (19): 
+#### 🧡Contributors (20): 
 - 🧡Auengun
 - 🧡banc
 - 🧡bot
@@ -134,6 +134,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 🧡Royal2000H
 - 🧡sethe
 - 🧡Skyrra
+- 🧡straightleft
 - 🧡veggiemanz 
 - 🧡voldemort
 - 🧡Wi1son
