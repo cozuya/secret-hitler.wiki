@@ -38,7 +38,21 @@ If rainbow players have a less than 52% win rate, their player color varies betw
 Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.14.2 released 5-22-2018*
+> ### **Current Version:** *Version 0.14.3 released 6-1-2018*
+
+**New feature: sound pack #2!**
+
+Thanks to contributor straightleft, a new pack of sounds has been implemented, more tonal/synth like. As this is a different type of setting change, if you want to use sound pack #1 or turn your sound off, you'll have to go to your settings screen now.
+
+**Many bug fixes thanks to contributor Hexicube.**
+
+**New feature: enhanced account actions.**
+
+Like a real app, I am implementing some things that should have been done some time ago. In this update, only the delete account action is new, and should work as expected. Soon I will be rolling out email-verified accounts. Don't worry, these will be optional.
+
+*Our terms of use has been updated...*
+
+> ### *Version 0.14.2 released 5-22-2018*
 
 **New feature: sound effects!**
 
