@@ -59,7 +59,11 @@ This is to ensure all our Moderators are **actively** helping the site and commu
 ## Current moderator panel UI details:
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
 
-A page in the main section that has a list of all logged in players.  Players that have an IP that match another logged in player are in yellow with the IP next to them, if you see those, please take a look at what they are doing and respond appropriately, if they are in different games it is probably fine. Those using TOR have a red name and should be investigated and probably banned (As using TOR is against our Terms of Use) There is a checkbox next to each player. 
+A page in the main section that has a list of all logged in players, and their IPs. Their names are coloured as follows:
+* A red name indicates a TOR user
+* An orange name indicates a user who has a prior ban on record
+* A yellow name indicates they share an IP with another user
+* A green name indicates they have a similar IP (first three blocks match) with another user
 
 Below that list is an input field for Moderators to type in a player name.
 
