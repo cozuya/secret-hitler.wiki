@@ -30,13 +30,19 @@ We would like all Moderators to be ambassadors for the game and to behave respec
 
 Basically, just enforce the terms of use found on [The About page.](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)
 
-> ### Privacy Policy
+> ### Privacy Policy *(general)*
 >
 >Your encrypted password is securely stored and is not accessible by anyone. Your user name or any chats you've made is not publicly accessible and not indexed by search engines. Moderators have access to see your IP address on a private moderation panel - this is used solely to guard against cheating and is never publically available.
 >
+> ### Privacy Policy - *(email addresses (verified accounts))*
+>
+> - Email addresses are used for ONLY the following actions: verifying your account, and reseting your password.
+ - In no circumstances will your email address be used for anything other than the above including any sort of mass "email blast".
+ - Only administrators have access to see your email address.
+>
 > ### Terms of Use *(general)*
 >
->Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech. Use of "retard" is prohibited. Public game chat must be in a language that all players know. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
+>Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. Don't leave an ongoing match unless another player has left, been removed, or has been AFK for at least 3 minutes. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech, this includes words like "retard". Public game chat must be in a language that all players know. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
 >
 > ### Terms of Use *(usernames)*
 >
