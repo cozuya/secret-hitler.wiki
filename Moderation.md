@@ -37,8 +37,8 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 > ### Privacy Policy - *(email addresses (verified accounts))*
 >
 > - Email addresses are used for ONLY the following actions: verifying your account, and reseting your password.
- - In no circumstances will your email address be used for anything other than the above including any sort of mass "email blast".
- - Only administrators have access to see your email address.
+> - In no circumstances will your email address be used for anything other than the above including any sort of mass "email blast".
+> - Only administrators have access to see your email address.
 >
 > ### Terms of Use *(general)*
 >
