@@ -8,13 +8,19 @@ You can contact the developer at chris.v.ozols@gmail.com. Want to [contribute](h
 
 Application designed and developed from the original board game by [Chris Ozols](http://www.TwoLongOs.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Contact me via [email](mailto:chris.v.ozols@gmail.com), [discord channel](https://discord.gg/secrethitlerio), or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
 
-### Privacy Policy
+### Privacy Policy *(general)*
 
 Your encrypted password is securely stored and is not accessible by anyone. Your user name or any chats you've made is not publicly accessible and not indexed by search engines. Moderators have access to see your IP address on a private moderation panel - this is used solely to guard against cheating and is never publically available.
 
+### Privacy Policy - *(email addresses (verified accounts))*
+ - Email addresses are used for ONLY the following actions: verifying your account, and reseting your password.
+ - In no circumstances will your email address be used for anything other than the above including any sort of mass "email blast".
+ - Only administrators have access to see your email address.
+ - Your email address will never leave the site/will never be given away or sold.
+
 ### Terms of Use *(general)*
 
-Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech. Public game chat must be in a language that all players know. Use of "retard" is prohibited. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
+Don't cheat. Don't be a jerk/excessive abusive chat. Don't collude. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. Don't leave an ongoing match unless another player has left, been removed, or has been AFK for at least 3 minutes. No TOR users. No homophobic/racist/sexist/nazi/anti-semitic stuff i.e. no hate speech, this includes words like "retard". Public game chat must be in a language that all players know. Play to win for the team you're dealt. Be a good loser and a gracious winner. Have fun!
 
 ### Terms of Use *(usernames)*
 
@@ -23,6 +29,7 @@ Usernames must not consist of ethnic slurs, religious intolerance, or content th
 ### Terms of Use *(player uploaded cardbacks)*
 
 Everything in the general terms of use, plus: no pornography or anything not safe for work, no nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is..).
+>
 
 ### Terms of Use *(private games)*
 
