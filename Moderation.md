@@ -39,6 +39,7 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 > - Email addresses are used for ONLY the following actions: verifying your account, and reseting your password.
 > - In no circumstances will your email address be used for anything other than the above including any sort of mass "email blast".
 > - Only administrators have access to see your email address.
+> - Your email address will never leave the site/will never be given away or sold.
 >
 > ### Terms of Use *(general)*
 >
