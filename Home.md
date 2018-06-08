@@ -38,7 +38,25 @@ If rainbow players have a less than 52% win rate, their player color varies betw
 Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.14.3 released 6-1-2018*
+> ### **Current Version:** *Version 0.14.5 released 6-7-2018*
+
+**New feature: email verified accounts**
+
+Your account can now have a new verified status by adding an email, and clicking a link when you receive an email from the site. New players can now (optionally) add their email while signing up. Only non-disposible email providers can be used, and its possible that the site's email will wind up in your spam folder so check there before requesting a new email.
+
+I want to make it very clear that I do not want or will use your email addresses for any reason other than to have it possible to be verified. The terms of use has the following added:
+
+ - Email addresses are used for ONLY the following actions: verifying your account, and reseting your password.
+ - In no circumstances will your email address be used for anything other than the above including any sort of mass "email blast".
+ - Only administrators have access to see your email address.
+ - Your email address will never leave the site/will never be given away or sold.
+
+In addition, you can also change your email address and request a new verification email. Password reset coming soon.
+New game mode: verified accounts only
+
+Verified accounts will now optionally be able to make a game where only other verified accounts can sit in.
+
+> ### *Version 0.14.3 released 6-1-2018*
 
 **New feature: sound pack #2!**
 
