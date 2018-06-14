@@ -158,7 +158,7 @@ Below are listed the extra powers Editors have:
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (15)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
 - We only allow (at most) 20 active Moderators.
 
 #### 🔰Editors (4): 
@@ -167,13 +167,14 @@ Below are listed the extra powers Editors have:
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (11): 
+#### 🌀Moderators (12): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀Faaiz1999
 - 🌀Hexicube
 - 🌀jdudle3
-- 🌀littlebird 
+- 🌀littlebird
+- 🌀mara717
 - 🌀neffni
 - 🌀Number5 
 - 🌀Ophxlia 
