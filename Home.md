@@ -31,11 +31,11 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 **Lobby and player color info:**
 
-Players in the lobby, general chat, and game chat are grey/white until they reach 50 games played. After that, they are known as ***"rainbow players"*** ![rainbow icon](https://cdn.discordapp.com/attachments/323243744914571264/380130085254070273/rainbownewsmall.png) because their color changes based on their stats. Rainbow players have access to play in special rainbow player only games.
+Players in the lobby, general chat, and game chat are grey/white until they reach 50 games played. After that, they are known as **"rainbow players"** ![rainbow icon](https://cdn.discordapp.com/attachments/323243744914571264/380130085254070273/rainbownewsmall.png) because their color changes based on their stats. **Rainbow players** have access to play in special **rainbow player only** games.
 
-If rainbow players have a less than 52% win rate, their player color varies between **light green** and **dark green**, depending on how many games they have played. Conversely, with a win rate of 52% or higher, their player color ranges from **light purple** to **dark purple** depending on how high it is. The highest tier is 70%.
+The color of a **rainbow player** depends on their **ELO**, a type of matchmaking rating. The spectrum of colors goes from ***deep green*** as lowest **ELO** to ***deep purple*** as highest **ELO**, passing through ***yellow*** and ***orange*** on its way.
 
-Additionally, **Administrators** have a **red color** with a **dark red (A)** and are always at the top of the list. **Editors**, placed at the top just below Administrators, have a **range of special colors** to stand out, as well as a **red (E)**. **Moderators**, placed at the top below Editors, have a **blue color** with a **light red (M)**. Lastly, **Contributors** get a **special orange color** as well! [Contribute code](https://github.com/cozuya/secret-hitler) to this open source project to be endlessly pestered about why you're **orange**.
+Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
 > ### **Current Version:** *Version 0.14.7 released 6-17-2018*
