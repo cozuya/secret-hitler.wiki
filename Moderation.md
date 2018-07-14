@@ -7,28 +7,13 @@
 # 🌀Moderation Guidelines:
 
  
-### **Absolutely no tolerance for:**
+Moderators may have a GitHub account and be subscribed to the entire repository for updates. In game, moderators may also enable the "Show Right Sidebar in Game" setting to monitor lobby chat.
 
-* Racism/sexism/homophobia/spamming/harassment/hate speech/antisemitism (or other religions but calling that one out for obvious reasons)/cheating/multi-accounting aka multi-windowing.  We want these people banned right away - if someone who needs to be banned is playing in a game, please be nice and wait until that game is done.  If you do not have time for that, please *at least* inform the game through observer chat.
+Moderators must be ambassadors for the game and must behave respectfully at all times towards players new and old, other moderators, and even players who need to be banned.
 
-* Player uploaded cardbacks should be safe for work, contain no nazi imagery whatsoever, and not look like part of the game to fool people.
+[Blacklisted word fragments list](https://github.com/cozuya/secret-hitler/blob/master/iso/blacklistwords.js) - Let me know if you can think of obvious ones that need to be added here.  Patterns that match any of these cannot be used for usernames or game names.
 
-### **Moderator discretion:**
-
-* Bad manners: afking, throwing games, tilt, chat abuse, etc. Case by case basis here especially if they are a rainbow player (which they *hopefully* will not be).
-* Tongue in cheek WWII references in user names and game names.  Lets face it its a game about (lizard) nazis, a memey user name like "HutlerDidNothingWrong" is probably OK if they do not push it.  4chan will be here regardless.
-
-[Blacklisted word fragments list](https://github.com/cozuya/secret-hitler/blob/master/iso/blacklistwords.js) - let me know if you can think of obvious ones that need to be added here.  Patterns that match any of these cannot be used for usernames or game names.
-
-### **Moderator guidelines:**
-
-We would prefer moderators play with the "Show Right Sidebar in Game" setting on so they can keep an eye on general chat but not a huge deal since you will see it after games are done.
-
-We want Moderators to be subscribed to the bug/feedback report (We will need your email address for this) and get emails when we get them and try and deal with it if you are available.  We would also like mods to have a GitHub account and subscribe to the entire repository for updates.
-
-We would like all Moderators to be ambassadors for the game and to behave respectfully at all times towards players new and old, other moderators, and even people who need to be banned.
-
-Basically, just enforce the terms of use found on [The About page.](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)
+Moderators must enforce the Terms of Use. Enforcement should include a warning (or multiple warnings depending on the severity of the offence) before any action is taken. Please note all warnings in the Mod Log as well in the appropriate discord channels/servers. If any non urgent action needs to be taken against a player and that player is currently in a game, please be nice and wait until that game is done. If you do not have time for that, please at least inform the game through observer chat. Moderators have a designated discord channel to discuss any issues.
 
 > ### Privacy Policy - general
 >
@@ -70,12 +55,6 @@ Basically, just enforce the terms of use found on [The About page.](https://gith
 > ### Terms of Use - private games
 >
 >While some leeway may be given at moderator discretion, private games are still subject to the above site rules. Private games are not really private in that anyone can observe them, but only seated players and moderators can see chat. If you are here only to play private games and desperately need to call people NSFW things in chat or name yourself inappropriately, please make sure you check the "private game only" option when signing up, or convert yourself to that option in the game settings screen.
-
-## Being an Active Moderator
-
-In order to keep the role of Moderator, one must be active on the site.  This involves playing the occasional game with new and old players, investigating player reports, and using the Moderation log and powers.  It also helps tremendously if you are also active on the discord as well (preference on being a level "Bad Fascist" or higher).  If you appear to be inactive you are subject to having your role revoked.
-
-This is to ensure all our Moderators are **actively** helping the site and community, and to make room for those who wish to have the role of Moderator.
 
 ## Current moderator panel UI details:
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
@@ -165,6 +144,12 @@ Below are listed the extra powers Editors have:
 **Delete/reset player profile** - As player profiles are stored separate from username and password, this deletes the specific user's profile.  Should be used to completely reset a player and/or clear all of a player's mark on the game.
 
 **Reset server (double click)** - Resets the server. Use sparingly!
+
+## Being an Active Moderator
+
+In order the keep the role of Moderator, one must stay active. This involves investigating player reports, using the Moderation log, and taking part in moderator discussions on discord. If you appear to be inactive you are subject to having your role revoked.
+
+This is to ensure all Moderators are actively helping the site and community, and to make room for those who wish to have the role of Moderator.
 
 ***
 
