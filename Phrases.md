@@ -6,14 +6,14 @@
 
 ## Terms
 
-- **PP** - *Powerplay* - Electing a chancellor who will be elected president next.
-- **HZ** - *Hitler Zone* - After 3 fascist policies are enacted. Fascists can win if Hitler is elected as chancellor.
-- **SE** - *Special Election* - The president chooses the next president. Awarded to the president playing the third fascist card in 7-10 player games.
-- **TD** - *Topdeck* - The top-most policy of the deck is enacted after three consecutive failed elections.
-- **CNH** - *Confirmed not Hitler* - Refers to a player that has either been elected chancellor or shot in HZ without game ending.
-- **INV** - *Investigation* - Checking a player's party, i.e fascist/liberal.
+- **HZ** - *Hitler Zone* - After 3 fascist policies are enacted. Fascists win if Hitler is elected as chancellor.
+- **TD** - *Topdeck* - The top-most policy of the deck is enacted after three consecutive elections fail to enact a policy.
+- **CNH** - *Confirmed not Hitler* - A player that has either been elected chancellor or shot in HZ without game ending.
 - **CONF** - *Conflict* - A dispute between two or more players.
-- **TL** - *Term-locked* - Refers to a player involved in playing the most recent policy. That player isn't eligible to play the next policy. (Exception in case of president in 5 player games).
+- **TL** - *Term-locked* - A player involved in playing the most recent policy. That player isn't eligible to be elected immediately afterwards. (Exceptions in cases of president in 5 player games and after topdeck occurs).
+- **CUCU** - *Tactic named after player "cucumber"* - Investigating a player that, when president, may choose the player who investigated them as their chancellor. If the investigation claim was lib a conflict between the two players would result in the investigating player being a confirmed fascist.
+- **DD** - *Double Dip* - Conflicting with more than one player.
+- **DD** - *Double Ditch* - Both president and chancellor each discard a liberal policy in a single election.
 - **AEM** - Administrator/Editor/Moderator
 
 ## Policy Powers
