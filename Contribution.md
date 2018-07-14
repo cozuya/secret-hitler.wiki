@@ -2,7 +2,7 @@
 
 ***
 
-# 🧡Contribution Guidelines:
+# 💙Contribution Guidelines:
 
 ***Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool orange name!***
 
@@ -66,22 +66,21 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - As a contributor it is also recommended and encouraged to help participate in discussion of bugs, enhancements, and new community policies on the [discord development channel](https://discord.gg/secrethitlerio) as well as on the [GitHub issues page](https://github.com/cozuya/secret-hitler/issues).
 
 ## **Contributor Role Recognition**
-***Thank you to all 🧡Contributors out there!!!***
+***Thank you to all 💙Contributors out there!!!***
 
 - Once a successful pull request is merged into this open source code project, as thanks for contributing, the Admin provides special award role status on the Game Site, Discord, and here on GitHub.
 
 ### [Secret Hitler.io](https://secrethitler.io)
 
-- On the game website when someone has contributed code to the open source project on GitHub, they get a special **orange** color as well as be endlessly pestered about why they are orange by their fellow players.
+- On the game website when someone has contributed code to the open source project on GitHub, they get a special **teal** color as well as be endlessly pestered about why they are orange by their fellow players.
 
 ### [Discord](https://discord.gg/secrethitlerio)
 
-- On Discord, Contributors are provided 6 different color roles in addition to the default **orange** color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
+- On Discord, Contributors are provided 6 different color roles in addition to the default **teal** color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
 
    - @🧡Contributor (orange default role/color)
    - @💜Contributor - Purple 
    - @💗Contributor - Pink 
-   - @💙Contributor - Blue 
    - @💛Contributor - Yellow 
    - @💚Contributor - Green 
    - @🖤Contributor - Black  
@@ -98,14 +97,14 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 - Collaborators are trusted by the 📛Owner to remain above reproach in their presence on the game site, discord, and on GitHub. 
 
-- Collaborator is a role similar to 🔰Editor in that it will not be normally assigned to just any helpful player.        🌀Moderators and 🧡Contributors are very respected for the work they do, however, I hold my Editors and Collaborators to much higher standards and the level of depth of trust and relationship between us must be great, as these roles have much more power than their alternatives. 
+- Collaborator is a role similar to 🔰Editor in that it will not be normally assigned to just any helpful player.        🌀Moderators and 💙Contributors are very respected for the work they do, however, I hold my Editors and Collaborators to much higher standards and the level of depth of trust and relationship between us must be great, as these roles have much more power than their alternatives. 
 
 - Current Editors/Very Actively Dependable Contributors are the most likely to be asked to help collaborate on this Project on GitHub.
 
 ***
 ### List of the current Contributors
 
-### 📛🔰🧡 **TOTAL CONTRIBUTORS: (25)**
+### 📛🔰💙 **TOTAL CONTRIBUTORS: (25)**
 
 #### 📛Owners (1): 
 - 📛coz 
@@ -117,24 +116,24 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 🔰Max
 - NthTensor
 
-#### 🧡Contributors (20): 
-- 🧡Auengun
-- 🧡banc
-- 🧡bot
-- 🧡conundrum 
-- 🧡DFinn 
-- 🧡goonbee
-- 🧡HREmperor
-- 🧡Idrissa
+#### 💙Contributors (20): 
+- 💙Auengun
+- 💙banc
+- 💙bot
+- 💙conundrum 
+- 💙DFinn 
+- 💙goonbee
+- 💙HREmperor
+- 💙Idrissa
 - 🔰Invidia
-- 🧡jbasari
-- 🧡JerMej1s
-- 🧡LordVader
-- 🧡OuchYouHitMe
-- 🧡Royal2000H
-- 🧡sethe
-- 🧡Skyrra
-- 🧡straightleft
-- 🧡veggiemanz 
-- 🧡voldemort
-- 🧡Wi1son
+- 💙jbasari
+- 💙JerMej1s
+- 💙LordVader
+- 💙OuchYouHitMe
+- 💙Royal2000H
+- 💙sethe
+- 💙Skyrra
+- 💙straightleft
+- 💙veggiemanz 
+- 💙voldemort
+- 💙Wi1son
