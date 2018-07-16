@@ -157,21 +157,22 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (18)**  
 - We only allow (at most) 20 active Moderators.
 
-#### 🔰Editors (4): 
+#### 🔰Editors (5): 
 - 🔰cbell  
-- 🔰Invidia 
+- 🔰Invidia
+- 🔰jdudle3
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (12): 
+#### 🌀Moderators (13): 
 - 🌀benjamin172
 - 🌀cayseron
+- 🌀dia
 - 🌀Faaiz1999
 - 🌀Hexicube
-- 🌀jdudle3
 - 🌀littlebird
 - 🌀mara717
 - 🌀neffni
@@ -179,3 +180,4 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🌀Ophxlia 
 - 🌀RavenCaps
 - 🌀Tubadevil
+- 🌀Yawner
