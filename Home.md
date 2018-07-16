@@ -38,7 +38,21 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.14.8 released 7-1-2018*
+> ### **Current Version:** *Version 0.14.9 released 7-15-2018*
+
+**New feature: elo limiter has gone in.**
+
+Minimum you can set this to is 1675, we'll keep an eye on it.
+
+**Blacklist overhaul (again)**
+
+Several players are using the blacklist feature in an unintended way, causing some grief for everyone. All blacklists have been deleted, and there now is a (working this time..) limit of 10 players that can be on your blacklist at once.
+
+**Timed mode may have its long standing bug fixed thanks to contributor/mod Hexicube.**
+
+**Some changes have been made in the back end that should make some performance increases/less lag and crashes. I hope.**
+
+> ### *Version 0.14.8 released 7-1-2018*
 
 **Welcome to season 3!**
 
