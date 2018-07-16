@@ -160,18 +160,18 @@ This is to ensure all Moderators are actively helping the site and community, an
 ### 🔰🌀 **TOTAL ACTIVE MODERATORS: (18)**  
 - We only allow (at most) 20 active Moderators.
 
-#### 🔰Editors (5): 
-- 🔰cbell  
+#### 🔰Editors (6): 
+- 🔰cbell
+- 🔰Faaiz1999
 - 🔰Invidia
 - 🔰jdudle3
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (13): 
+#### 🌀Moderators (12): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀dia
-- 🌀Faaiz1999
 - 🌀Hexicube
 - 🌀littlebird
 - 🌀mara717
