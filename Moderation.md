@@ -157,7 +157,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (18)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (17)**  
 - We only allow (at most) 20 active Moderators.
 
 #### 🔰Editors (6): 
