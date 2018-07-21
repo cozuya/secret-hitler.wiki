@@ -168,14 +168,13 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (12): 
+#### 🌀Moderators (11): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀dia
 - 🌀Hexicube
 - 🌀littlebird
 - 🌀mara717
-- 🌀neffni
 - 🌀Number5 
 - 🌀Ophxlia 
 - 🌀RavenCaps
