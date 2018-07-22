@@ -104,15 +104,16 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 ***
 ### List of the current Contributors
 
-### 📛🔰💙 **TOTAL CONTRIBUTORS: (25)**
+### 📛🔰💙 **TOTAL CONTRIBUTORS: (26)**
 
 #### 📛Owners (1): 
 - 📛coz 
 
-#### Collaborators (5): 
+#### Collaborators (6): 
 - 🔰cbell
 - 🌀Hexicube
-- 🔰Invidia 
+- 🔰Invidia
+- 🔰jdudle3
 - 🔰Max
 - NthTensor
 
