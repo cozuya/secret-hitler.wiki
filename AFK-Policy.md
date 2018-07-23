@@ -40,8 +40,8 @@ If Administrators, Editors, and/or Moderators (here on out referred to as 'we' o
 ###
      Ex:
          |  Mod  |      Date      | Action      |    User     |      IP       |    Comment   |
-         |  coz  |  x/x/x  xx:xx  |             |    DFinn    | xx.xxx.xxx.xx |  AFK - 'xth' |
-         |  coz  |  x/x/x  xx:xx  | setLosses-x |    DFinn    | xx.xxx.xxx.xx |     -'x'     |
+         |  coz  |  x/x/x  xx:xx  |             |    jdudle3    | xx.xxx.xxx.xx |  AFK - 'xth' |
+         |  coz  |  x/x/x  xx:xx  | setLosses-x |    jdudle3    | xx.xxx.xxx.xx |     -'x'     |
 
 
 *Please take advantage of the ability to add specific losses instead of having to recalculate the value itself.*
