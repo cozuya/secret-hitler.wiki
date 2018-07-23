@@ -10,7 +10,7 @@
 
 ## **Contributing Guidelines**
 
-Hello and thanks for considering contributing to this project. Any accepted PR will be rewarded with a special contributor status on the site and orange color!
+Hello and thanks for considering contributing to this project. Any accepted PR will be rewarded with a special contributor status on the site and teal color!
 If you're new to programming in general and want to get started, I would recommend the visual studio code editor (not visual studio) and I like my setup which
 you can find here: https://github.com/cozuya/visual-studio-code-settings-and-snippets
 
@@ -72,13 +72,13 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ### [Secret Hitler.io](https://secrethitler.io)
 
-- On the game website when someone has contributed code to the open source project on GitHub, they get a special **teal** color as well as be endlessly pestered about why they are orange by their fellow players.
+- On the game website when someone has contributed code to the open source project on GitHub, they get a special **teal** color as well as be endlessly pestered about why they are teal by their fellow players.
 
 ### [Discord](https://discord.gg/secrethitlerio)
 
 - On Discord, Contributors are provided 6 different color roles in addition to the default **teal** color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
 
-   - @🧡Contributor (orange default role/color)
+   - @💙Contributor - Default Teal
    - @💜Contributor - Purple 
    - @💗Contributor - Pink 
    - @💛Contributor - Yellow 
