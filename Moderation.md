@@ -80,7 +80,11 @@ Moderators are expected to be helpful to anyone in need throughout the server's 
 
 ## 🔰Editors
 
-Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc. The very nature of which an Editor is recruited is mysterious. The current, most prominent rumor is that the Editors are recruited by the Goddess, Themis, after making an unspecified blood sacrifice and reciting the entire screenplay of *Invasion of the Body Snatchers (1956)* from memory. The additional tools that Editors have access to on site are listed below:
+Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc.
+
+The very nature of which an Editor is recruited is mysterious. The current, most prominent rumor is that the Editors are recruited by the Goddess, Themis, after making an unspecified blood sacrifice and reciting the entire screenplay of *Invasion of the Body Snatchers (1956)* from memory.
+
+The additional tools that Editors have access to on site are listed below:
 
  - **Get user IP** - Request the real IP being used by an account. This should only be used in extreme circumstances.
 
