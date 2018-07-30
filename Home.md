@@ -38,7 +38,7 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.14.10* released 7-23-2018*
+> ### **Current Version:** *Version 0.14.10* released 7-20-2018*
 
  - You can delete people from your blacklist again.
  - Elo minimum games now lets a player who has either seasonal or overall elo above it play in that game. You still need to have seasons on though (will get to that later).
