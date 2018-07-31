@@ -125,7 +125,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙DFinn 
 - 💙goonbee
 - 💙HREmperor
-- 💙Idrissa
+- 🌀Idrissa
 - 🔰Invidia
 - 💙jbasari
 - 💙JerMej1s
