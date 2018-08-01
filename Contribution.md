@@ -109,10 +109,9 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 #### 📛Owners (1): 
 - 📛coz 
 
-#### Collaborators (6): 
+#### Collaborators (5): 
 - 🔰cbell
 - 🌀Hexicube
-- 🔰Invidia
 - 🔰jdudle3
 - 🔰Max
 - NthTensor
@@ -126,7 +125,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙goonbee
 - 💙HREmperor
 - 🌀Idrissa
-- 🔰Invidia
+- 💙Invidia
 - 💙jbasari
 - 💙JerMej1s
 - 💙LordVader
