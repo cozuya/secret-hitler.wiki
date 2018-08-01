@@ -91,7 +91,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 - This will help be evident of your prior experience in coding for the site.
 
-## 🔰Collaborators
+## Collaborators
 
 - Collaborators are given special increased access to GitHub functions such as merging Pull Requests into the master branch as well as editing the wiki directly within the application using the Editing mode.
 
@@ -104,12 +104,10 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 ***
 ### List of the current Contributors
 
-### 📛🔰💙 **TOTAL CONTRIBUTORS: (26)**
-
-#### 📛Owners (1): 
+#### 📛Owner:
 - 📛coz 
 
-#### Collaborators (5): 
+#### Collaborators (5):
 - 🔰cbell
 - 🌀Hexicube
 - 🔰jdudle3
