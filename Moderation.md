@@ -118,7 +118,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (17)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
 **We only allow (at most) 20 active Moderators.**
 
 #### 🔰Editors (5): 
@@ -128,7 +128,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (12): 
+#### 🌀Moderators (11): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀dia
@@ -138,6 +138,5 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🌀mara717
 - 🌀Number5 
 - 🌀Ophxlia 
-- 🌀RavenCaps
 - 🌀Tubadevil
 - 🌀Yawner
