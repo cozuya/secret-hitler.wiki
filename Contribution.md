@@ -6,7 +6,9 @@
 
 ***Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool orange name!***
 
-> - [List of the current Contributors](https://github.com/cozuya/secret-hitler/wiki/Contribution#list-of-the-current-contributors)
+>#### [List of the current Contributors](https://github.com/cozuya/secret-hitler/wiki/Contribution#list-of-the-current-contributors)
+> #### [Blacklisted word fragments list](https://github.com/cozuya/secret-hitler/blob/master/iso/blacklistwords.js)
+Let me know if you can think of obvious ones that need to be added here.  Patterns that match any of these cannot be used for usernames or game names. - coz
 
 ## **Contributing Guidelines**
 
@@ -76,7 +78,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ### [Discord](https://discord.gg/secrethitlerio)
 
-- On Discord, Contributors are provided 6 different color roles in addition to the default **teal** color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
+- On Discord, Contributors have their own private channel. Contributors are also provided 5 different color roles in addition to the default **teal** color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
 
    - @💙Contributor - Default Teal
    - @💜Contributor - Purple 
