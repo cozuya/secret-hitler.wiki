@@ -2,22 +2,23 @@
 
 ***
 
-> ### [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators-2)
-Moderator recruitment drives are announced on the site and its discord server when there are a few spots open. Players may apply for the "Trial Mod" role through the link provided with the announcement. A Trial Mod typically should have much experience with the site and its discord server. Successful applicants will undergo a several-weeks-long test of their judgement and activeness. If they pass the test, they get promoted to Moderator.
+>## [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators-2)
 
-> ### [Blacklisted word fragments list](https://github.com/cozuya/secret-hitler/blob/master/iso/blacklistwords.js)
-Let me know if you can think of obvious ones that need to be added here.  Patterns that match any of these cannot be used for usernames or game names. - coz
+># 🌀Moderator Guidelines:
 
-# 🌀Moderation Guidelines:
+Moderators are users who are given special tools to uphold the community of secrethitler.io and its Discord server, enforcing the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler). Enforcement entails noting violations, warning violators, and punishing any violating users as necessary. 
 
-Moderators must be ambassadors for the game and must behave respectfully at all times towards players new and old, other Moderators, and even players who need to be banned. Moderators are recommended to enable the right sidebar in game to monitor general chat.
+Before any action is taken against a user, that user should have received a warning(or warnings depending on the severity of the violation) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. Moderators should also screenshot violations, if necessary, for future reference and post these images on the appropriate Discord channels/servers. If any non-urgent action needs to be taken against a user and that user is currently in a game, please be nice and wait until that game is done. If you do not have time for that, please at least inform the game through observer chat.
 
-Moderators must enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler). Enforcement should include a warning (or warnings depending on the severity of the offence) before any action is taken. Please note all warnings in the Mod Log and, if necessary, in the appropriate discord channels/servers. If any non-urgent action needs to be taken against a player and that player is currently in a game, please be nice and wait until that game is done. If you do not have time for that, please at least inform the game through observer chat.
+On-site, Moderators are not to enforce the ToU on private players in the same way as it is enforced on other players. Private player's usernames are not seen by the normal playerbase and therefore should not be moderated. Private game chats are also not seen by the normal playerbase and therefore should not be moderated. Private game names, however, are seen by the normal playerbase and should be moderated as normal.
 
-## Moderator Panel
+Moderators are required to have an active account on both secrethitler.io and its Discord server. Moderators must be ambassadors for the game and must behave respectfully at all times towards players new and old, other Moderators, and even users who need to be banned. When in game, it is heavily recommended Moderators enable the right sidebar to monitor general chat, and have Discord open.
+  
+
+># Moderator Panel
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
 
-A page in the lobby that has a log of all moderator actions and comments as well as a list of all online players, and their IPs. IPs are obfuscated for privacy concerns. The names of the online players are coloured as such:
+A page in the secrethitler.io lobby that has a log of all moderator actions and comments as well as a list of all online players, and their IPs. IPs are obfuscated for privacy concerns. The names of the online players are coloured as such:
 
 ![Screenshot](https://cdn.discordapp.com/attachments/430903707861909521/470409884949807104/unknown.png)
 
@@ -27,7 +28,7 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
 - **Comment without action** - Adds a Moderator's comment to the mod log without taking an action.
 
-- **Clear/delete general chat**
+- **Clear/delete general chat** - Clears the entire general chat. Does not work on any specific player.
 
  - **Ban user** - Permanently scrambles an account's password, rendering the account inaccessible.
 
@@ -39,7 +40,7 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
  - **1 Hour IP Timeout** - IP bans an account for one hour.
 
- - **Delete player cardback and log them out**
+ - **Delete player cardback and log them out** - For cardbacks that violate the ToU.
 
  - **Toggle player private-only** - Turns a player's account from public to private and logs them out.
 
@@ -47,40 +48,67 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
  - **Set general chat sticky** - Creates a 'sticky' message that sticks to the top of general chat.  Can be used on broadcasts as well.  To remove a sticky, set sticky with a space in the comment box.
 
- - **Delete/clear player bio**
+ - **Delete/clear player bio** - Clears a player's profile bio.
 
  - **Toggle: Disable account creation** - Turn on to disable account creation. Please only use it when needed and remember to turn it off afterwards. 
 
- - **Toggle: Disable ipbans including new account restrictions** - Again, please make sure this is only switched on as long as necessary.
+ - **Toggle: Disable ipbans including new account restrictions** - Turn on to disable IP bans and new account restrictions. Please make sure this is only switched on as long as necessary.
 
- - **Toggle: Disable game creation**
+ - **Toggle: Disable game creation** - Turn on to disable the creation of games. Only use when necessary.
 
 [Click here for the Editor-only tool group](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors)
 
 There is an input field between the "Player or game name" field and the Moderator tools so that Moderators can mention any relevant info. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
 
-In the upper left corner is a link to broadcast a message to general chat and all games. Please use this only when necessary.
+In the upper left corner of the mod panel is a link to broadcast a message to general chat and all games. Please use this only when necessary.
 
 Moderators will have a blue user name with a light red "(M)" after their name in userlist (and put on top regardless of winrate/Elo) and game (observer only) and general chat.
 
-## Reports Panel
+># Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
 
-There is a yellow chat bubble button in the upper right corner.  If a player has made a report in a game, and no Moderators have clicked on the chat bubble, it will be glowing for all mods, even if they were not logged in.  After a Moderator has clicked on it, sending them to the reports page, it will no longer glow until a new report is made.
+Next to the Moderator panel symbol is a yellow chat bubble. If a player has made a report in a game, and no Moderators have clicked on the chat bubble, it will be glowing for all Moderators, even if they were not logged in.  After a Moderator has clicked on it, sending them to the reports page, it will no longer glow until a new report is made.
 
-Clicking on the yellow chat bubble brings them to the reports panel detailing all reports made.
+While in the reports panel, Moderators will be able to view each report's date and time of creation, game UID, reported player, reporting player and their comment, game type, and status of resolution.
 
-While in the report panel there is a toggle option to "check" that the report has been handled appropriately titled **Resolved**. 
+Upon resolving a report, Moderators must use its toggle to show to other Moderators that the report has been handled appropriately.
 
-## Discord
+># Additional On-Site Moderator Tools
 
-There are private channels on the site's Discord server for Moderators to discuss and further investigate issues. There is also a public reports channel for Moderators to mark reports, upon resolution, with designated emoji.
+- In lobby view, Moderators may view a table's creating player.
+- In the userlist, players marked with a "P-" are private players and will not be seen by the normal playerbase.
+- In a player's profile, Moderators will have access to that player's obfuscated IP.
+- In a game, observing Moderators will have a button, labeled "Mod Chat", that allows them to view roles and cards in the chat box. The "Mod Chat" does not actually activate until the end of the round in which it is activated. Be patient.
+- In a game, observing Moderators will bypass the "No Observer Chat" filter when speaking.
+- In a private game, observing Moderators will be able to view chat and even speak.
 
-Moderators are expected to be helpful to anyone in need throughout the server's channels.
+># Discord
 
-## 🔰Editors
+Moderators must enforce the ToU on the site's Discord server as well. Aside from channels designed for general community needs there are several channels, designated as "AEM CHANNELS", for Moderators to investigate and discuss issues. They are as follows:
+- **#player-reports** - A public channel where reports from the site are automatically posted. These reports detail the game UID, the player reported and their seat number, the type of report, and the comment from the reporting player. Similar to toggling reports upon resolution on-site, Moderators must "react", using the designated emoji, to describe the report's resolution. Moderators and above may post in this channel whereas others will not.
+- **#public-mod-log** - A public channel in which Moderators may post their actions publicly if necessary. Discord bots may also use this channel if programmed to. Users who do not have the Moderator role will not be able to post in this channel.
+- **#mod-support** - A public channel in which users may request help from Moderators.
+- **#automated-reports** - A private channel where reports are automatically generated for certain player actions on-site. These reports will detail the reported player, their seat number, their role, their offending action, and the game UID. A report will also be generated when a Moderator subscribes to "Mod Chat" in a game in which no automatic report was generated.
+- **#private-trial-mod** - A private channel for Trial Moderators to discuss issues with Moderators.
+- **#private-aem** - A private channel for Moderators to discuss issues.
+- **#private-editor** - A private channel, which not even Moderators may access, for Editors to discuss top-secret issues.
+- **#deleted-text-screenshots** - A private channel in which Moderators must log, by means of screenshot, all comments and images deleted from Discord.
 
-Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc.
+># Trial Moderators
+
+Trial Moderators are users who are being tested for the Moderator role. Trial Moderators are tested on their activity and their judgement of reports. This test may last many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
+
+Trial Moderators do not have any special color, special symbol, or elevated standing in userlists and have very limited access to the tools Moderators have as they are not expected to resolve issues on their own. 
+- On-site, Trial Moderators have access to the Reports Panel in the same manner Moderators do. Trial Moderators may also see a game's creating user.
+- On the Discord server, Trial Moderators have no significant powers but instead have Moderator-level access to **#player-reports**, **#automated-reports**, and **#private-trial-mod**.
+
+Using what is available to them, Trial Moderators should aim to help Moderators determine appropriate actions on reports and relay their judgement via the **#private-trial-mod** channel.
+
+Recruitment for the role begins via a GitHub issue when the Moderator team is lacking members. This issue will be presented on-site and on its Discord server. Any user may apply. If accepted, that user may reveal their new role publicly if they wish. However, the Moderator team will not publicly reveal the accepted user without their consent. This is because Trial Moderators do not officially represent the Moderator team and may not even want to be identified by their new role.
+
+># 🔰Editors
+
+Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities, Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc.
 
 The very nature of which an Editor is recruited is mysterious. The current, most prominent rumor is that the Editors are recruited by the Goddess, Themis, after making an unspecified blood sacrifice and reciting the entire screenplay of *Invasion of the Body Snatchers (1956)* from memory.
 
@@ -104,17 +132,17 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Promote player to editor**
 
- - **Reset server (double click)** - Resets the server. Use sparingly!
+ - **Reset server (double click)**
 
-## Being an Active Moderator
+># Being an Active Moderator
 
-In order the keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions on discord. If a Moderator appears to be lacking in activity they are subject to having their role revoked.
+In order the keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity they are subject to having their role revoked.
 
 This is to ensure all Moderators are actively helping the site and community, and to make room for those who wish to have the role of Moderator.
 
 ***
 
-#### 📛Administrators (2): 
+#### 📛Administrators: 
 - 📛coz 
 - 📛Stine 
 
