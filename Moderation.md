@@ -94,6 +94,27 @@ Moderators must enforce the ToU on the site's Discord server as well. Aside from
 - **#private-editor** - A private channel, which not even Moderators may access, for Editors to discuss top-secret issues.
 - **#deleted-text-screenshots** - A private channel in which Moderators must log, by means of screenshot, all comments and images deleted from Discord.
 
+># AFK Policy
+
+A policy has been put in place to combat players who become away-from-keyboard(AFK) too often. First, to identify an AFK player, that player must be AFK for a **minimum of three minutes**. If that player has not returned in that time, that player should then be reported to Moderators. Players are then expected to remake, unless the game is ranked and razor-close to ending. If the latter is the case, players should immediately request a Moderator via lobby chat or, more preferably, Discord **#mod-support**. The arriving Moderator must then decide if wins/losses shall be given and which team is the winner.
+
+Next, Moderators must resolve the reports and determine the number of recent AFKs the reported player has. AFKs are to be counted in a chain with 24 hours, at most, in between AFKs. For example, if a second AFK occurs twenty hours after the first and the third AFK occurs ten hours after the second, that is considered a **"3 AFK chain"** because there is less than 24 hours in between AFKs. The determined number of AFKs in the chain period are to be labeled on the most recent AFK report in Discord **#player-reports** by means of "reaction".
+
+Finally comes the consequences. If a player has one AFK in their chain, they are to receive no punishment for said AFK. However, if a player has two AFKs in their chain, that player is to receive a **6 hour timeout.** For a "3 AFK chain" players are to be handed an **18 hour timeout**. For a "4 AFK chain" players are to receive a **BAN**. Any players found evading this rule, yet still AFKing many times throughout the course of a few days, are to be discussed by Moderators to determine appropriate punishment.
+
+1st AFK = No Punishment
+
+2nd AFK = 6 Hour Timeout
+
+3rd AFK = 18 Hour Timeout
+
+4th AFK = Ban
+
+## Ragequits
+
+Sometimes, AFKs aren't accidental and, instead, players leave the game in the interest of avoiding another player's style of play or to avoid a loss. These are to be punished in supplement to AFKs. First, count the ragequit among the player's "AFK chain". Determine whatever consequence is required, if any. Before applying it, factor in that the ragequiter intentionally ruined a game for other players, which is similar to gamethrowing. The punishment will usually result in a ban or an 18 hour timeout at the very least.
+
+
 ># Trial Moderators
 
 Trial Moderators are users who are being tested for the Moderator role. Trial Moderators are tested on their activity and their judgement of reports. This test may last many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
