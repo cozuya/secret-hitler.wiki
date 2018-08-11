@@ -40,6 +40,8 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
  - **1 Hour IP Timeout** - IP bans an account for one hour.
 
+ - **6 Hour Non-IP Timeout** - Bans an account for six hours. Does not ban IP.
+
  - **Delete player cardback and log them out** - For cardbacks that violate the ToU.
 
  - **Toggle player private-only** - Turns a player's account from public to private and logs them out.
@@ -55,6 +57,10 @@ Underneath that is a list of tools divided into two groups. The first group, whi
  - **Toggle: Disable ipbans including new account restrictions** - Turn on to disable IP bans and new account restrictions. Please make sure this is only switched on as long as necessary.
 
  - **Toggle: Disable game creation** - Turn on to disable the creation of games. Only use when necessary.
+
+ - **Restore User** - Remove any pre-existing timeout or ban.
+
+ - **Restore IP** - Remove any pre-existing IP ban.
 
 [Click here for the Editor-only tool group](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors)
 
@@ -79,6 +85,7 @@ Upon resolving a report, Moderators must use its toggle to show to other Moderat
 - In the userlist, players marked with a "P-" are private players and will not be seen by the normal playerbase.
 - In a player's profile, Moderators will have access to that player's obfuscated IP.
 - In a game, observing Moderators will have a button, labeled "Mod Chat", that allows them to view roles and cards in the chat box. The "Mod Chat" does not actually activate until the end of the round in which it is activated. Be patient.
+- In a game, observing Moderators will have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. This is used to end games in which one team virtually has won the game but a player has AFKed, and thus, the game can't end.
 - In a game, observing Moderators will bypass the "No Observer Chat" filter when speaking.
 - In a private game, observing Moderators will be able to view chat and even speak.
 
@@ -110,9 +117,9 @@ Finally comes the consequences. If a player has one AFK in their chain, they are
 
 4th AFK = Ban
 
-## Ragequits
+In certain cases, a player is allowed to leave an active game without punishment. **Before the first election is voted on,** a player is allowed to leave if they don't have time to play, or there is a seated player they have blacklisted. After the first election is voted on, those excuses may not be used. A player is also allowed to leave during a game in case of an emergency. For any of these situations, the player must contact a Moderator to explain their reason for leaving.
 
-Sometimes, AFKs aren't accidental and, instead, players leave the game in the interest of avoiding another player's style of play or to avoid a loss. These are to be punished in supplement to AFKs. First, count the ragequit among the player's "AFK chain". Determine whatever consequence is required, if any. Before applying it, factor in that the ragequiter intentionally ruined a game for other players, which is similar to gamethrowing. The punishment will usually result in a ban or an 18 hour timeout at the very least.
+Sometimes, a player leaves the game in the interest of avoiding a loss. These are to be punished in addition to AFK count. First, count the ragequit among the player's "AFK chain". Determine whatever consequence is required, if any. Before applying it, factor in that the ragequiter intentionally ruined a game for other players by leaving. The resulting punishment should be a ban or an 18 hour timeout at the very least.
 
 
 ># Trial Moderators
@@ -143,7 +150,7 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Ban & IP ban player for: 18 hours/one week** - Bans an account permanently. Bans its IP for the selected amount of time.
 
- - **Delete user** - Deletes the specific user, username, and password from database.  Should be used to restore/remake accounts. Should **NOT** be used to ban.
+ - **Delete user** - Deletes a specific account from the database. Does not delete profile.
 
  - **Delete/reset player profile** - As player profiles are stored separate from username and password, this deletes the specific user's profile.  Should be used to completely reset a player and/or clear all of a player's mark on the game.
 
