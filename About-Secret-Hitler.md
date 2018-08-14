@@ -39,7 +39,7 @@ Don't collude or multiaccount. Don't try to turn away newbies from your games. D
 
 ### Terms of Use - usernames
 
-Usernames must not consist of ethnic slurs, religious intolerance, or content that is pornographic, obscene, or abusive. Usernames that do not adhere to these rules may be toggled to private-games-only or banned by moderators, however, memey usernames such as "HutlerDidNothingWrong" or "dickbutt" are probably OK. If you wish to sign up with a username that is not allowed, please do us all a favor and toggle on "Private game player only" when setting up an account.
+Usernames must not consist of ethnic slurs, religious intolerance, or content that is pornographic, obscene, or abusive. Usernames that do not adhere to these rules may be toggled to private-games-only or banned by moderators, however, meme usernames such as "HutlerDidNothingWrong" or "dickbutt" are probably OK. If you wish to sign up with a username that is not allowed, please do us all a favor and toggle on "Private game player only" when setting up an account.
 
 ### Terms of Use - player uploaded cardbacks
 
@@ -64,7 +64,7 @@ React, Redux, Sass, Semantic UI, jQuery, SocketIO.
 
 #### Back end:
 
-Node, Express, Pug, Passport, Mongodb with Mongoose, SocketIO.
+Node, Express, Pug, Passport, MongoDB with Mongoose, SocketIO.
 
 ### Alterations to the original game:
 
@@ -74,4 +74,4 @@ Node, Express, Pug, Passport, Mongodb with Mongoose, SocketIO.
 
 - Adapted the [rules explanation](https://secrethitler.io/rules) to account for online vs physical play.
 
-- There is an option when players make a game to "rebalance" the 6, 7 and 9 player games - 6p starts with a fascist policy already enacted, 7p starts with one less fascist policy in the deck, 9p starts with two less facist policies in the deck. Players (and results from analyzing statistics) have noted that these game modes are not balanced well in the original ruleset.
+- There is an option when players make a game to "rebalance" the 6, 7 and 9 player games - 6p starts with a fascist policy already enacted, 7p starts with one less fascist policy in the deck, 9p starts with two less fascist policies in the deck. Players (and results from analyzing statistics) have noted that these game modes are not balanced well in the original ruleset.
