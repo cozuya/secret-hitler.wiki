@@ -15,13 +15,10 @@
   -  Contribution guidelines.
 
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
-  -  Rules for how to play.
+  -  Rules for how to play and basic strategies.
 
 **[Terms and Guidelines](https://github.com/cozuya/secret-hitler/wiki/Terms-and-Guidelines)**
   -  Additional terms and guidelines.
-
-**[Strategy Notes](https://github.com/cozuya/secret-hitler/wiki/Strategy-Notes)**
-  -  Helpful strategy notes.
 
 **[About Secret Hitler IO](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
   -  About the game and site.
