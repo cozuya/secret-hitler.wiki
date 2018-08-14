@@ -13,4 +13,4 @@ _Note: All rights regarding play on the services of secrethitler.io are reserved
   -  A majority vote is run through the AEM team, of which all members are asked to participate, to vote for or against the suggested policy change.
   -  On a majority vote of which more than 75% of the AEM team has voted, and more than half of the votes were yes, the policy is essentially enacted.
   -  The policy is run by the @🔰Editor team once more, but thoroughly, to make sure it does not conflict with any existing rules.
-  -  The policy is enacted and publically announced to the player base.
+  -  The policy is enacted and publicly announced to the player base.
