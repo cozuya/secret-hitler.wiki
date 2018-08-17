@@ -2,7 +2,7 @@
 
 ***
 
->## [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators-2)
+>## [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation/_edit#administrators)
 
 ># 🌀Moderator Guidelines:
 
@@ -174,7 +174,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (14)**  
 **We only allow (at most) 20 active Moderators.**
 
 #### 🔰Editors (5): 
@@ -184,7 +184,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (11): 
+#### 🌀Moderators (9): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀dia
@@ -192,7 +192,5 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🌀Idrissa
 - 🌀littlebird
 - 🌀mara717
-- 🌀Number5 
 - 🌀Ophxlia 
-- 🌀Tubadevil
 - 🌀Yawner
