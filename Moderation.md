@@ -8,9 +8,9 @@
 
 Moderators are users who are given special tools to uphold the community of secrethitler.io and its Discord server, enforcing the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler). Enforcement entails noting violations, warning violators, and punishing any violating users as necessary. 
 
-Before any action is taken against a user, that user should have received a warning(or warnings depending on the severity of the violation) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. Moderators should also screenshot violations, if necessary, for future reference and post these images on the appropriate Discord channels/servers. If any non-urgent action needs to be taken against a user and that user is currently in a game, please be nice and wait until that game is done. If you do not have time for that, please at least inform the game through observer chat.
+Before any action is taken against a user, that user should have received a warning (or warnings depending on the severity of the violation) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. Moderators should also screenshot violations, if necessary, for future reference and post these images on the appropriate Discord channels/servers. If any non-urgent action needs to be taken against a user and that user is currently in a game, please be nice and wait until that game is done. If you do not have time for that, please at least inform the game through observer chat.
 
-On-site, Moderators are not to enforce the ToU on private players in the same way as it is enforced on other players. Private player's usernames are not seen by the normal playerbase and therefore should not be moderated. Private game chats are also not seen by the normal playerbase and therefore should not be moderated. Private game names, however, are seen by the normal playerbase and should be moderated as normal.
+On-site, Moderators are not to enforce the ToU on private players in the same way as it is enforced on other players. Private player's usernames are not seen by the normal playerbase and therefore should not be moderated. Private game chats are also not seen by the normal playerbase and therefore should not be moderated. Private game names, however, are seen by the normal playerbase and should be moderated as usual.
 
 Moderators are required to have an active account on both secrethitler.io and its Discord server. Moderators must be ambassadors for the game and must behave respectfully at all times towards players new and old, other Moderators, and even users who need to be banned. When in game, it is heavily recommended Moderators enable the right sidebar to monitor general chat, and have Discord open.
   
@@ -18,9 +18,9 @@ Moderators are required to have an active account on both secrethitler.io and it
 ># Moderator Panel
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
 
-A page in the secrethitler.io lobby that has a log of all moderator actions and comments as well as a list of all online players, and their IPs. IPs are obfuscated for privacy concerns. The names of the online players are coloured as such:
+A page in the secrethitler.io lobby that has a log of all moderator actions and comments as well as a list of all online players, and their IPs. IPs are obfuscated for privacy concerns. ~~The names of the online players are colored as such:~~
 
-![Screenshot](https://cdn.discordapp.com/attachments/430903707861909521/470409884949807104/unknown.png)
+
 
 Below that list is an input field for Moderators to type in a player or game name.
 
@@ -81,10 +81,10 @@ Upon resolving a report, Moderators must use its toggle to show to other Moderat
 
 ># Additional On-Site Moderator Tools
 
-- In lobby view, Moderators may view a table's creating player.
-- In the userlist, players marked with a "P-" are private players and will not be seen by the normal playerbase.
-- In a player's profile, Moderators will have access to that player's obfuscated IP.
-- In a game, observing Moderators will have a button, labeled "Mod Chat", that allows them to view roles and cards in the chat box. The "Mod Chat" does not actually activate until the end of the round in which it is activated. Be patient.
+- From lobby view, Moderators may view a table's creating player.
+- In the lobby userlist, players marked with a "P-" are private players and will not be seen by the normal playerbase.
+- In a player's profile, Moderators may view that player's obfuscated IP.
+- In a game, observing Moderators will have a button, labeled "Mod Chat", that allows them to view roles and cards in the chat box. The "Mod Chat" may not appear until the end of the round in which it is activated. Be patient.
 - In a game, observing Moderators will have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. This is used to end games in which one team virtually has won the game but a player has AFKed, and thus, the game can't end.
 - In a game, observing Moderators will bypass the "No Observer Chat" filter when speaking.
 - In a private game, observing Moderators will be able to view chat and even speak.
