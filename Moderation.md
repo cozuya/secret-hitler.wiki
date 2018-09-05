@@ -2,7 +2,7 @@
 
 ***
 
->## [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation/_edit#administrators)
+>## [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
 
 ># 🌀Moderator Guidelines:
 
