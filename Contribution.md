@@ -116,7 +116,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 🔰Max
 - NthTensor
 
-#### 💙Contributors (20): 
+#### 💙Contributors (21): 
 - 💙Auengun
 - 💙banc
 - 💙bot
@@ -129,6 +129,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙jbasari
 - 💙JerMej1s
 - 💙JohnCena
+- 💙jules
 - 💙LordVader
 - 💙OuchYouHitMe
 - 💙Royal2000H
