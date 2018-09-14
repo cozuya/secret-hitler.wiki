@@ -18,11 +18,11 @@ Moderators are required to have an active account on both secrethitler.io and it
 ># Moderator Panel
 ![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
 
-A page in the secrethitler.io lobby that has a log of all moderator actions and comments as well as a list of all online players, and their IPs. IPs are obfuscated for privacy concerns. ~~The names of the online players are colored as such:~~
+A page in the secrethitler.io lobby that has a log of all moderator actions and comments as well as a list of all online players, and their IPs. IPs are obfuscated for privacy concerns. The names of the online players are colored as such:
 
+![](https://screenshotscdn.firefoxusercontent.com/images/c2ca369f-a630-46b2-86f8-87b9f9ee37f6.png)
 
-
-Below that list is an input field for Moderators to type in a player or game name.
+Below the mod log's player list is an input field for Moderators to type in a player or game name.
 
 Underneath that is a list of tools divided into two groups. The first group, which both Moderators and Editors may use, are listed below:
 
