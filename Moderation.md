@@ -184,7 +184,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (8): 
+#### 🌀Moderators (11): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀Hexicube
@@ -193,3 +193,6 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🌀mara717
 - 🌀Ophxlia 
 - 🌀Yawner
+- 🌀Moranki
+- 🌀jules
+- 🌀EpicPigeon
