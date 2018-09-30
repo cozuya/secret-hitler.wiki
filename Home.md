@@ -38,7 +38,26 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.14.12 released 8-8-2018*
+> ### **Current Version:** *Version 0.14.13 released 9-29-2018*
+
+**Welcome to season 4!**
+
+The top 10 players of season 3 are:
+
+    Fusilli - 2138
+    SheepManu - 2127
+    HomoSapien - 2068
+    Samsung - 2035
+    benjamin172 - 2031
+    harvyyy - 2025
+    imbapingu - 2014
+    Manu1234 - 1991
+    Jasmine - 1989
+    NotIconic - 1917
+
+**New this season:** the top 5 players of last season now have special badges thanks to mod benjamin172. Unfortunately not a lot to report lately, I've been incredibly busy and haven't had the time. We do have 2 new emotes! LibFrown and FasFrown. Also speed mode is now enabled by default when entering create game. Both by new contributor PeeOnBus. Thanks for playing!
+
+> ### *Version 0.14.12 released 8-8-2018*
 
 **250,000 games played! Wow!**
 
