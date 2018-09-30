@@ -127,12 +127,12 @@ Sometimes, a player leaves the game in the interest of avoiding a loss. These ar
 Trial Moderators are users who are being tested for the Moderator role. Trial Moderators are tested on their activity and their judgement of reports. This test may last many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
 
 Trial Moderators do not have any special color, special symbol, or elevated standing in userlists and have very limited access to the tools Moderators have as they are not expected to resolve issues on their own. 
-- On-site, Trial Moderators have access to the Reports Panel in the same manner Moderators do. Trial Moderators may also see a game's creating user.
-- On the Discord server, Trial Moderators have no significant powers but instead have Moderator-level access to **#player-reports**, **#automated-reports**, and **#private-trial-mod**.
+- On-site, Trial Moderators have access to the Reports Panel in the same manner Moderators do. Trial Moderators may also see a table's creating user and view a user's obfuscated IP in that user's profile.
+- On the Discord server, Trial Moderators have no significant powers but instead have access to **#player-reports** and **#private-trial-mod**.
 
 Using what is available to them, Trial Moderators should aim to help Moderators determine appropriate actions on reports and relay their judgement via the **#private-trial-mod** channel.
 
-Recruitment for the role begins via a GitHub issue when the Moderator team is lacking members. This issue will be presented on-site and on its Discord server. Any user may apply. If accepted, that user may reveal their new role publicly if they wish. However, the Moderator team will not publicly reveal the accepted user without their consent. This is because Trial Moderators do not officially represent the Moderator team and may not even want to be identified by their new role.
+Recruitment for the role begins via a GitHub issue when the Moderator team is lacking members. This issue will be presented on-site and on Discord. Any user may apply. If accepted, that user may reveal their Trial Moderator status publicly if they wish. However, the Moderator team will not publicly reveal the accepted user without their consent. This is because Trial Moderators do not officially represent the Moderator team and may not even want to be identified as a Trial Moderator.
 
 ># 🔰Editors
 
