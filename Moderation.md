@@ -188,9 +188,9 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀EpicPigeon
-- 🌀Hexicube
-- 🌀Idrissa
-- 🌀jules
+- 🌀💙Hexicube
+- 🌀💙Idrissa
+- 🌀💙jules
 - 🌀littlebird
 - 🌀Majstor
 - 🌀mara717
