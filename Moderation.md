@@ -174,7 +174,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (18)**  
 **We only allow (at most) 20 active Moderators.**
 
 #### 🔰Editors (5): 
@@ -184,15 +184,17 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (11): 
+#### 🌀Moderators (13): 
 - 🌀benjamin172
 - 🌀cayseron
+- 🌀EpicPigeon
 - 🌀Hexicube
 - 🌀Idrissa
-- 🌀littlebird
-- 🌀mara717
-- 🌀Ophxlia 
-- 🌀Yawner
-- 🌀Moranki
 - 🌀jules
-- 🌀EpicPigeon
+- 🌀littlebird
+- 🌀Majstor
+- 🌀mara717
+- 🌀Moranki
+- 🌀Ophxlia
+- 🌀Samsung
+- 🌀Yawner
