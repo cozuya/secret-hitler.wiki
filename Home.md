@@ -55,7 +55,7 @@ The top 10 players of season 3 are:
     Jasmine - 1989
     NotIconic - 1917
 
-**New this season:** the top 5 players of last season now have special badges thanks to mod benjamin172. Unfortunately not a lot to report lately, I've been incredibly busy and haven't had the time. We do have 2 new emotes! LibFrown and FasFrown. Also speed mode is now enabled by default when entering create game. By contributors PeeOnBus and LordVader, respectively. Thanks for playing!
+**New this season:** the top 5 players of last season now have special badges thanks to mod benjamin172. Unfortunately not a lot to report lately, I've been incredibly busy and haven't had the time. We do have 2 new emotes! LibFrown and FasFrown credit to new contributor PeeOnBus. Also, speed mode is now enabled by default when entering create game credit by contributor LordVader. Thanks for playing!
 
 > ### *Version 0.14.12 released 8-8-2018*
 
