@@ -111,12 +111,12 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 #### Collaborators (5):
 - 🔰cbell
-- 🌀Hexicube
+- 🌀💙Hexicube
 - 🔰jdudle3
 - 🔰Max
-- NthTensor
+- 💙nth
 
-#### 💙Contributors (21): 
+#### 💙Contributors (24): 
 - 💙Auengun
 - 💙banc
 - 💙bot
@@ -124,14 +124,16 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙DFinn 
 - 💙goonbee
 - 💙HREmperor
-- 🌀Idrissa
+- 🌀💙Idrissa
 - 💙Invidia
 - 💙jbasari
 - 💙JerMej1s
 - 💙JohnCena
-- 💙jules
+- 🌀💙jules
 - 💙LordVader
+- 💙nth
 - 💙OuchYouHitMe
+- 💙PeeOnBus
 - 💙Royal2000H
 - 💙sethe
 - 💙Skyrra
