@@ -133,7 +133,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙JohnCena
 - 🌀💙jules
 - 💙LordVader
-- 💙loveoken
+- 💙LoveOken
 - 💙nth
 - 💙OuchYouHitMe
 - 💙PeeOnBus
