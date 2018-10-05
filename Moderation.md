@@ -2,17 +2,17 @@
 
 ***
 
->## [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
+ - [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
 
-># 🌀Moderator Guidelines:
+># Moderator Guidelines:
 
-Moderators are users who are given special tools to uphold the community of secrethitler.io and its Discord server, enforcing the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler). Enforcement entails noting violations, warning violators, and punishing any violating users as necessary. 
+Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io and the rules on its Discord server. Enforcement entails noting violations, warning violators, and punishing any violators if necessary. Moderators must be ambassadors for the game and must behave respectfully at all times towards players new and old, other Moderators, and even users who need to be banned.
 
-Before any action is taken against a user, that user should have received a warning (or warnings depending on the severity of the violation) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. Moderators should also screenshot violations, if necessary, for future reference and post these images on the appropriate Discord channels/servers. If any non-urgent action needs to be taken against a user and that user is currently in a game, please be nice and wait until that game is done. If you do not have time for that, please at least inform the game through observer chat.
+Before any action is taken against a user, that user should have received a warning (or warnings depending on the severity of their violation) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. Moderators should also screenshot violations and warnings, if necessary, for future reference and post these images on the appropriate Discord channels/servers. If any non-urgent action needs to be taken against a user and that user is currently in a game, Moderators shall be patient and wait until the game is finished.
 
-On-site, Moderators are not to enforce the ToU on private players in the same way as it is enforced on other players. Private player's usernames are not seen by the normal playerbase and therefore should not be moderated. Private game chats are also not seen by the normal playerbase and therefore should not be moderated. Private game names, however, are seen by the normal playerbase and should be moderated as usual.
+On-site, Moderators are not to enforce the ToU on private players in the same way as it is enforced on other players. Private player's usernames and private game chats are not seen by the normal playerbase and therefore should not be moderated. Private game names, however, are seen by the normal playerbase and should be moderated as usual.
 
-Moderators are required to have an active account on both secrethitler.io and its Discord server. Moderators must be ambassadors for the game and must behave respectfully at all times towards players new and old, other Moderators, and even users who need to be banned. When in game, it is heavily recommended Moderators enable the right sidebar to monitor general chat, and have Discord open.
+Moderators are required to have an active account on both secrethitler.io and its Discord server.  When in game, it is heavily recommended Moderators enable the right sidebar to monitor general chat, and have Discord open. Moderators will have a blue user name with a light red "(M)" after their name in userlist (and put on top regardless of winrate/Elo) and game (observer only) and general chat.
   
 
 ># Moderator Panel
@@ -68,8 +68,6 @@ There is an input field between the "Player or game name" field and the Moderato
 
 In the upper left corner of the mod panel is a link to broadcast a message to general chat and all games. Please use this only when necessary.
 
-Moderators will have a blue user name with a light red "(M)" after their name in userlist (and put on top regardless of winrate/Elo) and game (observer only) and general chat.
-
 ># Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
 
@@ -84,16 +82,19 @@ Upon resolving a report, Moderators must use its toggle to show to other Moderat
 - From lobby view, Moderators may view a table's creating player.
 - In the lobby userlist, players marked with a "P-" are private players and will not be seen by the normal playerbase.
 - In a player's profile, Moderators may view that player's obfuscated IP.
-- In a game, observing Moderators will have a button, labeled "Mod Chat", that allows them to view roles and cards in the chat box. The "Mod Chat" may not appear until the end of the round in which it is activated. Be patient.
-- In a game, observing Moderators will have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. This is used to end games in which one team virtually has won the game but a player has AFKed, and thus, the game can't end.
+- In a game, observing Moderators will have a button, labeled "Mod Chat", that allows them to view roles and cards in the chat box. The "Mod Chat" may not appear until the end of the round in which it is activated. *This tool may only be used if there are no Moderator accounts in the game.*
+- In a game, observing Moderators will have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. This is used to end games in which the conclusion is clear but unreachable due to an AFK.
 - In a game, observing Moderators will bypass the "No Observer Chat" filter when speaking.
 - In a private game, observing Moderators will be able to view chat and even speak.
 
 ># Discord
 
-Moderators must enforce the ToU on the site's Discord server as well. Aside from channels designed for general community needs there are several channels, designated as "AEM CHANNELS", for Moderators to investigate and discuss issues. They are as follows:
-- **#player-reports** - A public channel where reports from the site are automatically posted. These reports detail the game UID, the player reported and their seat number, the type of report, and the comment from the reporting player. Similar to toggling reports upon resolution on-site, Moderators must "react", using the designated emoji, to describe the report's resolution. Moderators and above may post in this channel whereas others will not.
-- **#public-mod-log** - A public channel in which Moderators may post their actions publicly if necessary. Discord bots may also use this channel if programmed to. Users who do not have the Moderator role will not be able to post in this channel.
+Aside from channels designed for general community needs there are several channels, designated as "AEM CHANNELS", for Moderators to investigate and discuss issues. They are as follows:
+- **#development-contribution** - A public channel in which users may discuss bugs/issues and suggest changes.
+- **#player-reports** - A public channel where reports from the site are automatically posted. These reports detail the game UID, the name and seat number of the reported player, the type of report, and the comment from the reporting player. Similar to toggling reports upon resolution on-site, Moderators must "react", using the designated emoji, to describe the report's resolution.
+- **#public-mod-log** - A public channel in which Moderators may post their actions publicly if necessary. Discord bots may also post Moderator actions in this channel if programmed to.
+- **#action-log** - A private channel which logs every action taken on the server.
+- **#vc-log** - A private channel which logs every voice chat related action.
 - **#mod-support** - A public channel in which users may request help from Moderators.
 - **#automated-reports** - A private channel where reports are automatically generated for certain player actions on-site. These reports will detail the reported player, their seat number, their role, their offending action, and the game UID. A report will also be generated when a Moderator subscribes to "Mod Chat" in a game in which no automatic report was generated.
 - **#private-trial-mod** - A private channel for Trial Moderators to discuss issues with Moderators.
@@ -124,7 +125,7 @@ Sometimes, a player leaves the game in the interest of avoiding a loss. These ar
 
 ># Trial Moderators
 
-Trial Moderators are users who are being tested for the Moderator role. Trial Moderators are tested on their activity and their judgement of reports. This test may last many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
+Trial Moderators are users that are being tested for the Moderator role. Trial Moderators are tested on their activity and judgement of reports. This test may last many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
 
 Trial Moderators do not have any special color, special symbol, or elevated standing in userlists and have very limited access to the tools Moderators have as they are not expected to resolve issues on their own. 
 - On-site, Trial Moderators have access to the Reports Panel in the same manner Moderators do. Trial Moderators may also see a table's creating user and view a user's obfuscated IP in that user's profile.
@@ -138,7 +139,7 @@ Recruitment for the role begins via a GitHub issue when the Moderator team is la
 
 Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities, Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc.
 
-The very nature of which an Editor is recruited is mysterious. The current, most prominent rumor is that the Editors are recruited by the Goddess, Themis, after making an unspecified blood sacrifice and reciting the entire screenplay of *Invasion of the Body Snatchers (1956)* from memory.
+The very nature of which an Editor is recruited is mysterious. The current, most prominent rumor is that the Editors are recruited by the Goddess, Themis, after making a blood sacrifice and reciting the entire screenplay of *Invasion of the Body Snatchers (1956)* from memory.
 
 The additional tools that Editors have access to on site are listed below:
 
