@@ -116,7 +116,8 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 🔰Max
 - 💙nth
 
-#### 💙Contributors (27): 
+#### 💙Contributors (28): 
+- 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
 - 💙banc
