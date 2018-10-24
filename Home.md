@@ -38,7 +38,40 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.14.13 released 9-29-2018*
+> ### **Current Version:** *Version 0.15.0 released 10-21-2018*
+
+**New feature: custom games!**
+
+Create a fully customised game to play the game how you want to!
+- Custom Games are always casual, and have a fixed player count as opposed to the selectable range of players.
+- It plays 5 to 10 as usual and must have a liberal majority.
+- Choose if hitler knows his fascists, when hitler zone starts, when veto is enabled, and what policy cards are in the game.
+- There's a new game filter for custom games (filter icon next to the "create a new game" button on the lobby).
+- All of this feature thanks to contributor Hexicube!
+
+**New feature: game filters now save/persist when toggled.**
+
+Other items:
+- User reports should finally be fixed.
+- Dragging the game notes window to bad places should no longer open a new tab.
+- Lack of rainbow color for seasonal elo/WL has been fixed.
+- Game chat messages should no longer use an extra line.
+- Added extra notches to the minimum elo and timed game sliders.
+- Deck shuffles are now shown in game chat.
+- Browser crashes now show an error page instead of a blank screen.
+- BigNose emote is back.
+
+> ### *Version 0.14.14 released 10-16-2018*
+
+**New feature: new players must agree to the terms of use.**
+
+I want to again stress that if you don't agree with the rules of the site (cliffs: don't be an asshole), play elsewhere.
+
+Bugfix: full height player setting now auto-scrolls chat correctly, making it actually usable, thanks to a contributor. Check it out again if you have a large monitor.
+
+Cleanup: emotes have had a review and some of them altered, updated, and removed.
+
+> ### *Version 0.14.13 released 9-29-2018*
 
 **Welcome to season 4!**
 
