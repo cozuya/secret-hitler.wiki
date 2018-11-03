@@ -2,18 +2,8 @@
 
 ***
 
-# **Emotes for Secret Hitler**
-
-**Emotes are a fun way to share how you are feeling during game! Whether you're confused ![BigNose](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/BigNose.png), making a claim ![LibPolicy2](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibPolicy2.png)![FasPolicy2](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasPolicy2.png)![LibPolicy2](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibPolicy2.png), Saying "Hi" ![HeyFas](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/HeyFas.png) , or celebrating your victory ![LiberalBird](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LiberalBird.png) , these emotes will add another fun and possibly helpful layer to communication on the Secret Hitler site! So go hop in a game and share how you're feeling and what you're thinking in a whole new way using *Emotes*! ![SecretHitler](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/SecretHitler.png)**  
-***
-
-![banner-new](https://cdn.discordapp.com/attachments/342005757400842242/360588690768134145/banner-new.png)
-
-**Below is listed all the emote commands, along with pictures of the current emoticons that are available [on the site](https://secrethitler.io) as of *Version 0.13.0*** 
-
-## **Remember that emotes must have spaces around them (or beginning of chat).**
-
-> ***NOTE:*** *Some of these emotes also appear on our [Discord!](https://discord.gg/secrethitlerio) Go ahead and join us there as well!*
+### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 0.15.0***
+### **Want to see an emote that we don't currently have? Request it [here!](https://github.com/cozuya/secret-hitler/issues/207)**
 
 ****
  
@@ -25,7 +15,9 @@
 
 **CNH** - ![CNH](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/CNH.png)
 
-**ExpressionlessFace** - ![ExpressionlessFace](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/ExpressionlessFace.png)
+**CozFace** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/CozFace.png)
+
+**FascistSkull** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/FascistSkull.png)
  
 **FasCroc** - ![Fas Croc](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasCroc.png)
  
@@ -34,6 +26,8 @@
 **FasFace** - ![FasFace](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasFace.png)
  
 **FasFrog** - ![FasFrog](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasFrog.png)
+
+**FasFrown** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/FasFrown.png)
  
 **FasGlory** - ![FasGlory](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasGlory.png)
  
@@ -47,23 +41,19 @@
  
 **FasPolicy** - ![FasPolicy](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasPolicy.png)
  
-**FasPolicy2** - ![FasPolicy2](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasPolicy2.png)
- 
-**FasPolicy3** - ![FasPolicy3](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasPolicy3.png)
- 
 **FasSkull** - ![FasSkull](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FascistSkull.png)
  
 **FasSnake** - ![FasSnake](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasSnake.png)
-
-**FascistSkull** - ![FascistSkull](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FascistSkull.png)
  
 **HeyFas** - ![HeyFas](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/HeyFas.png)
  
 **HeyLibs** - ![HeyLibs](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/HeyLibs.png)
  
-**JaCard** - ![JaCard](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/JaCard.png)
- 
 **LibBird** - ![LibBird](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibBird.png)
+
+**LiberalBird** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/LiberalBird.png)
+
+**LibFrown** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/LibFrown.png)
  
 **LibGlory** - ![LibGlory](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibGlory.png)
  
@@ -75,27 +65,19 @@
  
 **LibPolicy** - ![LibPolicy](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibPolicy.png)
  
-**LibPolicy2** - ![LibPolicy2](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibPolicy2.png)
- 
-**LibPolicy3** - ![LibPolicy3](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibPolicy3.png)
- 
 **LibSmile** - ![LibSmile](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibSmile.png)
  
 **LibTash** - ![LibTash](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibTash.png)
- 
-**LiberalBird** - ![LiberalBird](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LiberalBird.png)
- 
-**NeinCard** - ![NeinCard](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/NeinCard.png)
  
 **NotHitler** - ![NotHitler](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/NotHitler.png)
  
 **PBullet** - ![PBullet](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PBullet.png)
  
 **PDraw** - ![PDraw](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PDraw.png)
-
-**PIZZA** - ![PIZZA](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PIZZA.png)
  
 **PInvest** - ![PInvest](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PInvest.png)
+
+**PIZZA** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/PIZZA.png)
 
 **PopCorn** - ![PopCorn](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PopCorn.png)
  
@@ -111,11 +93,17 @@
  
 **SecretHitler** - ![Secret Hitler](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/SecretHitler.png)
 
+**Sheeped** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/Sheeped.png)
+
+**Shepherd** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/Shepherd.png)
+
 **Shrug** - ![Shrug](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Shrug.png)
  
 **SillyLib** - ![SillyLib](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/SillyLib.png)
 
 **ThinkFace** - ![ThinkFace](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/ThinkFace.png)
+
+**ThumbsDown** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/ThumbsDown.png)
 
 **ThumbsUp** - ![ThumbsUp](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/ThumbsUp.png)
  
@@ -126,7 +114,3 @@
 **VoteJa** - ![VoteJa](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/VoteJa.png)
  
 **VoteNein** - ![VoteNein](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/VoteNein.png)  
-
-***
-
-> **Want to see an emote that we don't currently have? Request it [here!](https://github.com/cozuya/secret-hitler/issues/207)** 
