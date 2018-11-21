@@ -6,7 +6,7 @@
 
 ># Moderator Guidelines:
 
-Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io and the rules on its Discord server. Enforcement entails noting violations, warning violators, and punishing any violators if necessary. Moderators must be ambassadors for the game and must behave respectfully at all times towards players new and old, other Moderators, and even users who need to be banned.
+Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io and the rules on its Discord server. Enforcement entails noting violations, warning violators, and punishing any violators if necessary. Moderators must be ambassadors for the game and should behave respectfully at all times towards players new and old, other Moderators, and even users who need to be banned.
 
 Before any action is taken against a user, that user should have received a warning (or warnings depending on the severity of their violation) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. Moderators should also screenshot violations and warnings, if necessary, for future reference and post these images on the appropriate Discord channels/servers. If any non-urgent action needs to be taken against a user and that user is currently in a game, Moderators shall be patient and wait until the game is finished.
 
@@ -66,12 +66,12 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
 There is an input field between the "Player or game name" field and the Moderator tools so that Moderators can mention any relevant info. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
 
-In the upper left corner of the mod panel is a link to broadcast a message to general chat and all games. Please use this only when necessary.
+In the upper left corner of the mod panel is a link to broadcast a message to general chat and all games as well as the Discord server. Please use this only when necessary.
 
 ># Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
 
-Next to the Moderator panel symbol is a yellow chat bubble. If a player has made a report in a game, and no Moderators have clicked on the chat bubble, it will be glowing for all Moderators, even if they were not logged in.  After a Moderator has clicked on it, sending them to the reports page, it will no longer glow until a new report is made.
+Next to the Moderator panel symbol is a yellow chat bubble. If a player has made a report in a game, and no Moderators have clicked on the chat bubble, it will be glowing for all Moderators, even if they were not logged in at the time of the report.  After a Moderator has clicked on it, sending them to the reports page, it will no longer glow until a new report is made.
 
 While in the reports panel, Moderators will be able to view each report's date and time of creation, game UID, reported player, reporting player and their comment, game type, and status of resolution.
 
@@ -86,21 +86,6 @@ Upon resolving a report, Moderators must use its toggle to show to other Moderat
 - In a game, observing Moderators will have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. This is used to end games in which the conclusion is clear but unreachable due to an AFK.
 - In a game, observing Moderators will bypass the "No Observer Chat" filter when speaking.
 - In a private game, observing Moderators will be able to view chat and even speak.
-
-># Discord
-
-Aside from channels designed for general community needs there are several channels, designated as "AEM CHANNELS", for Moderators to investigate and discuss issues. They are as follows:
-- **#development-contribution** - A public channel in which users may discuss bugs/issues and suggest changes.
-- **#player-reports** - A public channel where reports from the site are automatically posted. These reports detail the game UID, the name and seat number of the reported player, the type of report, and the comment from the reporting player. Similar to toggling reports upon resolution on-site, Moderators must "react", using the designated emoji, to describe the report's resolution.
-- **#public-mod-log** - A public channel in which Moderators may post their actions publicly if necessary. Discord bots may also post Moderator actions in this channel if programmed to.
-- **#action-log** - A private channel which logs every action taken on the server.
-- **#vc-log** - A private channel which logs every voice chat related action.
-- **#mod-support** - A public channel in which users may request help from Moderators.
-- **#automated-reports** - A private channel where reports are automatically generated for certain player actions on-site. These reports will detail the reported player, their seat number, their role, their offending action, and the game UID. A report will also be generated when a Moderator subscribes to "Mod Chat" in a game in which no automatic report was generated.
-- **#private-trial-mod** - A private channel for Trial Moderators to discuss issues with Moderators.
-- **#private-aem** - A private channel for Moderators to discuss issues.
-- **#private-editor** - A private channel, which not even Moderators may access, for Editors to discuss top-secret issues.
-- **#deleted-text-screenshots** - A private channel in which Moderators must log, by means of screenshot, all comments and images deleted from Discord.
 
 ># AFK Policy
 
@@ -133,7 +118,7 @@ Trial Moderators do not have any special color, special symbol, or elevated stan
 
 Using what is available to them, Trial Moderators should aim to help Moderators determine appropriate actions on reports and relay their judgement via the **#private-trial-mod** channel.
 
-Recruitment for the role begins via a GitHub issue when the Moderator team is lacking members. This issue will be presented on-site and on Discord. Any user may apply. If accepted, that user may reveal their Trial Moderator status publicly if they wish. However, the Moderator team will not publicly reveal the accepted user without their consent. This is because Trial Moderators do not officially represent the Moderator team and may not even want to be identified as a Trial Moderator.
+Recruitment for the role begins via a GitHub issue when the Moderator team is lacking members. This issue will be presented on-site and on Discord. Any user may apply.
 
 ># 🔰Editors
 
