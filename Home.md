@@ -38,7 +38,30 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 0.15.0 released 10-21-2018*
+> ### **Current Version:** *Version 1.0.0-beta1 released 11-19-2018*
+
+**Version 1.0! Almost.. need to make sure everything works right first.**
+
+**New feature: recolored UI. Color idea thanks to contributor/mod Hexicube.**
+
+**New/fixed feature: email verification and password resets.**
+
+Like a real application, you can now have an email get sent to your non-disposible email address to make your account verified (again). This time it shouldn't go to spam every time..
+
+Our email terms of use:
+
+ - Email addresses are used for ONLY the following actions: verifying your account, and reseting your password.
+ - In no circumstances will your email address be used for anything other than the above including any sort of mass "email blast".
+ - Only administrators have access to see your email address.
+ - Your email address will never leave the site/will never be given away or sold.
+
+**Returning feature: verified-only games in the create game page.**
+
+Verified players can once again make games that only other verified players can sit in in the create game panel.
+
+**I strongly recommend you verify your account.**
+
+> ### *Version 0.15.0 released 10-21-2018*
 
 **New feature: custom games!**
 
