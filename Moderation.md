@@ -58,6 +58,8 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
  - **Toggle: Disable game creation** - Turn on to disable the creation of games. Only use when necessary.
 
+ - **Toggle: Limit new player actions** - Turn on to prevent new players (less than 2 games played) from making new games or being seated in public games.
+
  - **Restore User** - Remove any pre-existing timeout or ban.
 
  - **Restore IP** - Remove any pre-existing IP ban.
