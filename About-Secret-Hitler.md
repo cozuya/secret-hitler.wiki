@@ -4,7 +4,7 @@
 
 # [About Secret Hitler IO](https://secrethitler.io/about)
 
-You can contact the developer at chris.v.ozols@gmail.com. Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool orange name!
+You can contact the developer at chris.v.ozols@gmail.com. Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool teal name!
 
 Application designed and developed from the original board game by [Chris Ozols](http://www.TwoLongOs.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Contact me via [email](mailto:chris.v.ozols@gmail.com), [discord channel](https://discord.gg/secrethitlerio), or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
 
@@ -19,35 +19,77 @@ Your encrypted password is securely stored and is not accessible by anyone. Your
  - Only administrators have access to see your email address.
  - Your email address will never leave the site/will never be given away or sold.
 
-### Terms of Use - general
+>### Terms of Use
 
-Be nice.
+### General
 
-**No player abuse.** This means insulting or attacking players who don't play exactly the way you wanted. Breaking this can and will result in bans.
+The site is provided free of charge to everyone, and is subject to the occasional failure that is out of our control. We are not responsible for you losing out on a sure win, it happens.
 
-Language used must be acceptable in "normal" US-style civil discussion. Words like "retard" are not allowed in any circumstance. Think "if I talked like this in public at work/school, would I get in trouble?" and if so, clean it up. Explicitly disallowed stuff: homophobic/racist/sexist/nazi/anti-religious-group content. **No hate speech.**
+Breaking any of the rules listed below is subject to warnings and moderative action against your account, and in extreme cases we may revoke your access to this site.
 
-Play to win for the team you're dealt. Be a good loser and a gracious winner.
+Additionally, any malicious activity (i.e. trying to crash the site) or attempts to intentionally subvert rules using gaps in rulings or loopholes will be considered breaking the rules.
 
-**Don't AFK or rage quit.**
+### Acceptable Language
 
-Don't leave an ongoing match unless another player has left, been removed, or has been AFK for at least 3 minutes. Breaking this will result in bans.
+In general, most language is acceptable.
 
-**Don't cheat.**
+Forbidden language:
 
-Don't collude or multiaccount. Don't try to turn away newbies from your games. Don't attempt to circumvent things like not being able to select text from the gamechat or screenshotting/uploading your role. No typing into chat what your role card looks like i.e. "I'm the old lady lib". No TOR users. Public game chat must be in a language that all players know.
+ - Anything racist
+ - Anything sexist or homophobic
+ - Anything anti-specific-religion or anti-atheism
+ - Hate speech
+ - Directed abuse (personal insults, attacks, harassment, etc.)
+ - Overtly sexual content
 
-### Terms of Use - usernames
+Explicitly forbidden words:
 
-Usernames must not consist of ethnic slurs, religious intolerance, or content that is pornographic, obscene, or abusive. Usernames that do not adhere to these rules may be toggled to private-games-only or banned by moderators, however, meme usernames such as "HutlerDidNothingWrong" or "dickbutt" are probably OK. If you wish to sign up with a username that is not allowed, please do us all a favor and toggle on "Private game player only" when setting up an account.
+ - Highly racist slurs (i.e. n-word) - Likely ban on sight
+ - Homophobic slurs (i.e. fag)
+ - "Retard" and similar
+ - "Cunt" and similar
 
-### Terms of Use - player uploaded cardbacks
+Anything not listed above is probably fine to use, provided there is no malicious intent or spam.
 
-Everything in the general terms of use, plus: no pornography or anything not safe for work, no nazi imagery whatsoever including images of historical figures (very slight exemptions for parody may be OK on a case-by-case basis - no swastikas), no images/screenshots of the game itself to attempt to trick people (no matter how amusing it is..).
+This also applies to game room names, even if the room is private, unless it is anonymous only. Any room with a forbidden name will be deleted.
 
-### Terms of Use - private games
+This does not apply to private game chat.
 
-While some leeway may be given at moderator discretion, private games are still subject to the above site rules. Private games are not really private in that anyone can observe them, but only seated players and moderators can see chat. If you are here only to play private games and desperately need to call people NSFW things in chat or name yourself inappropriately, please make sure you check the "private game only" option when signing up, or convert yourself to that option in the game settings screen.
+### Accounts
+
+Accounts generally follow Acceptable Language for what is allowed on them. Private accounts are not subject to moderation, but can only play in private games.
+
+Account names strictly follow Acceptable Language rules. Any account found breaking this rule will be toggled private.
+
+Card-backs follow Acceptable Language, and additionally must not contain images from the site that can appear over the card-back, anything that would be unsafe for work, or nazi imagery. Card-backs must also be static images. Card-backs breaking this rule will be removed.
+
+### Gameplay
+
+All players are expected to play fairly and reasonably in non-casual, non-private games. Casual games are more loosely moderated, and private games are mostly moderation-free.
+
+The following is not allowed:
+
+ - Colluding or multi-accounting to gain an advantage
+ - Leaving mid-game or refusing to play
+ - Intentionally playing to lose
+ - Intentionally playing sub-optimally (i.e. playing poorly to spite another player), unless it is a casual game
+ - Using tactics not possible in person to gain an advantage (i.e. claiming misclick when conflicting)
+ - Attempting to show private information (i.e. screenshot of cards or role)
+ - Stating which role card you have (i.e. “old lady”)
+ - Using key phrases to share information (i.e. saying “im hit” only as lib)
+ - Using key phrases to influence specific people (i.e. pinky promises)
+ - Threatening to blacklist or report a player if they don’t do what you want
+ - Lying with relevant claims as a liberal, unless covered below
+ - Talking in a language that not everyone knows (english is always acceptable)
+ - Voice-Chat only games, unless explicitly put in the game room name
+
+The following is allowed:
+
+ - Ignoring “meta” or “correct order” of play
+ - Using a personal meta that does not break the above rules (i.e. never lying on claims)
+ - Having a discussion on what to do, even if it takes a long time, unless all other players are asking for play to continue
+ - Having a play-style that can reveal information (i.e. never conflicting as chancellor), provided it is not claim-based (i.e. only claiming BBB as lib)
+ - Lying about what cards you had or what role you saw as a liberal, and then revealing what you actually had/saw later on (no later than when the deck ends or when 3 reds are on the board)
 
 ### License and Attribution:
 
