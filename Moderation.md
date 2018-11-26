@@ -171,12 +171,11 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (11): 
+#### 🌀Moderators (10): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀EpicPigeon
 - 🌀💙Hexicube
-- 🌀💙Idrissa
 - 🌀💙jules
 - 🌀Majstor
 - 🌀mara717
