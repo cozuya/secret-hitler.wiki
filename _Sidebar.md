@@ -17,6 +17,15 @@
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
   -  Rules for how to play and basic strategies.
 
+**[Brilliant Plays](https://github.com/gw12346/secret-hitler/wiki/Brilliant-Plays)**
+  -  Page contributed by gw12346.
+
+**[Current Meta](https://github.com/gw12346/secret-hitler/wiki/Current-Meta)**
+  -  Page contributed by gw12346.
+
+**[Notes for Newcomers](https://github.com/gw12346/secret-hitler/wiki/Notes-for-Newcomers)**
+  -  Page contributed by gw12346.
+
 **[Terms and Guidelines](https://github.com/cozuya/secret-hitler/wiki/Terms-and-Guidelines)**
   -  Additional terms and guidelines.
 
