@@ -137,6 +137,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙nth
 - 💙OuchYouHitMe
 - 💙PeeOnBus
+- 💙Petey
 - 💙Royal2000H
 - 💙sethe
 - 💙Skyrra
