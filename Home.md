@@ -38,7 +38,11 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 1.0.0-beta3 released 11-23-2018*
+> ### **Current Version:** *Version 1.0.0-beta4 released 12-4-2018*
+
+Some attempts to fix issues with server instability, few smaller things, thats about it.
+
+> ### *Version 1.0.0-beta3 released 11-23-2018*
 
 **Fixed feature: adding email in the account page now doesn't always return "an account already has that verified email" message. Please use that button to become verified.**
 
