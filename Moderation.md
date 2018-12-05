@@ -52,6 +52,8 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
  - **Delete/clear player bio** - Clears a player's profile bio.
 
+ - **Create login bypass key** - Creates a one-time use code for players to bypass any account creation restrictions.
+
  - **Toggle: Disable account creation** - Turn on to disable account creation. Please only use it when needed and remember to turn it off afterwards. 
 
  - **Toggle: Disable ipbans including new account restrictions** - Turn on to disable IP bans and new account restrictions. Please make sure this is only switched on as long as necessary.
