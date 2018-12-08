@@ -117,8 +117,8 @@ Sometimes, a player leaves the game in the interest of avoiding a loss. These ar
 Trial Moderators are users that are being tested for the Moderator role. Trial Moderators are tested on their activity and judgement of reports. This test may last many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
 
 Trial Moderators do not have any special color, special symbol, or elevated standing in userlists and have very limited access to the tools Moderators have as they are not expected to resolve issues on their own. 
-- On-site, Trial Moderators have access to the Reports Panel in the same manner Moderators do. Trial Moderators may also see a table's creating user and view a user's obfuscated IP in that user's profile.
-- On the Discord server, Trial Moderators have no significant powers but instead have access to **#player-reports** and **#private-trial-mod**.
+- On-site, Trial Moderators have access to the Reports Panel in the same manner Moderators do. Trial Moderators may also see a table's creating user, view a user's obfuscated IP in that user's profile, and view the Mod Log (but not use any of the Moderator tools).
+- On the Discord server, Trial Moderators have no significant powers but instead have limited access to various Moderator-only channels.
 
 Using what is available to them, Trial Moderators should aim to help Moderators determine appropriate actions on reports and relay their judgement via the **#private-trial-mod** channel.
 
