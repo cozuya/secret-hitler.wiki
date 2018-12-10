@@ -116,7 +116,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 🔰Max
 - 💙nth
 
-#### 💙Contributors (28): 
+#### 💙Contributors (30): 
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
@@ -140,8 +140,10 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙Petey
 - 💙Royal2000H
 - 💙sethe
+- 💙Spyro
 - 💙Skyrra
 - 💙straightleft
-- 💙veggiemanz 
+- 💙veggiemanz
+- 💙Vigasaurus
 - 💙voldemort
 - 💙Wi1son
