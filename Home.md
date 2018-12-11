@@ -38,7 +38,27 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 1.0.0-beta4 released 12-4-2018*
+> ### **Current Version:** *Version 1.0.0-beta5 released 12-9-2018*
+
+**New feature: Discord signin/signup integration**
+
+You can now authentic your account through Discord. This works in the following ways:
+
+ - New players can now sign up using Discord. This will attempt to make an sh.io account using their discord username, if that already exists or it violates our username standards (length, bad words, etc) they will be prompted to enter a new username.
+ - Existing players can associate their sh.io account with their Discord account. Do this in the account screen or just click here. You will need to be logged in.
+ - Existing players (players who have an account that is not solely through Discord) can also revoke their Discord association at any time.
+ - Anyone using Discord automatically becomes verified without needing an email sent.
+ - There's unfortunately nothing fun we can do with Discord integration right now other than authentication.
+
+**New feature: disable player list aggregation user setting**
+
+If you prefer the old way of seeing the playerlist (upper right corner outside of games), you can now change that in your settings.
+
+**ELO ranking adjustment: non-rainbow games now give more elo, and rainbow games give slightly less.**
+
+Thanks to contributor Nth we have some more ELO changes upcoming in the future.
+
+> ### *Version 1.0.0-beta4 released 12-4-2018*
 
 Some attempts to fix issues with server instability, few smaller things, thats about it.
 
