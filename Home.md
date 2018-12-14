@@ -38,7 +38,22 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 1.0.0-beta5 released 12-9-2018*
+> ### **Current Version:** *Version 1.0.0-beta6 released 12-12-2018*
+
+**New feature: two new custom game policy powers!**
+
+Thanks to contributor/mod Hexicube, you now set up 2 brand new policy powers:
+
+ - Show party: a reversed investigate, you pick a player and show them your party membership card.
+ - Peek & Burn: the president look at the top card of the deck, and choose if they want to discard it.
+
+Awesome!
+
+**New update: a change in our session software should hopefully resolve some of the lag issues we've had lately.**
+
+Also, scrollbars should be grey and cardbacks should no longer flicker in profiles.
+
+> ### *Version 1.0.0-beta5 released 12-9-2018*
 
 **New feature: Discord signin/signup integration**
 
