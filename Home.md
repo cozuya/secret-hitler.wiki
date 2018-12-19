@@ -38,7 +38,23 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 1.0.0-beta6 released 12-12-2018*
+> ### **Current Version:** *Version 1.0.0-beta7 released 12-18-2018*
+
+**New feature: Github signin/signup integration**
+
+Why not?! This will be the last one.. probably. I don't want your facebook/google/apple nonsense.
+
+**Fix: much better long-game performance.**
+
+For far too long, games that had many chats were having a lot of lag in the late games. You now only see a smaller selection of chats (last 250) - you can toggle this in the game filters. Turning that off will cause your client to be slow, again.
+
+**New feature: fixes to remakes and now remakes will always go based off of fascist count instead of a fixed number. Thanks to contributor LoveOken.**
+
+**New feature: the contributor and trial mod roles are now assignable by mods as opposed to being hard coded.**
+
+**New feature: cardbacks should now be much more performant @Hexicube.**
+
+> ### *Version 1.0.0-beta6 released 12-12-2018*
 
 **New feature: two new custom game policy powers!**
 
