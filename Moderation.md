@@ -132,11 +132,11 @@ The very nature of which an Editor is recruited is mysterious. The current, most
 
 The additional tools that Editors have access to on site are listed below:
 
- - **Get user IP** - Request the real IP being used by an account. This should only be used in extreme circumstances.
-
  - **Set wins/losses** - Instead of a comment, put a number to set a player's wins/losses. Use a "+" or "-" before the number to add to or subtract from the player's wins/losses.
 
  - **Set R (rainbow) wins/losses** - Same with setting a user's wins/losses except this will set their rainbow game's wins/losses.
+
+ - **Get user IP** - Request the real IP being used by an account. This should only be used in extreme circumstances.
 
  - **Ban & IP ban player for: 18 hours/one week** - Bans an account permanently. Bans its IP for the selected amount of time.
 
@@ -144,7 +144,13 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Delete/reset player profile** - As player profiles are stored separate from username and password, this deletes the specific user's profile.  Should be used to completely reset a player and/or clear all of a player's mark on the game.
 
- - **Remove mod or editor status and log them out**
+ - **Remove Staff/Contributor role and log them out**
+
+ - **Promote player to Contributor**
+
+ - **Promote player to Trial Moderator**
+
+ - **Promote player to AEM Alternate account**
 
  - **Promote player to mod**
 
@@ -164,7 +170,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (13)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (17)**  
 **We only allow (at most) 20 active Moderators.**
 
 #### 🔰Editors (4): 
@@ -173,13 +179,17 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (9): 
+#### 🌀Moderators (13): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀EpicPigeon
 - 🌀💙Hexicube
 - 🌀💙jules
+- 🌀Leftwinger
 - 🌀Majstor
 - 🌀mara717
+- 🌀moira
 - 🌀Moranki
+- 🌀Naizea
+- 🌀SilentPlayer
 - 🌀Yawner
