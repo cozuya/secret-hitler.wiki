@@ -38,7 +38,17 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 1.0.0-beta7 released 12-18-2018*
+> ### **Current Version:** *Version 1.0.0-beta8 released 12-23-2018*
+
+**Github signin should be fixed. Maybe?** ¯\_(ツ)_/¯
+
+**New feature: redone gamechat filters.**
+
+Filters should now be toggable instead of just pick one (radio buttons). This also fixes the bug where some players with small screen widths were having the "leave game" button flowing into the playerlist.
+
+**Bugfix: gamechat filters should work even when you don't have "show all messages" on.**
+
+> ### *Version 1.0.0-beta7 released 12-18-2018*
 
 **New feature: Github signin/signup integration**
 
