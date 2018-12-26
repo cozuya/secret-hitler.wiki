@@ -45,9 +45,16 @@ Forbidden language:
 Explicitly forbidden words:
 
  - Highly racist slurs (i.e. n-word) - Likely ban on sight
- - Homophobic slurs (i.e. fag)
+ - Homophobic slurs (i.e. fag), or other highly offensive slurs
  - "Retard" and similar
  - "Cunt" and similar
+ - Words that are equivalent to those listed above (i.e. "libtard" for "retard")
+
+Other forbidden behaviour:
+
+ - Following a player and commenting on their games after they've asked you to stop
+ - Talking about a game (i.e. possible fas lines) after a player asks you to stop
+ - Talking about an ongoing no-chat game via general chat
 
 Anything not listed above is probably fine to use, provided there is no malicious intent or spam.
 
@@ -59,9 +66,9 @@ This does not apply to private game chat.
 
 Accounts generally follow Acceptable Language for what is allowed on them. Private accounts are not subject to moderation, but can only play in private games.
 
-Account names strictly follow Acceptable Language rules. Any account found breaking this rule will be toggled private.
+Account names strictly follow Acceptable Language rules. Any account found breaking this rule will be toggled private, or banned if severe enough.
 
-Card-backs follow Acceptable Language, and additionally must not contain images from the site that can appear over the card-back, anything that would be unsafe for work, or nazi imagery. Card-backs must also be static images. Card-backs breaking this rule will be removed.
+Card-backs follow Acceptable Language, and additionally must not contain images from the site that can appear over the card-back, anything that would be unsafe for work, or nazi imagery. Card-backs breaking this rule will be removed. Animated card-backs will be converted to a static image.
 
 ### Gameplay
 
@@ -79,9 +86,17 @@ The following is not allowed:
  - Using key phrases to share information (i.e. saying “im hit” only as lib)
  - Using key phrases to influence specific people (i.e. pinky promises)
  - Threatening to blacklist or report a player if they don’t do what you want
- - Lying with relevant claims as a liberal, unless covered below
+ - Lying as liberal, unless it benefits your team (examples below)
  - Talking in a language that not everyone knows (english is always acceptable)
  - Voice-Chat only games, unless explicitly put in the game room name
+
+Examples of when to lie as liberal (not a complete list):
+
+ - Claiming BBR when receiving BBB - Discourages fascists from discarding blues
+ - Claiming BR when receiving BB - Testing to see if hitler is president
+ - Claiming a liberal is fascist on investigate - Fake conflicting to get reactions
+
+Any conflicts (i.e. BRR vs RR) started by a liberal must be resolved before the next government, unless you can prove it is beneficial to maintain it. Additionally, lies in general should be resolved by the time the deck ends, or when hitler zone starts.
 
 The following is allowed:
 
@@ -89,7 +104,7 @@ The following is allowed:
  - Using a personal meta that does not break the above rules (i.e. never lying on claims)
  - Having a discussion on what to do, even if it takes a long time, unless all other players are asking for play to continue
  - Having a play-style that can reveal information (i.e. never conflicting as chancellor), provided it is not claim-based (i.e. only claiming BBB as lib)
- - Lying about what cards you had or what role you saw as a liberal, and then revealing what you actually had/saw later on (no later than when the deck ends or when 3 reds are on the board)
+ - Maintaining a severe lie as liberal (i.e. conflicts), provided you can prove it benefits your team when questioned
 
 ### License and Attribution:
 
