@@ -38,7 +38,45 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 1.0.0-beta8 released 12-23-2018*
+> ### **Current Version:** *Version 1.0.0 released 1-1-2019*
+
+**1.0.0 and season 5 begins!**
+
+**The top 10 players of season 4 are:**
+
+ - benjamin172: 2110
+ - minie: 2084
+ - GoldenPanda: 2017
+ - scum: 1961
+ - Moranki: 1957
+ - User: 1957
+ - Gamethrower: 1935
+ - mufasa: 1899
+ - adam: 1882
+ - Cucumber: 1879
+
+**Badges this season are thanks to player liberalist!**
+
+It took a while, but we're here - all major features I could think of and some I couldn't are in and mostly working. A long, long way from the first stable(ish) release back in May 2017.
+
+I want to thank our moderation team first and foremost. The site would not be in the same shape without them. There was a time that feature wasn't even in and it was just a nightmare. Obviously its a combination of both the theme and the nature of a mostly anonymous internet, but they've done an amazing job keeping this place playable in public games and fun for everyone!
+
+I also want to call out contributor/mod Hexicube for spending so much working on various parts of the app over the last ~year. Many moderation tools and features like custom games would not exist without him.
+
+Please note that 1.0 does not mean I am no longer supporting the application and site. Work will continue to make the site even better, but not personally at the pace I have been. My next game is in progress and I expect to get to a playable pre-alpha state some time in the next few months. It will be a (fresh IP) hidden role game with some similarities to the fascist hunting/electing game we all know and love but with some fun features and mechanics that can only exist online. Stay tuned! -Chris
+
+This update also includes:
+
+ - Fixed player claims showing under player chat instead of game chat.
+ - Broadcasts will now always show regardless of filters.
+ - Fixed cardbacks sometimes failing to upload.
+ - Game remaking no longer shows "1/NaN" before the game starts on non-custom games.
+ - Fixed alts/trials showing as grey in user list.
+ - Elo slider minimum is now 1600.
+ - Cardbacks now support all image types, and all sizes.
+ - Game remaking now updates the blacklist if the creator changed theirs.
+
+> ### *Version 1.0.0-beta8 released 12-23-2018*
 
 **Github signin should be fixed. Maybe?** ¯\_(ツ)_/¯
 
