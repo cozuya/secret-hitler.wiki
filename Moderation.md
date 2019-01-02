@@ -144,17 +144,19 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Delete/reset player profile** - As player profiles are stored separate from username and password, this deletes the specific user's profile.  Should be used to completely reset a player and/or clear all of a player's mark on the game.
 
- - **Remove Staff/Contributor role and log them out**
+ - **Remove Contributor Role**
 
- - **Promote player to Contributor**
+ - **Remove Staff Role**
 
- - **Promote player to Trial Moderator**
+ - **Promote to Contributor role**
 
- - **Promote player to AEM Alternate account**
+ - **Assign to Staff Role - AEM Alt**
 
- - **Promote player to mod**
+ - **Promote to Staff Role - Trial Mod**
 
- - **Promote player to editor**
+ - **Promote to Staff Role - Mod**
+
+ - **Promote to Staff Role - Editor**
 
  - **Reset server (double click)**
 
