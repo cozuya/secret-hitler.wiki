@@ -16,7 +16,7 @@ Moderators are required to have an active account on both secrethitler.io and it
   
 
 ># Moderator Panel
-![modpowers](https://user-images.githubusercontent.com/29495634/30305534-619d6b74-9741-11e7-88ba-db46bddaa080.png)
+![](https://i.imgur.com/MmDgB6a.png)
 
 A page in the secrethitler.io lobby that has a log of all moderator actions and comments as well as a list of all online players, and their IPs. IPs are obfuscated for privacy concerns. The names of the online players are colored as such:
 
@@ -148,7 +148,7 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Remove Staff Role**
 
- - **Promote to Contributor role**
+ - **Promote to Contributor Role**
 
  - **Assign to Staff Role - AEM Alt**
 
