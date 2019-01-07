@@ -38,11 +38,32 @@ The color of a **rainbow player** depends on their **ELO**, a type of matchmakin
 Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
 
 ## Changelog  
-> ### **Current Version:** *Version 1.0.0 released 1-1-2019*
-
-**1.0.0 and season 5 begins!**
 
 **The top 10 players of season 4 are:**
+
+ - benjamin172: 2110
+ - minie: 2084
+ - GoldenPanda: 2017
+ - scum: 1961
+ - Moranki: 1957
+ - User: 1957
+ - Gamethrower: 1935
+ - mufasa: 1899
+ - adam: 1882
+ - Cucumber: 1879
+
+> ### **Current Version:** *Version 1.0.1 released 1-5-2019*
+
+ - Signin/signup with Discord/Github should be fixed.
+ - You should no longer be logged out automatically as often.
+ - Election tracker now says its status in the gamechat after fails.
+ - Lobby and cosmetic improvements @Hexicube.
+
+ > ### *Version 1.0.0 released 1-1-2019*
+
+ **1.0.0 and season 5 begins!**
+
+ **The top 10 players of season 4 are:**
 
  - benjamin172: 2110
  - minie: 2084
