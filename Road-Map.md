@@ -134,7 +134,7 @@
 - custom games
 
 
-### version 1.0 (near future):
+### version 1.0:
 
 - account verification and password reset via automated emails
 
@@ -147,6 +147,6 @@
 - passing unit tests
 
 
-### version 1.0 (farther future):
+### farther future:
 
 - migrate database off of the DO box to a 3rd party cloud provider
