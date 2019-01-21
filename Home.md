@@ -39,25 +39,28 @@ Additionally, **Administrators** have a ***red*** color with a ***dark red (A)**
 
 ## Changelog  
 
+> ### **Current Version:** *Version 1.0.2 released 1-20-2019*
+
+**New feature: display of whether or not a player is typing.**
+
+Some new moderation features (mods can force votes on afks) courtesy of contributor Vigasaurus.
+
+List of games should be like it was in 1.0.0 and lower.
+
+Contributor color has been updated.
+
 **The top 10 players of season 4 are:**
 
- - benjamin172: 2110
- - minie: 2084
- - GoldenPanda: 2017
- - scum: 1961
- - Moranki: 1957
- - User: 1957
- - Gamethrower: 1935
- - mufasa: 1899
- - adam: 1882
- - Cucumber: 1879
-
-> ### **Current Version:** *Version 1.0.1 released 1-5-2019*
-
- - Signin/signup with Discord/Github should be fixed.
- - You should no longer be logged out automatically as often.
- - Election tracker now says its status in the gamechat after fails.
- - Lobby and cosmetic improvements @Hexicube.
+    benjamin172: 2110
+    minie: 2084
+    GoldenPanda: 2017
+    scum: 1961
+    Moranki: 1957
+    User: 1957
+    Gamethrower: 1935
+    mufasa: 1899
+    adam: 1882
+    Cucumber: 1879
 
  > ### *Version 1.0.0 released 1-1-2019*
 
