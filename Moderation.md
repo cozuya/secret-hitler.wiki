@@ -172,7 +172,7 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 📛coz 
 - 📛Stine 
 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (17)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (18)**  
 **We only allow (at most) 20 active Moderators.**
 
 #### 🔰Editors (4): 
@@ -181,13 +181,14 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (13): 
+#### 🌀Moderators (14): 
 - 🌀benjamin172
 - 🌀cayseron
 - 🌀EpicPigeon
 - 🌀💙Hexicube
 - 🌀💙jules
 - 🌀Leftwinger
+- 🌀littlebird
 - 🌀Majstor
 - 🌀mara717
 - 🌀moira
