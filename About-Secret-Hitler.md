@@ -49,6 +49,7 @@ Explicitly forbidden words:
  - "Retard" and similar
  - "Cunt" and similar
  - Words that are equivalent to those listed above (i.e. "libtard" for "retard")
+ - Using these words (and those like them) is subject to moderative action regardless of if it was reported, unless it is in a private game.
 
 Other forbidden behaviour:
 
