@@ -29,13 +29,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Player Color Info
 
-**Lobby and player color info:**
-
-Players in the lobby, general chat, and game chat are grey/white until they reach 50 games played. After that, they are known as **"rainbow players"** ![rainbow icon](https://cdn.discordapp.com/attachments/323243744914571264/380130085254070273/rainbownewsmall.png) because their color changes based on their stats. **Rainbow players** have access to play in special **rainbow player only** games.
-
-The color of a **rainbow player** depends on their **ELO**, a type of matchmaking rating. The spectrum of colors goes from ***deep green*** as lowest **ELO** to ***deep purple*** as highest **ELO**, passing through ***yellow*** and ***orange*** on its way.
-
-Additionally, **Administrators** have a ***red*** color with a ***dark red (A)*** and are always at the top of the list. **Editors**, placed at the top just below **Administrators**, have a range of special colors to stand out, as well as a ***red (E).*** **Moderators**, placed at the top below **Editors**, have a ***blue*** color with a ***light red (M).*** Lastly, **Contributors** get a special ***teal*** color as well! Contribute code to this open source project to be endlessly pestered about why you're teal.
+![](https://i.imgur.com/iFlaK73.png)
 
 ## Changelog  
 
@@ -49,20 +43,14 @@ List of games should be like it was in 1.0.0 and lower.
 
 Contributor color has been updated.
 
-**The top 10 players of season 4 are:**
+> ### *Version 1.0.1 released 1-5-2019*
 
-    benjamin172: 2110
-    minie: 2084
-    GoldenPanda: 2017
-    scum: 1961
-    Moranki: 1957
-    User: 1957
-    Gamethrower: 1935
-    mufasa: 1899
-    adam: 1882
-    Cucumber: 1879
+ - Signin/signup with Discord/Github should be fixed.
+ - You should no longer be logged out automatically as often.
+ - Election tracker now says its status in the gamechat after fails.
+ - Lobby and cosmetic improvements @Hexicube.
 
- > ### *Version 1.0.0 released 1-1-2019*
+> ### *Version 1.0.0 released 1-1-2019*
 
  **1.0.0 and season 5 begins!**
 
