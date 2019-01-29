@@ -48,6 +48,8 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
  - **Delete game** - To use this, go into target game and copy the UID and paste in the player/game box previously mentioned.
 
+ - **Reset game name** - To use this, go into target game and copy the UID and paste in the player/game box.
+
  - **Set general chat sticky** - Creates a 'sticky' message that sticks to the top of general chat.  Can be used on broadcasts as well.  To remove a sticky, set sticky with a space in the comment box.
 
  - **Delete/clear player bio** - Clears a player's profile bio.
@@ -146,9 +148,9 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Remove Contributor Role**
 
- - **Remove Staff Role**
-
  - **Promote to Contributor Role**
+
+ - **Remove Staff Role**
 
  - **Assign to Staff Role - AEM Alt**
 
