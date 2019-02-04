@@ -26,9 +26,6 @@
 **[Notes for Newcomers](https://github.com/gw12346/secret-hitler/wiki/Notes-for-Newcomers)**
   -  Page contributed by gw12346.
 
-**[Terms and Guidelines](https://github.com/cozuya/secret-hitler/wiki/Terms-and-Guidelines)**
-  -  Additional terms and guidelines.
-
 **[About Secret Hitler IO](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
   -  About the game and site.
 
