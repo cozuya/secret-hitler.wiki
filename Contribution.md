@@ -4,7 +4,7 @@
 
 # 💙Contribution Guidelines:
 
-***Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool teal name!***
+***Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool color for your name!***
 
 >#### [List of the current Contributors](https://github.com/cozuya/secret-hitler/wiki/Contribution#list-of-the-current-contributors-1)
 > #### [Blacklisted word fragments list](https://github.com/cozuya/secret-hitler/blob/master/iso/blacklistwords.js)
@@ -12,7 +12,7 @@ Let me know if you can think of obvious ones that need to be added here.  Patter
 
 ## **Contributing Guidelines**
 
-Hello and thanks for considering contributing to this project. Any accepted PR will be rewarded with a special contributor status on the site and teal color!
+Hello and thanks for considering contributing to this project. Any accepted PR will be rewarded with a special contributor status on the site and a special color!
 If you're new to programming in general and want to get started, I would recommend the visual studio code editor (not visual studio) and I like my setup which
 you can find here: https://github.com/cozuya/visual-studio-code-settings-and-snippets
 
@@ -87,13 +87,13 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ### [Secret Hitler.io](https://secrethitler.io)
 
-- On the game website when someone has contributed code to the open source project on GitHub, they get a special **teal** color as well as be endlessly pestered about why they are teal by their fellow players.
+- On the game website when someone has contributed code to the open source project on GitHub, they get a special color.
 
 ### [Discord](https://discord.gg/secrethitlerio)
 
-- On Discord, Contributors have their own private channel. Contributors are also provided 5 different color roles in addition to the default **teal** color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
+- On Discord, Contributors have their own private channel. Contributors are also provided 5 different color roles in addition to the default contributor color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
 
-   - @💙Contributor - Default Teal
+   - @💙Contributor - Default Contributor
    - @💜Contributor - Purple 
    - @💗Contributor - Pink 
    - @💛Contributor - Yellow 
