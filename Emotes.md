@@ -2,20 +2,24 @@
 
 ***
 
-### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 1.0.1***
+### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 1.1.2***
 ### **Want to see an emote that we don't currently have? Request it [here!](https://github.com/cozuya/secret-hitler/issues/207)**
 
 ****
- 
+
+**Ban** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/fdfff4b6a4bf205db2b42592cb04793b4471245f/public/images/emotes/Ban.png)
+
 **BangBang** - ![BangBang](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/BangBang.png)
  
 **BigNose** - ![BigNose](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/BigNose.png)
 
-**CantBeBothered** - ![CantBeBothered](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/CantBeBothered.png)
+**Bump** - ![Bump](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Bump.png)
 
 **CNH** - ![CNH](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/CNH.png)
 
 **CozFace** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/CozFace.png)
+
+**Cucu** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Cucu.png)
 
 **FascistSkull** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/FascistSkull.png)
  
@@ -44,10 +48,20 @@
 **FasSkull** - ![FasSkull](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FascistSkull.png)
  
 **FasSnake** - ![FasSnake](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasSnake.png)
+
+**FeelsBadMan** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/FeelsBadMan.png)
+
+**FeelsRiddleMan** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/fdfff4b6a4bf205db2b42592cb04793b4471245f/public/images/emotes/FeelsRiddleMan.png)
+
+**Heart** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Heart.png)
  
 **HeyFas** - ![HeyFas](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/HeyFas.png)
  
 **HeyLibs** - ![HeyLibs](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/HeyLibs.png)
+
+**Hug** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/e03383771e20650ad736a6807a786453af483b78/public/images/emotes/Hug.png)
+
+**Ja** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/708b17dd1aa5bd7a001509b2b1574a2c07520e94/public/images/emotes/Ja.png)
  
 **LibBird** - ![LibBird](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibBird.png)
 
@@ -68,8 +82,14 @@
 **LibSmile** - ![LibSmile](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibSmile.png)
  
 **LibTash** - ![LibTash](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibTash.png)
+
+**Limes** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Limes.png)
+
+**Nein** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/708b17dd1aa5bd7a001509b2b1574a2c07520e94/public/images/emotes/Nein.png)
  
 **NotHitler** - ![NotHitler](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/NotHitler.png)
+
+**Peach** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Peach.png)
  
 **PBullet** - ![PBullet](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PBullet.png)
  
@@ -82,10 +102,10 @@
 **PopCorn** - ![PopCorn](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PopCorn.png)
  
 **PPres** - ![PPres](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PPres.png)
+
+**Pray** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Pray.png)
  
 **RedFace** - ![RedFace](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/RedFace.png)
-
-**RedHeart** - ![RedHeart](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/RedHeart.png)
 
 **RIP** - ![RIP](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/RIP.png) 
 
@@ -101,6 +121,8 @@
  
 **SillyLib** - ![SillyLib](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/SillyLib.png)
 
+**Squint** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Squint.png)
+
 **ThinkFace** - ![ThinkFace](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/ThinkFace.png)
 
 **ThumbsDown** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/ThumbsDown.png)
@@ -110,7 +132,7 @@
 **TopDeck** - ![TopDeck](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/TopDeck.png)
  
 **VetoPower** - ![VetoPower](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/VetoPower.png)
- 
-**VoteJa** - ![VoteJa](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/VoteJa.png)
- 
-**VoteNein** - ![VoteNein](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/VoteNein.png)  
+
+**WeThink** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/fdfff4b6a4bf205db2b42592cb04793b4471245f/public/images/emotes/WeThink.png)
+
+**Whip** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/fdfff4b6a4bf205db2b42592cb04793b4471245f/public/images/emotes/Whip.png)
