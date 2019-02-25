@@ -33,7 +33,31 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog  
 
-> ### **Current Version:** *Version 1.0.2 released 1-20-2019*
+> ### **Current Version:** *Version 1.1.2 released 2-24-2019*
+
+**New feature: much better mobile/small screen width user experience -RPYoshi**
+
+May not be entirely bug free -_- we'll see.
+
+**New feature: informational popup for new accounts -coz**
+
+This will attempt to explain how the site works somewhat and provide useful links to our how to play, terms of use, about, and wiki pages.
+
+**New feature: claim directly from the chat without clicking the "claim" button - simply type what you want to claim i.e. "rrb" -Vigasaurus**
+
+Hopefully won't break everything this time
+
+**Adds 12 New Emotes -Vigasaurus**
+
+Special thanks to everyone on SH.io discord server who suggested emotes
+
+ - Moderators can now peek at currently locked in votes on a government -Vigasaurus
+ - Game Creation defaults now reflect results of strawpoll conducted previously -Buncha
+ - Game creation defualts should apply correctly -Vigasaurus
+ - Updated banned word list to be more exhaustive -Vigasaurus
+ - Minor bug fixes and internal changes -Vigasaurus, Spyro
+
+> ### *Version 1.0.2 released 1-20-2019*
 
 **New feature: display of whether or not a player is typing.**
 
