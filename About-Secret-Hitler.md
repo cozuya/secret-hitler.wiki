@@ -4,7 +4,7 @@
 
 # [About Secret Hitler IO](https://secrethitler.io/about)
 
-You can contact the developer at chris.v.ozols@gmail.com. Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool teal name!
+You can contact the developer at chris.v.ozols@gmail.com. Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a special color for your username!
 
 Application designed and developed from the original board game by [Chris Ozols](http://www.TwoLongOs.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Contact me via [email](mailto:chris.v.ozols@gmail.com), [discord channel](https://discord.gg/secrethitlerio), or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
 
