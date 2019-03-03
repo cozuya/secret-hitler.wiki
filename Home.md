@@ -33,7 +33,13 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog  
 
-> ### **Current Version:** *Version 1.1.2 released 2-24-2019*
+> ### **Current Version:** *Version 1.1.3 released 2-26-2019*
+
+**Fixed issue: problems people were having while typing in chat in mobile view.**
+
+**Returning fixed feature: claim from chat i.e. type "rrb" to make a claim without clicking on the "claim" button.**
+
+> ### *Version 1.1.2 released 2-24-2019*
 
 **New feature: much better mobile/small screen width user experience -RPYoshi**
 
