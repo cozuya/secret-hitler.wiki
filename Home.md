@@ -33,7 +33,22 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog  
 
-> ### **Current Version:** *Version 1.1.3 released 2-26-2019*
+> ### **Current Version:** *Version 1.3.0 released 3-5-2019*
+
+**Fixed issue: Chats in replays work again.**
+
+**Returning feature: typing indicator (again). This has been overhauled and should work better.**
+
+**New player setting: disable typing indicator. If you feel this is adveresly affecting your browser, turn this off in your settings.**
+
+**New feature: Creategame overhaul.**
+Thanks to Vigasaurus the create game page has been redone with many new looks and feels including some fun templates.
+
+**New feature: enhanced information for grey players - they will be alerted when they try to sit in rainbow games, and alerted when they click private games only mode. Thanks to contributor samf.**
+
+**Many smaller fixes and UI updates!**
+
+> ### *Version 1.1.3 released 2-26-2019*
 
 **Fixed issue: problems people were having while typing in chat in mobile view.**
 
