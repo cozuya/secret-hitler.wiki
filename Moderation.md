@@ -183,13 +183,12 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🔰Max
 - 🔰TheJustStopO
 
-#### 🌀Moderators (11): 
+#### 🌀Moderators (10): 
 - 🌀benjamin172
 - 🌀EpicPigeon
 - 🌀💙Hexicube
 - 🌀💙jules
 - 🌀Leftwinger
-- 🌀littlebird
 - 🌀Majstor
 - 🌀mara717
 - 🌀moira
