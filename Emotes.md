@@ -2,7 +2,7 @@
 
 ***
 
-### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 1.1.2***
+### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 1.3.0***
 ### **Want to see an emote that we don't currently have? Request it [here!](https://github.com/cozuya/secret-hitler/issues/207)**
 
 ****
@@ -21,23 +21,17 @@
 
 **Cucu** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Cucu.png)
 
+**FasAngry** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2e56d7992aabba3ffdbaf53ffc0f7f4479d99062/public/images/emotes/FasAngry.png)
+
 **FascistSkull** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/FascistSkull.png)
- 
-**FasCroc** - ![Fas Croc](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasCroc.png)
  
 **FasEvil** - ![FasEvil](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasEvil.png)
  
 **FasFace** - ![FasFace](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasFace.png)
- 
-**FasFrog** - ![FasFrog](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasFrog.png)
 
 **FasFrown** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/FasFrown.png)
  
 **FasGlory** - ![FasGlory](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasGlory.png)
- 
-**FasGoofy** - ![FasGoofy](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasGoofy.png)
- 
-**FasGrin** - ![Fas Grin](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasGrin.png)
  
 **FasHitler** - ![FasHitler](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasHitler.png)
  
@@ -46,6 +40,8 @@
 **FasPolicy** - ![FasPolicy](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasPolicy.png)
  
 **FasSkull** - ![FasSkull](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FascistSkull.png)
+
+**FasSmile** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/ceb8a583b6136dbc80a734592a71a3f144f9716b/public/images/emotes/FasSmile.png)
  
 **FasSnake** - ![FasSnake](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasSnake.png)
 
@@ -82,6 +78,8 @@
 **LibSmile** - ![LibSmile](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibSmile.png)
  
 **LibTash** - ![LibTash](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/LibTash.png)
+
+**LibWink** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2e56d7992aabba3ffdbaf53ffc0f7f4479d99062/public/images/emotes/LibWink.png)
 
 **Limes** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Limes.png)
 
