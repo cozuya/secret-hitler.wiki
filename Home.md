@@ -16,9 +16,6 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 *We appreciate any helpful contributions to help improve this wiki to be most useful to the Secret Hitler.io Community.*
 ***
 ![banner](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)
-### Play the hit board game in your browser! Always free and no ads.
-
-Secret Hitler is a dramatic game of political intrigue and betrayal set in 1930's Germany. Players are secretly divided into two teams - liberals and fascists. Known only to each other, the fascists coordinate to sow distrust and install their cold-blooded leader. The liberals must find and stop the Secret Hitler before it is too late.
 >**Play the [Game!](https://secrethitler.io)**
 
 >**Join us on [Discord!](https://discord.gg/secrethitlerio)**
