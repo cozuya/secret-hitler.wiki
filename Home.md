@@ -14,22 +14,30 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 ```
 
 *We appreciate any helpful contributions to help improve this wiki to be most useful to the Secret Hitler.io Community.*
+***
+![banner](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)
+### Play the hit board game in your browser! Always free and no ads.
 
-### Be sure to follow our **[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler#terms-of-use-general)** otherwise you can be subject to a ban.
-
+Secret Hitler is a dramatic game of political intrigue and betrayal set in 1930's Germany. Players are secretly divided into two teams - liberals and fascists. Known only to each other, the fascists coordinate to sow distrust and install their cold-blooded leader. The liberals must find and stop the Secret Hitler before it is too late.
 >**Play the [Game!](https://secrethitler.io)**
 
 >**Join us on [Discord!](https://discord.gg/secrethitlerio)**
 
 >**Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
-
-![banner](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
 ***
+**The top 10 players of season 4 are:**
+- benjamin172: 2110
+- minie: 2084
+- GoldenPanda: 2017
+- scum: 1961
+- Moranki: 1957
+- User: 1957
+- Gamethrower: 1935
+- mufasa: 1899
+- adam: 1882
+- Cucumber: 1879
 
-
-## Player Color Info
-
-![](https://i.imgur.com/iFlaK73.png)
+***
 
 ## Changelog  
 
