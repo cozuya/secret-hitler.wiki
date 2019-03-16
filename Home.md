@@ -21,7 +21,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 >**Join us on [Discord!](https://discord.gg/secrethitlerio)**
 
 >**Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
-***
+
 **The top 10 players of season 4 are:**
 - benjamin172: 2110
 - minie: 2084
@@ -33,7 +33,6 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - mufasa: 1899
 - adam: 1882
 - Cucumber: 1879
-
 ***
 
 ## Changelog  
