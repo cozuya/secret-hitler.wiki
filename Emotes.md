@@ -21,7 +21,7 @@
 
 **Cucu** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2d32da0ab933d87dd7ae6e01415099491af6cb65/public/images/emotes/Cucu.png)
 
-**FasAngry** - ![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/2e56d7992aabba3ffdbaf53ffc0f7f4479d99062/public/images/emotes/FasAngry.png)
+**FasAngry** -![](https://raw.githubusercontent.com/Vigasaurus/secret-hitler/ceb8a583b6136dbc80a734592a71a3f144f9716b/public/images/emotes/FasAngry.png)
 
 **FascistSkull** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/FascistSkull.png)
  
