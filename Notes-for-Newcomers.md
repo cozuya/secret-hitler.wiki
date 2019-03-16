@@ -2,6 +2,7 @@
 
 ***
 
+## *Written by gw12346*
 These notes are from are from my own experience playing on SecretHitler.io and watching high-ELO games there. I hope these notes give you some idea of what the more recent strategies for both teams are.
 
 I assume some basic knowledge of the game already: there is a glossary [here](https://github.com/cozuya/secret-hitler/wiki/Phrases) for any terms I use that are unknown to the reader. As a result, these notes are not comprehensive, but instead focus on strategies and considerations that are less well known to newer players.
@@ -10,7 +11,7 @@ That being said, at the end of the day SH is just a game, and the goal remains t
 
 ### Contents
 * [[Why people insist on a Meta|Notes for Newcomers#Why people insist on a Meta]]
-  * [[The current meta is...|Notes for Newcomers#The current meta is...]]
+  * [[The current Meta|Notes for Newcomers#The current Meta]]
 * [[A word on the Hitler Zone, the Special Election, and Gunpoints.|Notes for Newcomers#A word on the Hitler Zone, the Special Election, and Gunpoints]]
   * [[Hitler Zone|Notes for Newcomers#Hitler Zone]]
   * [[The Special Election|Notes for Newcomers#Special Election]]
@@ -35,12 +36,31 @@ When liberals deviate from the meta, _it's a crapshoot_. Occasionally you get lu
 
 So if you allow deviations, fascists can take advantage: liberals can't.
 
-If you see someone deviating from the meta, they're either a lib, and the deviation could be good or bad, or they're a fascist, and the deviation is always bad. If you're more competitive, you assume that nothing is ever accidental, and they're hurting the liberal team, and they're not accidentally hurting the liberal team, etc., etc., and so they're probably a fascist. 
+If you see someone deviating from the meta, they're either a lib, and the deviation could be good or bad, or they're a fascist, and the deviation is always bad. If you're more competitive, you assume that nothing is ever accidental, and they're hurting the liberal team, and they're not accidentally hurting the liberal team, etc., etc., and so they're probably a fascist.
+
+*Please note: It is not against the rules to play against the meta, despite what other players may say.*
 
 [[ [back to top]|Notes for Newcomers]]
 
-## The current meta is...
-...on a different page [[here|Current Meta]]. Every so often, a slightly newer meta that helps liberals a bit more than normal is "discovered".
+## The current Meta
+Opening meta is most developed for 7p, 5p (and to a smaller extent 10p) games.
+
+* In 5 player games, the order is either:
+  * 14 41 etc. until a red is played, at which point the govt. becomes 25, 42, 53 or 13, or
+  * 14 41 etc. until the 1st deck finishes (either 5 govts. of 14/41 have passed)
+* In 6 player games, the order is 14 25 36 4-BP.
+* In 7 player games, the order is either:
+  * 15 26 37 45 or 46 if 15 was red, or
+  * 15 26 37 51 etc. (the "skip 4" meta), or
+  * 15 26 51 62 etc.
+* In 8 player games, the order is 15 26 37 48.
+* In 9 player games, the order is 16 27 38 49 5-anyone blue.
+* In 10 player games, the order is 16 27 38 49 5-10.
+
+Investigation meta on drawing RRR is most commonly:
+* Investigating your chancellor;
+
+Investigating another president who also claimed RRR is neither recommended nor widespread.
 
 [[ [back to top]|Notes for Newcomers]]
 
@@ -144,6 +164,8 @@ That said, as the game continues, based on voting and behaviour, you should prob
 
 ### Delayed Conflicts
 Delayed Conflicts work for both teams. Honestly, they usually help fascists more than they do libs, so _delayed conflicts_ and _fake conflicts_ are never held for very long at higher ELO level games.
+
+*Please note: Delayed/Fake conflicts should be resolved by the end of the deck in which they occur, or when Hitler Zone starts to avoid violating the ToU.*
 
 [[ [back to top]|Notes for Newcomers]]
 
