@@ -22,7 +22,7 @@
 
 ![IN](https://cdn.discordapp.com/attachments/342005757400842242/357949191529562112/image.jpg)**INVESTIGATION (INV)** - The president *investigates* a player's party membership.
 
-![PP](https://cdn.discordapp.com/attachments/342005757400842242/357949161511059457/image.jpg)**POLICY PEEK (PP)** - The president *examines* the top three policy cards of the policy deck.
+![PP](https://cdn.discordapp.com/attachments/342005757400842242/357949161511059457/image.jpg)**POLICY PEEK** - The president *examines* the top three policy cards of the policy deck.
 
 ![SE](https://cdn.discordapp.com/attachments/342005757400842242/357949146994311178/image.jpg)**SPECIAL ELECTION (SE)** - The president picks the *next* presidential candidate. (only available in 7-10p games after the third fascist policy is enacted)
 
