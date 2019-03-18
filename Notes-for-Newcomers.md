@@ -47,12 +47,13 @@ Opening meta is most developed for 7p, 5p (and to a smaller extent 10p) games.
 
 * In 5 player games, the order is either:
   * 14 41 etc. until a red is played, at which point the govt. becomes 25, 42, 53 or 13, or
-  * 14 41 etc. until the 1st deck finishes (either 5 govts. of 14/41 have passed)
+  * 14 41 etc. until the 1st deck finishes (5 govts. of 14/41 have passed)
 * In 6 player games, the order is 14 25 36 4-BP.
 * In 7 player games, the order is either:
   * 15 26 37 45 or 46 if 15 was red, or
   * 15 26 37 51 etc. (the "skip 4" meta), or
   * 15 26 51 62 etc.
+  * **Edit: March 2019:** * 7p meta has become much more 15 26 51 62 etc. than previously. If 15 26 51 are all blue and 62 is then red ("RRR" or "RRB") 15 is usually played, but 73 is rarely played too.
 * In 8 player games, the order is 15 26 37 48.
 * In 9 player games, the order is 16 27 38 49 5-anyone blue.
 * In 10 player games, the order is 16 27 38 49 5-10.
@@ -61,6 +62,12 @@ Investigation meta on drawing RRR is most commonly:
 * Investigating your chancellor;
 
 Investigating another president who also claimed RRR is neither recommended nor widespread.
+
+![Game sizes](https://github.com/gw12346/secret-hitler/blob/master/Game%20sizes.PNG)
+
+* Game sizes have decreased over time (see pic above). 
+  * In particular, 8p, 9p, and 10p games are much rarer in Season 5 (the current season).
+  * However, I'd argue that the increase in 5p games is mainly due to private games being mostly 5p.
 
 [[ [back to top]|Notes for Newcomers]]
 
@@ -216,8 +223,12 @@ As a result, Confirmed Not-Hitlers become less important, because the risk of a 
 
 [[ [back to top]|Notes for Newcomers]]
 
-## Irrational voting
+## Lines
 
-One of the most common ways for liberals to figure out what the fascist team is when an inexperienced fascist team votes as a bloc. The further along the game is, the more likely it is that the voting blocs reflect the teams.
+**Lines** are proposed _and possible_ fascist teams. As an observer, you might hear someone claim that lines are "345" (that 3, 4, and 5, are the three fascists) or that lines are "14X" (that 1, 4, and somebody else are the fascists). As a liberal in seat three, you might hear someone say that lines are "345" but that is not a line to you, because _that's not possible_. As a vanilla fascist, you know the lines already.
+
+As a liberal, figuring out who to trust and which is the real "line" can feel overwhelming, but bearing in mind that in a 7p game there are only ever 20 possible fascist configurations, a good liberal player will quickly discard many of the 20 possibilities.
+
+One of the most common ways for liberals to figure out what the fascist team is when an inexperienced fascist team votes as a bloc. The further along the game is, the more likely it is that the voting blocs reflect the teams. That being said, in higher-elo games this is shakier to go with.
 
 [[ [back to top]|Notes for Newcomers]]
