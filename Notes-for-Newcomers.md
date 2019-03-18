@@ -27,7 +27,7 @@ That being said, at the end of the day SH is just a game, and the goal remains t
   * [[Peeking at the Deck [5/6p]|Notes for Newcomers#Peeking at the Deck 56p]]
   * [[Peek Table for Fascists|Notes for Newcomers#Peek Table for Fascists]]
   * [[Veto Zone|Notes for Newcomers#Veto Zone]]
-  * [[Irrational Voting|Notes for Newcomers#Irrational Voting]]
+  * [[Lines|Notes for Newcomers#Lines]]
 
 # Why people insist on a Meta
 On SecretHitler.io, people tend to insist on a "Meta" (_i.e._ a set of conventions as to who should you nominate as chancellor? who should you investigate as president?) Metas are considered by some to be controversial, but I think they help the game develop.
