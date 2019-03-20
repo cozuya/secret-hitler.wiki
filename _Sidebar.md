@@ -20,7 +20,7 @@
 **[Notes for Newcomers](https://github.com/cozuya/secret-hitler/wiki/Notes-for-Newcomers)**
   -  Page contributed by gw12346.
 
-**[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/Terms-of-Use)
+**[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/Terms-of-Use)**
   -  Secret Hitler IO's Terms of Use.
 
 **[About Secret Hitler IO](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
