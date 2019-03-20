@@ -29,9 +29,6 @@
 **[Emotes](https://github.com/cozuya/secret-hitler/wiki/Emotes)**
   -  Emotes used in game.
 
-**[Phrases](https://github.com/cozuya/secret-hitler/wiki/Phrases)**
-  -  Phrases used in game.
-
 **[Road Map](https://github.com/cozuya/secret-hitler/wiki/Road-Map)**
   -  Road map of where the game is headed.
 
