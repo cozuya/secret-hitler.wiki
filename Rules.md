@@ -4,17 +4,13 @@
 
 # [The Rules of Secret Hitler](https://secrethitler.io/rules)
 
-![What is SH](https://cdn.discordapp.com/attachments/342005757400842242/359492558457667594/1887705b84384a2763bf42e148e4e72d_original1.png)
-
 *The year is 1932. The place is pre-WWII Germany. In Secret Hitler, players are German politicians attempting to hold a fragile Liberal government together and stem the rising tide of Fascism. Watch out though—there are secret Fascists among you, and one player is Secret Hitler.*
 
 ## OVERVIEW
 
-At the beginning of the game, each player is secretly assigned to one of three roles: **Liberal, Fascist, or Hitler.** The Liberals have a majority, but they don’t know the roles of other players; Fascists must resort to secrecy and sabotage to accomplish their goals. Fascists know the identities of the other Fascists and Hitler. Hitler plays for the Fascist team, but doesn't know who the other Fascists are and must work to figure them out.
+At the beginning of the game, each player is secretly assigned one of the three roles: **Liberal**, **Fascist**, or **Hitler**. The Liberals have a majority, but they don’t know the roles of other players; Fascists must resort to secrecy and sabotage to accomplish their goals. Fascists know the identities of the other Fascists and Hitler. Hitler plays for the Fascist team, but doesn't know who the other Fascists are and must work to figure them out.
 
 Whenever a Fascist Policy is enacted, the government becomes more powerful, and the President is granted a single-use power which must be used before the next round can begin. These powers range from choosing the next President to killing one of the players.
-
-![PPS](https://cdn.discordapp.com/attachments/342005757400842242/359492910716157963/73725430ab516d42d6955d991d6da354_original1.png)
 
 ## OBJECT
 
@@ -30,20 +26,15 @@ Players on the Fascist team win if either:
 
 ## SETUP
 
-The 11 Fascist Policy tiles and the 6 Liberal Policy tiles are shuffled into a single Policy deck.
+The 11 Fascist Policy tiles and the 6 Liberal Policy tiles are shuffled into a single Policy deck. Games with 6, 7, or 9 players have the option of being "rebalanced" to make the gameplay more even for both sides. If rebalancing is enabled: 6 player games start with a Fascist Policy already enacted, 7 player games start with 10 Fascist Policies in the deck instead of 11, and 9 player games start with 9 Fascist Policies in the deck.
 
 Each player will receive a Secret Role card. The table below determines the correct distribution of roles and whether Hitler knows who the Fascists are or not.
 
-![Player Number Table](https://cdn.discordapp.com/attachments/342005757400842242/357623364149575692/Screenshot_2017-09-13_16.26.05.png)
-
-
-### *WHY ARE THERE SECRET ROLE AND PARTY MEMBERSHIP CARDS?*
-
-*Secret Hitler features an investigation mechanic that allows some players to find out what team other players are on, and this mechanic only works if Hitler’s special role is not revealed. To prevent that from happening, every player has both a Secret Role card and a Party membership card. Hitler’s Party Membership card shows a Fascist party loyalty, but gives no hint about a special role. Liberals who uncover Fascists must work out for themselves whether they’ve found an ordinary Fascist or their leader.*
- 
-For games of 5-6 players: the Fascist player and Hitler player get to see and identify each other. Liberals know nothing.
-
-For games of 7-10 players: the fascist players get to see and identify each other, and know who the Hitler player is. Hitler and Liberals know nothing.
+|# Players|5|6|7|8|9|10|
+|-|-|-|-|-|-|-|
+|Liberals|3|4|4|5|5|6|
+|Fascists|1+H|1+H|2+H|2+H|3+H|3+H|
+|Fascists known by Hitler?|Yes|Yes|No|No|No|No|
 
 ## GAMEPLAY
 
@@ -53,7 +44,8 @@ Secret Hitler is played in rounds. Each round has an Election to form a governme
 
 At the beginning of a new round, the President placard moves right to the next player, who is the new Presidential Candidate.
 
-**Nominate a Chancellor**
+**2. Nominate a Chancellor**
+
 The Presidential Candidate chooses a Chancellor Candidate by selecting any other eligible player. The Presidential Candidate is free to discuss Chancellor options with the table to build consensus and make it more likely the Government gets elected.
 
 **Eligibility:**
@@ -66,7 +58,7 @@ The last elected President and Chancellor are "term-limited", and ineligible to 
 - *If there are only five players left in the game, only the last elected Chancellor is ineligible to be Chancellor Candidate; the last President may be nominated.*
 - *There are some other rules that affect eligibility in specific ways: the Veto Power and the Election Tracker. You don’t need to worry about those yet, and we’ll talk about each one in its relevant section.*
 
-**Vote on the government**
+**3. Vote on the government**
 
 Once the Presidential Candidate has chosen an eligible Chancellor Candidate, players may discuss the proposed government until everyone has cast their votes. All players, including the President and Chancellor Candidate, vote on the proposed government. Once everyone has cast their vote, the Ballot cards are revealed simultaneously.
 
@@ -134,24 +126,9 @@ Each use of the Veto Power represents an inactive government and advances the El
 
 ### BASIC STRATEGY
 
-**Everyone should claim to be a Liberal.** 
-
-Since the Liberal team has a voting majority, it can easily shut out any player claiming to be a Fascist. As a Fascist, there is no advantage to outing yourself to the majority. Additionally, Liberals should usually tell the truth. Liberals are trying to figure out the game like a puzzle, so lying can put their team at a significant disadvantage.
-
-**If this is your first time playing Hitler, just remember: be as Liberal as possible.**
-
-Enact Liberal Policies. Vote for Liberal governments. Kiss babies. Trust your fellow Fascists to create opportunities for you to enact Liberal Policies and to advance Fascism on their turns. The Fascists win by subtly manipulating the table and waiting for the right cover to enact Fascist Policies, not by overtly playing as evil.
-
-**Liberals frequently benefit from slowing play down and discussing the available information. Fascists frequently benefit from rushing votes and creating confusion.**
-
-**Fascists most often win by electing Hitler, not by enacting six Policies!**
-
-Electing Hitler isn’t an optional or secondary win condition, it’s the core of a successful Fascist strategy. Hitler should always play as a Liberal, and should generally avoid lying or getting into fights and disagreements with other players. When the time comes, Hitler needs the Liberal's trust to get elected. Even if Hitler isn’t ultimately elected, the distrust sown among Liberals is key to getting Fascists elected late in the game.
-
-**Ask other players to explain why they took an action.**
-
-This is especially important with Presidential Powers—in fact, ask ahead of time whom a candidate is thinking of investigating/appointing/assassinating.
-
-**If a Fascist Policy comes up, there are only three possible culprits: The President, the Chancellor, or the Policy Deck.**
-
-Try to figure out who or what put you in this position.
+- **Everyone should claim to be a Liberal.** Since the Liberal team has a voting majority, it can easily shut out any player claiming to be a Fascist. As a Fascist, there is no advantage to outing yourself to the majority. Additionally, Liberals should usually tell the truth. Liberals are trying to figure out the game like a puzzle, so lying can put their team at a significant disadvantage.
+- **If this is your first time playing Hitler, just remember: be as Liberal as possible.** Enact Liberal Policies. Vote for Liberal governments. Kiss babies. Trust your fellow Fascists to create opportunities for you to enact Liberal Policies and to advance Fascism on their turns. The Fascists win by subtly manipulating the table and waiting for the right cover to enact Fascist Policies, not by overtly playing as evil.
+- **Liberals frequently benefit from slowing play down and discussing the available information. Fascists frequently benefit from rushing votes and creating confusion.**
+- **Fascists most often win by electing Hitler, not by enacting six Policies!** Electing Hitler isn’t an optional or secondary win condition, it’s the core of a successful Fascist strategy. Hitler should always play as a Liberal, and should generally avoid lying or getting into fights and disagreements with other players. When the time comes, Hitler needs the Liberal's trust to get elected. Even if Hitler isn’t ultimately elected, the distrust sown among Liberals is key to getting Fascists elected late in the game.
+- **Ask other players to explain why they took an action.** This is especially important with Presidential Powers—in fact, ask ahead of time whom a candidate is thinking of investigating/appointing/assassinating.
+- **If a Fascist Policy comes up, there are only three possible culprits: The President, the Chancellor, or the Policy Deck.** Try to figure out who or what put you in this position.
