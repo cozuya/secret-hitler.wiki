@@ -54,6 +54,8 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
  - **Delete/clear player bio** - Clears a player's profile bio.
 
+ - **Log out user** - Logs a user out of the site.
+
  - **Create login bypass key** - Creates a one-time use code for players to bypass any account creation restrictions.
 
  - **Toggle: Disable account creation** - Turn on to disable account creation. Please only use it when needed and remember to turn it off afterwards. 
@@ -143,6 +145,8 @@ The additional tools that Editors have access to on site are listed below:
  - **Ban & IP ban player for: 18 hours/one week** - Bans an account permanently. Bans its IP for the selected amount of time.
 
  - **Delete user** - Deletes a specific account from the database. Does not delete profile.
+
+ - **Rename user** - Renames a specific account. Does not change any settings.
 
  - **Delete/reset player profile** - As player profiles are stored separate from username and password, this deletes the specific user's profile.  Should be used to completely reset a player and/or clear all of a player's mark on the game.
 
