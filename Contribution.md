@@ -132,7 +132,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 🔰jdudle3
 - 🔰Max
 - 💙nth
-- 💙Vigasaurus
+- 🌀💙Vigasaurus
 
 #### 💙Contributors (33): 
 - 💙ArtiePendrag
@@ -165,6 +165,6 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙Skyrra
 - 💙straightleft
 - 💙veggiemanz
-- 💙Vigasaurus
+- 🌀💙Vigasaurus
 - 💙voldemort
 - 💙Wi1son
