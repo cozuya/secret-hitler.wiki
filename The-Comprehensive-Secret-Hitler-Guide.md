@@ -59,9 +59,9 @@ Side Note: Throughout the guide I might use either B or L to refer to Blue / Lib
 
 **R/BP:** Red / Blue Pres
 
-**R/BC:** Red / Blue Chancellor
+**R/BC/BCC:** Red / Blue Chancellor / Blue Choiced Chancellor
 
-**Silent Reds:** When a President claims RRR (I.e., they do not conflict on their reds)
+**Silent Reds:** When a President claims RRR (i.e., they do not conflict on their reds)
 
 **Lines:** What someone claims to be the fascist team
 
