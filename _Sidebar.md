@@ -20,6 +20,9 @@
 **[Notes for Newcomers](https://github.com/cozuya/secret-hitler/wiki/Notes-for-Newcomers)**
   -  Page contributed by gw12346.
 
+**[The Comprehensive Secret Hitler Guide](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide)**
+  - Page contributed by Iconic.
+
 **[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/Terms-of-Use)**
   -  Secret Hitler IO's Terms of Use.
 
