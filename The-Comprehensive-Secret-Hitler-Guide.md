@@ -12,28 +12,28 @@
 
 # Table of Contents
 
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#common-terms-you-should-be-familiar-with](Common Terms You Should be Familiar With)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-deck](The Deck)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#pre-hz](Pre-HZ)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#do-i-give-choice-and-do-i-underclaim-my-bbb](Do I Give Choice? And Do I Underclaim my BBB?)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#who-to-inv](Who to Inv?)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-argument-for-1526-meta](The Argument for 1526 Meta)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-segue-for-hz---how-to-give-out-se-properly](The Segue for HZ - How to Give out SE Properly)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-golden-rule-of-sh](The Golden Rule of SH)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-biggest-mistake-newer-players-make-other-than-not-following-the-golden-rule](The Biggest Mistake Newer Players Make (Other than not following the Golden Rule))
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#being-an-independent-thinker](Being an Independant Thinker)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#what-to-do-if-you-double-dip](What to do if you Double Dip)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#who-to-se](Who to SE)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#hz](HZ)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#how-to-find-the-other-liberals](How to Find the Other Liberals)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#reading-votes-and-your-conflict](Reading Votes and Your Conflict)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#how-to-make-an-effective-shot](How to Make an Effective Shot)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-3-v-3-test](The 3 v 3 Test)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#strategic-topdecking-in-hitler-zone](Strategic Topdecking in Hitler Zone)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#veto-zone-governments-and-the-tracker](Veto Zone Governments and The Tracker)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#a-quick-generic-fascist-guide](A Quick Generic Fascist Guide)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#what-to-do-going-forwards](What to do Going Forwards)
-- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#final-notes](Final Notes)
+- [Common Terms You Should be Familiar With](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#common-terms-you-should-be-familiar-with)
+- [The Deck](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-deck)
+- [Pre-HZ](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#pre-hz)
+- [Do I Give Choice? And Do I Underclaim my BBB?](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#do-i-give-choice-and-do-i-underclaim-my-bbb)
+- [Who to Inv?](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#who-to-inv)
+- [The Argument for 1526 Meta](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-argument-for-1526-meta)
+- [The Segue for HZ - How to Give out SE Properly](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-segue-for-hz---how-to-give-out-se-properly)
+- [The Golden Rule of SH](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-golden-rule-of-sh)
+- [The Biggest Mistake Newer Players Make (Other than not following the Golden Rule)](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-biggest-mistake-newer-players-make-other-than-not-following-the-golden-rule)
+- [Being an Independant Thinker](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#being-an-independent-thinker)
+- [What to do if you Double Dip](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#what-to-do-if-you-double-dip)
+- [Who to SE](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#who-to-se)
+- [HZ](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#hz)
+- [How to Find the Other Liberals](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#how-to-find-the-other-liberals)
+- [Reading Votes and Your Conflict](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#reading-votes-and-your-conflict)
+- [How to Make an Effective Shot](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#how-to-make-an-effective-shot)
+- [The 3 v 3 Test](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-3-v-3-test)
+- [Strategic Topdecking in Hitler Zone](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#strategic-topdecking-in-hitler-zone)
+- [Veto Zone Governments and The Tracker](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#veto-zone-governments-and-the-tracker)
+- [A Quick Generic Fascist Guide](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#a-quick-generic-fascist-guide)
+- [What to do Going Forwards](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#what-to-do-going-forwards)
+- [Final Notes](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#final-notes)
 
 It is rather long, so feel free to ignore parts you don’t need, but you should probably read all of it. If you are in the show outline section, feel free to switch to parts that you find useful and skip those that you don’t.
 
@@ -98,6 +98,8 @@ Aka, 15 and 37 are both in conflict, and 2 investigated 4 liberal. 4 is confirme
 
 **Vanilla Fascist:** A term used to describe a fascist who isn’t Hitler
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## The Deck:
 
 Before we get onto the actual game itself, one thing that is important to understand in SH to get better is the Deck.
@@ -119,6 +121,8 @@ It’s just best to assume that every deck you play with is 5B since it’s more
 Ex: If 4B are claimed, you can safely assume 1 ditch is probably the most likely, maybe 2, or it might be the 10% chance that a 4B deck naturally occurs. At the end of the day, these are just starting odds for you, and you have to take player traits into consideration, since some players are more likely to ditch than others, and so on.
 
 Finally! Now that that’s done, we get to the bulk of the guide, the game itself. For organizations sake, I’ll divide the game into 2 sections, Pre-HZ, and HZ.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## Pre-HZ:
 
@@ -161,6 +165,8 @@ The rationale behind that is, if a RRR-RR gov happens, the best thing you can do
 
 Now, you may worry, but what if the pres is a fascist ditching a blue to freeze out a liberal RC? That is completely fine, because if they do that, the deck count will generally show it. Say, that the deck is 4B claimed, then RCs will be more trusted than RPs, and the Fascist Pres who ditched is likely never getting into power.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## Do I Give Choice? And Do I Underclaim my BBB?
 
 **Choice:** You generally should not. If you give choice and a fascist conflicts you that is 2 blues gone right there. Another reason why is because if you claim RBB and your chancellor claims RB, liberals might think of it as either a) a fas fas signal gone wrong, or b) that you’re trying to cover up for someone by making up an extra blue.
@@ -175,6 +181,8 @@ Just beware, that when you choice and admit that it was RBB, fascists and libera
 
 **BBB:** I typically underclaim my BBB and reveal it at the end of the deck, or once it hits HZ and the SE needs to be made. The reason I do this is since if you claim BBB, fascists are far likelier to ditch since they know they can get away with it because of your BBB. Not only that, but if I claim RBB when I got BBB and 5 blues have been claimed up to that point, then I know that there are no blues left in the deck. In this scenario, if someone claims the 6th blue, I can instantly call them out on it, it’s fun when that happens. Some players have differing opinions on this, and it’s totally fine even if you don’t like to underclaim, this is just what I prefer to do. As a plus, if you are known for underclaiming BBB as a liberal, it lets you do it as fascist as well.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## Who to Inv:
 
 The proper investigation for you if you get RRR is generally to investigate your chancellor (assuming the govs are 15 26 37 or the reverse). The rationale being that if your chancellor is lib, you do not want to get them excluded from the game, your inv brings them back, and if they’re fascist, great as well.
@@ -188,6 +196,8 @@ Do not be surprised if this happens often, it’s easy for a fascist to say that
 Note: Try to help your investigated liberal as much as possible, and if you can convince them to go to you during hitler zone, great. Don’t get too angry if they don’t think you are liberal, you can try to convince them, but if they don’t pick you in HZ, just work alongside them. You know 50% of the liberal team, so the odds of any other player being lib go down immensely. You should try as hard as you can to get your inv lib in as many govs as possible, and once in HZ, any gov that doesn’t include either of you has incredibly low odds of being ‘good.’
 
 And lastly, if your inv liberal picks anyone (and they are openly stating that they are Ja’ing), you can NEVER nein, even if you think it is Hitler. More on this later (The Golden Rule of SH). You can (and should) nein naturally, if they state they are neining.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## The Argument for 1526 Meta:
 
@@ -207,11 +217,15 @@ If you’ve ever played Avalon, they use the same reasoning. “I won’t approv
 
 The only liberal who should ever want to ja 3-x after 1256 is blue, is 3, and no one else.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## The Segue for HZ - How to Give out SE Properly:
 
 Now, this is where a very important rule of SH comes to play. The SE is one of the most important things that can happen in a game, and whoever is handing out the SE must obey this crucial rule.
 
 You may not SE anyone without confirming that that person has votes from at least 4 different players. Why? Because SE is an integral chance for liberals to nominate someone they think is Liberal, and you don’t want to throw it. As much as you dislike it, the SE is not yours to give, it is up for debate and discussion from the entire board. Why 4? Because then it is confirmed that at least one liberal is jaing. If you SE without confirming vocally from four different players then you are objectively playing bad since if the SE doesn’t pass, it’s a huge detriment to the table.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 # The Golden Rule of SH
 
@@ -235,6 +249,8 @@ So now, to quickly recap what has been said here, two main points are integral f
 
 **Once Again to Reiterate:** Sometimes people get emotional and out of spite nein, I’ve seen this happen countless times, and it throws so many games that would’ve been wins otherwise. The only (and yes, only) scenario where you are allowed to nein if it is confirmed a lib jaing is if someone you are 100% sure (ie, they are your conflict) is fascist is getting picked in a veto zone government - Duh. In any case, I’m sick and tired of players failing to follow this one rule. If it is confirmed a lib is jaing and you nein the government anyways out of spite / emotion or whatever other excuse, you are not only a bad player, but you are gamethrowing in every sense of the word.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## The Biggest Mistake Newer Players Make (Other than not following the Golden Rule): 
 
 One of the biggest mistakes that newer players, or even a lot of rainbow players make is that they are not vocal. If you want to play this game as a casual pastime and dislike speaking a lot, then you are being a huge detriment to your team, (regardless of your role). This is a game just as much about communication as it is about the cards played. The cards only tell one part of the story, the other is what people say. If you do not say anything, it is impossible to determine your role for other liberals, and they can’t hedge their bets on you being liberal, so if they assume you’re fascist since you are quiet, you have no one to blame but yourself. If you are a liberal, you have to openly speak and be vocal about what you think the best play for liberals is. Do you think someone is fascist? Great, now tell the board why you think they’re fascist. If you think someone is liberal, then do the exact same thing. You won’t always be right as a liberal, and that is completely fine, but by being vocal and speaking up you make it easier for liberals to determine who is who.
@@ -243,11 +259,15 @@ Whenever you are quiet, you allow fascists to speak up and influence the game to
 
 Every single player who has ever reached 1900 elo or above is incredibly vocal, and there is no player that is an exception to this rule. The more you talk, the higher odds your team has of winning. Now, don’t talk for the sake of talking obviously, what you say has to be relevant to the game and be eventful in guiding liberals to the win. You saying pure nonsense won’t solve anything, so don’t.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## Being an Independent Thinker:
 
 Perhaps one of the most important trait for a liberal outside being vocal is being able to formulate your own opinions. If you don’t have an opinion on the game you open yourself up to being manipulated by better fascists into following their plan, one which will, of course cause you to lose. You should have a generic opinion on every single player in the game and how the game is going. Think about why someone you’re pretty sure is fascist did what they did. If you’re in spot 1 and get conflicted by 5, did they do it so that 3 gets into play? If a fascist conflicts thus letting you have the SE, why did they do it? Sometimes, there is no logical reason for why fascists do it, newer players often play red for the sake of playing red without much thought into it, but better players usually have an end goal. If you are in conflict, why is your conflict suggesting what he is?
 
 You should keep up with people are saying and suggestion. Also, don’t be stubborn on holding one viewpoint, if you think someone is fascist early on but change your mind later, don’t be afraid to change views. Being stubborn is a fault that even many better players suffer with, once they formulate a opinion they stick with it and refuse to let it get changed. You should be open to other opinions but at the end of the day, you do something because YOU feel comfortable with it, not because someone else tells you (don’t be someone’s sheep, only mine). You will get more confident the more you play.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## What to do if you Double Dip: 
 
@@ -265,6 +285,8 @@ Anyways, point is, be as helpful as you can to those 4 players, and it is essent
 
 If someone gets the bullet try convincing them to shoot one of the two you conflicted, try sounding genuine or try using cards / logic to fuel your argument. Tough luck if you get shot or the last fascist managed to get a bullet, don't worry, it happens. Don't be salty if you get shot by someone who ends up being a liberal, that will also probably happen.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## Who to SE:
 
 Depending on what your role has been in the game so far, when it comes time to SE, what you say is dependant on what your role is.
@@ -274,6 +296,8 @@ If you are in spots 347 and haven’t gotten to play, then try to find someone y
 If you’re in a spot where you are a viable SE candidate, then absolutely fight for your government. Come up with whatever reason you can to get yourself SE, you are a liberal, try convincing others of that. I absolutely hate after the game when I find out that there was a lib who a viable SE candidate and just didn’t fight hard enough for it, thus letting SE go to a fascist and causing a loss. If you are a viable SE Candidate, you owe it to your team to fight for the SE, regardless of your role. Don’t shut up and stay silent when the time comes for SE.
 
 Sometimes it just so happens that you don’t get SE, or you end up SE’ing the wrong person, and that is fine. You can spend a bit of time trying to convince the board to your POV, but if they don’t budge, don't stall for ages on end and accept that your role in the game has now changed from a possible SE to talking to the SE and advocating for lib lib govs. Remember, that even if you are not explicitly in gov, you still have a role to play.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## HZ:
 
@@ -302,6 +326,8 @@ The moment that the game enters Hitler Zone, you must immediately start planning
 If there are 3 blues on the board, then work on getting 2 others, if there is 1 blue on the board, you need 4 of them. This usually means that you need gov’s equal to the number of blues required. You cannot not have a plan. It is your job to be vocal and give your opinion on what govs you want. You also need to be a forwards thinker. What happens after this gov? Can I get myself in this gov? Do I trust the President? Etc.
 
 In essence, you need to find the other libs. And how do you do that? Well, you have two tools at your arsenal to locate libs.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## How to Find the Other Liberals:
 
@@ -335,6 +361,8 @@ I can tell you some of the tells I use to find out who I think is lib, but keep 
 
 Sometimes your gut might just tell you that a person is liberal, and if it does, and you have no better picks, you might as well go with it. The more you play with someone, the more you get accustomed to playing with them. The best players are usually very good at masking their role as fascist, but every fascist has to go against the grain sometimes if the liberals are doing well, and this is when even the best players have to use a leap of logic to win.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## Reading Votes and Your Conflict:
 
 With the advent of “The Golden Rule of SH,” reading votes is kind of a lost art, since all govs are either unanimously jad or neined. However, some people ignore this rule, so sometimes votes are split, and it is important to be able to read votes.
@@ -352,6 +380,8 @@ Also, if you are in conflict with someone, accept that you are likely not gettin
 
 Do not nein gov’s solely because someone picked your conflict as chancellor, what matters is that the president is liberal, so if you think that the president is liberal, go ja it. Remember, the Golden Rule of SH! You never want to lose a liberal presidency.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## How to Make an Effective Shot:
 
 Sometimes, you get the bullet as a liberal when getting RRR, which is frustrating, and you’re forced to make a shot. Naturally, since this is 7P, if you shoot a liberal, you are likely going to lose since it becomes equity.
@@ -368,6 +398,8 @@ It is also helpful to notice what other players are suggesting on who to shoot, 
 
 Also, another quick thing, *if* someone gets the bullet, being rude towards them is absolutely pointless, if they are fascist, they’ll shoot a liberal anyways, but if they are liberal, they might perceive your attitude as fascist. The best you can do is just suggest who you think is fascist and try to persuade the person with the bullet to shoot them.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## The 3 v 3 Test:
 
 A common scenario you will encounter once you’ve gotten the bullet and shot someone fascist is for the table to ask for a 3v3 test. Essentially what this means is that the table wants you to prove that it is not equity by jaing a president outside of yourself. You can usually accept that unless the table thinks you are confirmed liberal, you are usually never going to get 2 bullets since the majority of the table will be paranoid of giving you fascist majority.
@@ -383,6 +415,8 @@ You should give the libs a gameplan on how to win in case you’re shot (taking 
 Most of the time, when someone jas you after they shoot someone else, they are *usually* liberal (they could be fascist, but most of the time, they’re not).
 
 NOW! Some players are paranoid and are reluctant to ja presidents even after they’ve shot someone due to not wanting a fascist to shoot a trusted liberal. This is also fine, if you want to say, topdeck to someone you trust instead of another bullet, you need to convince the table of it and give logical reasons as to why. If you can get 3 other players to be on board with your plan, then by all means, go for it, but if they don’t agree, you should start deciding on which president you want most for bullet next and who their CNH pick is going to be.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## Strategic Topdecking in Hitler Zone:
 
@@ -402,7 +436,9 @@ The rationale is that if people trust the deck, then topdecking twice gives an 8
 
 The only way fascists win if you topdeck twice is if: It topdecks red twice, *and* libs lose the coin-flip and the blue is at the bottom. Odds of it topdecking twice in a row and the last card being blue is 20%, which is how the 80% lib win rate comes into play. 
 
-Generally, in this case, if it does topdeck twice, you exclude either President from being in the Veto Zone Gov, for obvious reasons. 
+Generally, in this case, if it does topdeck twice, you exclude either President from being in the Veto Zone Gov, for obvious reasons.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## Veto Zone Governments and The Tracker:
 
@@ -419,6 +455,8 @@ Remember, that if 3 governments fail, then a topdeck occurs. This means that it 
 As an extension of above, consider this very common scenario, if there are 4 blues on the board, and 5 reds, it is the final gov of the game. There will be 2B and 6R in the deck, meaning that the odds of drawing RRR are about 35%. If a lib lib gov gets the RRR, the tracker will move forwards. If when the gov happened, the tracker was 1 and 2, it now moves one forward. Now, in this case you do have another chance at a lib lib gov. Generally though, by this point, you’ll be hard pressed to find another lib lib gov since the two libs who just jad the previous veto are likely term limited (the chancellor always will be, unless they’re in position to be the next president, and if there are 6 or more players in the game, so will the president). 
 
 Anyways, the point is, when veto zone comes, make sure to keep an eye on the tracker, if the tracker is on 3, remember that this government is the absolute last gov, and once it goes through, if RRR, you get no other govs, and have to rely on the deck (in this case, you have a 40% chance to topdeck a blue if you successfully ja the veto).
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## A Quick Generic Fascist Guide:
 
@@ -444,6 +482,8 @@ As promised, I did say I’d include a brief section on how to play better as fa
 
 One other thing to note is that, sometimes, even if you play perfectly as fascist, you will lose. The better the table is, the more likely that liberals are to win, and by a hefty margin as well. This game is tilted towards liberals. As fascist, you need a combination of good seats + libs getting RRR and charisma to win.
 
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
+
 ## What to do Going Forwards:
 
 The best way to improve going forwards is to play, play, play and play. You get better only by playing, and experiencing mistakes yourself. It is one thing for me to tell you about it, but another for you to live them. Every time you lose a game, go back and watch the replay, figure out what it was that you personally did wrong, if anything .Was there any way that loss could have been prevented?
@@ -451,6 +491,8 @@ The best way to improve going forwards is to play, play, play and play. You get 
 Another thing to do is view games in real time of high elo players to learn from the best. If you don’t want to watch them in real time, you can also just view their last 10 replays and read their game chat to see what it is they do in certain scenarios.
 
 In either case, I think retrospective inspection on your games is the best thing you can do.
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
 
 ## Final Notes:
 
@@ -465,3 +507,5 @@ If you have any questions, feel free to ask other players who on the site (anyon
 Also! Shoutouts to everyone who helped me out during the writing of the guide, including, but not limited to: Dev, Drew, Canaris, Will Farnaby, Tom / Gamethrower, Spite, Naizea, Ray / Bob Saget, Rsarv2a, Majstor, Shun, Acro et al. 
 
 If you have any questions directed towards me, feel free to ask https://www.reddit.com/r/SecretHitler/comments/ap0jsx/secret_hitler_guide/
+
+[[Back to Top]](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide/)
