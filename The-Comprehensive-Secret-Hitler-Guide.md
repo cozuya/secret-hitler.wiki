@@ -12,6 +12,29 @@
 
 # Table of Contents
 
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#common-terms-you-should-be-familiar-with](Common Terms You Should be Familiar With)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-deck](The Deck)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#pre-hz](Pre-HZ)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#do-i-give-choice-and-do-i-underclaim-my-bbb](Do I Give Choice? And Do I Underclaim my BBB?)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#who-to-inv](Who to Inv?)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-argument-for-1526-meta](The Argument for 1526 Meta)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-segue-for-hz---how-to-give-out-se-properly](The Segue for HZ - How to Give out SE Properly)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-golden-rule-of-sh](The Golden Rule of SH)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-biggest-mistake-newer-players-make-other-than-not-following-the-golden-rule](The Biggest Mistake Newer Players Make (Other than not following the Golden Rule))
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#being-an-independent-thinker](Being an Independant Thinker)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#what-to-do-if-you-double-dip](What to do if you Double Dip)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#who-to-se](Who to SE)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#hz](HZ)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#how-to-find-the-other-liberals](How to Find the Other Liberals)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#reading-votes-and-your-conflict](Reading Votes and Your Conflict)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#how-to-make-an-effective-shot](How to Make an Effective Shot)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#the-3-v-3-test](The 3 v 3 Test)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#strategic-topdecking-in-hitler-zone](Strategic Topdecking in Hitler Zone)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#veto-zone-governments-and-the-tracker](Veto Zone Governments and The Tracker)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#a-quick-generic-fascist-guide](A Quick Generic Fascist Guide)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#what-to-do-going-forwards](What to do Going Forwards)
+- [https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide#final-notes](Final Notes)
+
 It is rather long, so feel free to ignore parts you don’t need, but you should probably read all of it. If you are in the show outline section, feel free to switch to parts that you find useful and skip those that you don’t.
 
 **Note:** This guide will be covering solely 7P, but a lot of what is said here can be applied to every game type. 7P is just the most ‘fair’ and ‘balanced’ of all the game modes, and even then, it’s heavily tilted towards liberals by a margin of ~70% if all players are decent. It’s just how the game goes. To truly become a good fascist, you must first become a good liberal, at least in my eyes.
