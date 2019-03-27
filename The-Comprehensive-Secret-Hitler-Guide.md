@@ -428,3 +428,17 @@ The best way to improve going forwards is to play, play, play and play. You get 
 Another thing to do is view games in real time of high elo players to learn from the best. If you don’t want to watch them in real time, you can also just view their last 10 replays and read their game chat to see what it is they do in certain scenarios.
 
 In either case, I think retrospective inspection on your games is the best thing you can do.
+
+## Final Notes:
+
+![](https://i.imgur.com/Q1Vsjre.png)
+
+- Courtesy of SilentPlayer, The Art of Never Being Wrong 
+
+Congrats on getting to the end of the Guide! I tried to include virtually every thing about how to play liberal in this guide, and my promise to you is that if you can master what is contained in this document you can consistently win ~60-70% of every liberal game you play. The best you can do now is just play, and try to play with better players as you get better. It’s a fun and addicting game, and I wish you nothing but the best of luck on getting better.
+
+If you have any questions, feel free to ask other players who on the site (anyone with over 2000 elo is what I’d recommend), don’t be shy! 
+
+Also! Shoutouts to everyone who helped me out during the writing of the guide, including, but not limited to: Dev, Drew, Canaris, Will Farnaby, Tom / Gamethrower, Spite, Naizea, Ray / Bob Saget, Rsarv2a, Majstor, Shun, Acro et al. 
+
+If you have any questions directed towards me, feel free to ask https://www.reddit.com/r/SecretHitler/comments/ap0jsx/secret_hitler_guide/
