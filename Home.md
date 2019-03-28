@@ -37,7 +37,18 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog  
 
-> ### **Current Version:** *Version 1.3.0 released 3-5-2019*
+> ### *Version 1.4.0 released 3-27-2019*
+
+New players have the "typing indicator" setting disabled by default - reminder, if you are experiencing laggy 
+gameplay, turn this off yourself in the player settings. -coz
+
+Many Moderation Improvements -Vigasaurus
+
+Silent Game Features now work as intended -Vigasaurus
+
+Many smaller fixes and minor UI changes!
+
+> ### *Version 1.3.0 released 3-5-2019*
 
 **Fixed issue: Chats in replays work again.**
 
