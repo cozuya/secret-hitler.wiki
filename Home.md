@@ -22,20 +22,34 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 >**Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
 
-**The top 10 players of season 4 are:**
-- benjamin172: 2110
-- minie: 2084
-- GoldenPanda: 2017
-- scum: 1961
-- Moranki: 1957
-- User: 1957
-- Gamethrower: 1935
-- mufasa: 1899
-- adam: 1882
-- Cucumber: 1879
+**The top 10 players of season 5 are:**
+-    nvassOG: 1979
+-    minie: 1977
+-    Claire0536: 1937
+-    Canaris: 1915
+-    benjamin172: 1910
+-    mufasa: 1905
+-    Arrtxi: 1901
+-    RyanLockwood: 1892
+-    Anzuboi: 1862
+-    spite: 1858
 ***
 
-## Changelog  
+## Changelog
+
+> ### *Version 1.4.2 released 4-1-2019*
+
+The top 10 players of season 5 are:
+-    nvassOG: 1979
+-    minie: 1977
+-    Claire0536: 1937
+-    Canaris: 1915
+-    benjamin172: 1910
+-    mufasa: 1905
+-    Arrtxi: 1901
+-    RyanLockwood: 1892
+-    Anzuboi: 1862
+-    spite: 1858
 
 > ### *Version 1.4.0 released 3-27-2019*
 
