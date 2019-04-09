@@ -198,6 +198,6 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🌀moira
 - 🌀mufasa
 - 🌀Naizea
+- 🌀rsarvar1a
 - 🌀SilentPlayer
 - 🌀💙Vigasaurus
-- 🌀rsarvar1a
