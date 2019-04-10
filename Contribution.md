@@ -128,7 +128,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 #### Collaborators (6):
 - 🔰cbell
-- 🌀💙Hexicube
+- 💙Hexicube
 - 🔰jdudle3
 - 🔰Max
 - 💙nth
@@ -145,7 +145,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙DFinn 
 - 💙goonbee
 - 💙gw12346
-- 🌀💙Hexicube
+- 💙Hexicube
 - 💙Idrissa
 - 💙Invidia
 - 💙jbasari
