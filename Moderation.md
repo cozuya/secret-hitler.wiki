@@ -1,22 +1,18 @@
 ﻿![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 ***
->## General Guidelines
-Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io, as well as the rules on its Discord server. Thus, Moderators must be ambassadors for the game and should behave respectfully at all times towards users new and old, other Moderators, and even users receiving a ban. 
 - [Current Moderation Team](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
+>## General Guidelines
+Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io, as well as the rules on its Discord server. Thus, Moderators must be ambassadors for the game and should behave respectfully at all times towards users new and old, other Moderators, and even users receiving a ban.
 
 Enforcement of the rules entails noting violations, warning violators, and punishing any violators if necessary.
 But before any action is taken against a user, that user should have received a warning (with exception to some of the most serious violations) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. It is often wise to include screenshots with said notes. If any non-urgent action needs to be taken against a user and that user is currently in a game, Moderators shall be patient and wait until the game is finished.
   
-># Moderator Panel
+>## Moderator Panel
 ![](https://i.imgur.com/MmDgB6a.png)
 
-A page in the secrethitler.io lobby that has a log of all moderator actions and comments as well as a list of all online players, and their IPs. IPs are obfuscated for privacy concerns. The names of the online players are colored as such:
+A page in the secrethitler.io lobby that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool.
 
-![](https://screenshotscdn.firefoxusercontent.com/images/c2ca369f-a630-46b2-86f8-87b9f9ee37f6.png)
-
-Below the mod log's player list is an input field for Moderators to type in a player or game name.
-
-Underneath that is a list of tools divided into two groups. The first group, which both Moderators and Editors may use, are listed below:
+Two groups of tools are listed. The first group, which both Moderators and Editors may use, are listed below:
 
 - **Comment without action** - Adds a Moderator's comment to the mod log without taking an action.
 
@@ -34,7 +30,7 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 
  - **6 Hour Non-IP Timeout** - Bans an account for six hours. Does not ban IP.
 
- - **Delete player cardback and log them out** - For cardbacks that violate the ToU.
+ - **Delete player cardback** - For cardbacks that violate the ToU.
 
  - **Toggle player private-only** - Turns a player's account from public to private and logs them out.
 
@@ -67,6 +63,8 @@ Underneath that is a list of tools divided into two groups. The first group, whi
 There is an input field between the "Player or game name" field and the Moderator tools so that Moderators can mention any relevant info. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
 
 In the upper left corner of the mod panel is a link to broadcast a message to general chat and all games as well as the Discord server. Please use this only when necessary.
+
+***Note: IPs are obfuscated and the obfuscation pattern rotated with every site reset.***
 
 ># Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
@@ -126,7 +124,7 @@ Recruitment for the role begins via a GitHub issue when the Moderator team is la
 
 Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities, Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc.
 
-The very nature of which an Editor is recruited is mysterious. The current, most prominent rumor is that the Editors are recruited by the Goddess, Themis, after making a blood sacrifice and reciting the entire screenplay of *Invasion of the Body Snatchers (1956)* from memory.
+The very nature of which an Editor is recruited is mysterious. The current, most prominent rumor is that the Editors are recruited by the goddess Themis after making a blood sacrifice and reciting the entire screenplay of *Invasion of the Body Snatchers (1956)* from memory.
 
 The additional tools that Editors have access to on site are listed below:
 
@@ -162,13 +160,14 @@ The additional tools that Editors have access to on site are listed below:
 
 ># Being an Active Moderator
 
-In order the keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity they are subject to having their role revoked.
+In order the keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity they may be subject to having their role revoked.
 
 This is to ensure all Moderators are actively helping the site and community, and to make room for those who wish to have the role of Moderator.
 
 ***
 
-#### 📛Administrators: 
+#### 📛Administrators:
+*Administrators are not mods.*
 - 📛coz 
 - 📛Stine 
 
