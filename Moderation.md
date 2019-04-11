@@ -1,20 +1,12 @@
 ﻿![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
-
 ***
+>## General Guidelines
+Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io, as well as the rules on its Discord server. Thus, Moderators must be ambassadors for the game and should behave respectfully at all times towards users new and old, other Moderators, and even users receiving a ban. 
+- [Current Moderation Team](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
 
- - [List of the current Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
-
-># Moderator Guidelines:
-
-Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io and the rules on its Discord server. Enforcement entails noting violations, warning violators, and punishing any violators if necessary. Moderators must be ambassadors for the game and should behave respectfully at all times towards players new and old, other Moderators, and even users who need to be banned.
-
-Before any action is taken against a user, that user should have received a warning (or warnings depending on the severity of their violation) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. Moderators should also screenshot violations and warnings, if necessary, for future reference and post these images on the appropriate Discord channels/servers. If any non-urgent action needs to be taken against a user and that user is currently in a game, Moderators shall be patient and wait until the game is finished.
-
-On-site, Moderators are not to enforce the ToU on private players in the same way as it is enforced on other players. Private player's usernames and private game chats are not seen by the normal playerbase and therefore should not be moderated. Private game names, however, are seen by the normal playerbase and should be moderated as usual.
-
-Moderators are required to have an active account on both secrethitler.io and its Discord server.  When in game, it is heavily recommended Moderators enable the right sidebar to monitor general chat, and have Discord open. Moderators will have a blue user name with a light red "(M)" after their name in userlist (and put on top regardless of winrate/Elo) and game (observer only) and general chat.
+Enforcement of the rules entails noting violations, warning violators, and punishing any violators if necessary.
+But before any action is taken against a user, that user should have received a warning (with exception to some of the most serious violations) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. It is often wise to include screenshots with said notes. If any non-urgent action needs to be taken against a user and that user is currently in a game, Moderators shall be patient and wait until the game is finished.
   
-
 ># Moderator Panel
 ![](https://i.imgur.com/MmDgB6a.png)
 
@@ -127,6 +119,8 @@ Trial Moderators do not have any special color, special symbol, or elevated stan
 Using what is available to them, Trial Moderators should aim to help Moderators determine appropriate actions on reports and relay their judgement via the **#private-trial-mod** channel.
 
 Recruitment for the role begins via a GitHub issue when the Moderator team is lacking members. This issue will be presented on-site and on Discord. Any user may apply.
+
+*Moderators are required to have an active account on both secrethitler.io and its Discord server.  When in game, it is heavily recommended Moderators enable the right sidebar to monitor general chat, and have Discord open.*
 
 ># 🔰Editors
 
