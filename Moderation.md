@@ -4,68 +4,42 @@
 >## General Guidelines
 Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io, as well as the rules on its Discord server. Thus, Moderators must be ambassadors for the game and should behave respectfully at all times towards users new and old, other Moderators, and even users receiving a ban.
 
-Enforcement of the rules entails noting violations, warning violators, and punishing any violators if necessary.
-But before any action is taken against a user, that user should have received a warning (with exception to some of the most serious violations) and have been noted in the mod log and, if necessary, in the appropriate Discord channels/servers. It is often wise to include screenshots with said notes. If any non-urgent action needs to be taken against a user and that user is currently in a game, Moderators shall be patient and wait until the game is finished.
-  
+Enforcement of the rules entails noting violations, warning violators, and punishing any violators if necessary. If any non-urgent action needs to be taken against a user and that user is currently in a game, Moderators shall be patient and wait until the game is finished.
 >## Moderator Panel
 ![](https://i.imgur.com/MmDgB6a.png)
 
-A page in the secrethitler.io lobby that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool.
+A page in the secrethitler.io lobby that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page and can be sorted by Mod/Date/Action/Player/IP/Comment. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
 
 Two groups of tools are listed. The first group, which both Moderators and Editors may use, are listed below:
-
 - **Comment without action** - Adds a Moderator's comment to the mod log without taking an action.
-
 - **Clear/delete general chat** - Clears the entire general chat. Does not work on any specific player.
-
- - **Ban user** - Permanently scrambles an account's password, rendering the account inaccessible.
-
- - **Set as verified** - Manually verify an account with a fake email.
-
- - **IP Timeout** - IP bans an account for 18 hours.
-
- - **Non-IP Timeout** - Bans an account for 18 hours. Does not ban IP.
-
- - **1 Hour IP Timeout** - IP bans an account for one hour.
-
- - **6 Hour Non-IP Timeout** - Bans an account for six hours. Does not ban IP.
-
- - **Delete player cardback** - For cardbacks that violate the ToU.
-
- - **Toggle player private-only** - Turns a player's account from public to private and logs them out.
-
- - **Delete game** - To use this, go into target game and copy the UID and paste in the player/game box previously mentioned.
-
- - **Reset game name** - To use this, go into target game and copy the UID and paste in the player/game box.
-
- - **Set general chat sticky** - Creates a 'sticky' message that sticks to the top of general chat.  Can be used on broadcasts as well.  To remove a sticky, set sticky with a space in the comment box.
-
- - **Delete/clear player bio** - Clears a player's profile bio.
-
- - **Log out user** - Logs a user out of the site.
-
- - **Create login bypass key** - Creates a one-time use code for players to bypass any account creation restrictions.
-
- - **Toggle: Disable account creation** - Turn on to disable account creation. Please only use it when needed and remember to turn it off afterwards. 
-
- - **Toggle: Disable ipbans including new account restrictions** - Turn on to disable IP bans and new account restrictions. Please make sure this is only switched on as long as necessary.
-
- - **Toggle: Disable game creation** - Turn on to disable the creation of games. Only use when necessary.
-
- - **Toggle: Limit new player actions** - Turn on to prevent new players (less than 2 games played) from making new games or being seated in public games.
-
- - **Restore User** - Remove any pre-existing timeout or ban.
-
- - **Restore IP** - Remove any pre-existing IP ban.
-
+- **Ban user** - Permanently scrambles an account's password, rendering the account inaccessible.
+- **Set as verified** - Manually verify an account with a fake email.
+- **IP Timeout** - IP bans an account for 18 hours.
+- **Non-IP Timeout** - Bans an account for 18 hours. Does not ban IP.
+- **1 Hour IP Timeout** - IP bans an account for one hour.
+- **6 Hour Non-IP Timeout** - Bans an account for six hours. Does not ban IP.
+- **Delete player cardback** - For cardbacks that violate the ToU.
+- **Toggle player private-only** - Turns a player's account from public to private and logs them out.
+- **Delete game** - To use this, go into target game and copy the UID and paste in the player/game box previously mentioned.
+- **Reset game name** - To use this, go into target game and copy the UID and paste in the player/game box.
+- **Set general chat sticky** - Creates a 'sticky' message that sticks to the top of general chat.  Can be used on broadcasts as well.  To remove a sticky, set sticky with a space in the comment box.
+- **Delete/clear player bio** - Clears a player's profile bio.
+- **Log out user** - Logs a user out of the site.
+- **Create login bypass key** - Creates a one-time use code for players to bypass any account creation restrictions.
+- **Toggle: Disable account creation** - Turn on to disable account creation. Please only use it when needed and remember to turn it off afterwards. 
+- **Toggle: Disable ipbans including new account restrictions** - Turn on to disable IP bans and new account restrictions. Please make sure this is only switched on as long as necessary.
+- **Toggle: Disable game creation** - Turn on to disable the creation of games. Only use when necessary.
+- **Toggle: Limit new player actions** - Turn on to prevent new players (less than 2 games played) from making new games or being seated in public games.
+- **Restore User** - Remove any pre-existing timeout or ban.
+- **Restore IP** - Remove any pre-existing IP ban.
 [Click here for the Editor-only tool group](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors)
-
-There is an input field between the "Player or game name" field and the Moderator tools so that Moderators can mention any relevant info. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
 
 In the upper left corner of the mod panel is a link to broadcast a message to general chat and all games as well as the Discord server. Please use this only when necessary.
 
-***Note: IPs are obfuscated and the obfuscation pattern rotated with every site reset.***
-
+***Additional notes***
+- ***IPs are obfuscated, and the obfuscation pattern rotated with every site reset.***
+- ***By default, the log only shows 500 entries. 500 more may be called up via a button at the bottom. Use sparingly as this may cause lag.***
 ># Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
 
