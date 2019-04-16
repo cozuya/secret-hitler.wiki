@@ -37,6 +37,18 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog
 
+> ### *Version 1.5.0 released 4-15-2019*
+
+**Creating a public elo game now defaults to only verified accounts being able to sit in the game (if the game creator is verified). Verified accounts are those who have successfully confirmed their non disposable email address, or are using sign in with Github or Discord. This will solve various moderation problems. If everyone hates this, I will consider reverting this change. Please read our email terms of use (cliffs: will never email you other than initial verification and password resets, your email will never leave the site). -coz**
+
+Verify your email (or connect to Discord/Github) to ensure you are able to join these games.
+
+**ELO Slider can now have a value typed into it, and correctly alerts you to the highest you can set it. -Vigasaurus**
+
+The take a seat button now has more detailed error messages, if you're unable to sit in a game.
+
+Multiple moderation improvements.
+
 > ### *Version 1.4.2 released 4-1-2019*
 
 The top 10 players of season 5 are:
