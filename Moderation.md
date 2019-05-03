@@ -4,11 +4,11 @@
 >## General Guidelines
 Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler) of secrethitler.io, as well as the rules on its Discord server. Thus, Moderators must be ambassadors for the game and should behave respectfully at all times towards users new and old, other Moderators, and even users receiving a ban.
 
-Enforcement of the rules entails noting violations, warning violators, and punishing any violators if necessary. If any non-urgent action needs to be taken against a user and that user is currently in a game, Moderators shall be patient and wait until the game is finished.
+Enforcement of the rules entails noting violations, warning violators, and punishing any violators if necessary. If any non-urgent action needs to be taken against a user that is currently in a game, Moderators shall be patient and wait until the game is finished.
 >## Moderator Panel
 ![](https://i.imgur.com/MmDgB6a.png)
 
-A page in the secrethitler.io lobby that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page and can be sorted by Mod/Date/Action/Player/IP/Comment. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
+A page, only accessible by staff, in the secrethitler.io lobby that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page and can be sorted by Mod/Date/Action/Player/IP/Comment. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
 
 Two groups of tools are listed. The first group, which both Moderators and Editors may use, are listed below:
 - **Comment without action** - Adds a Moderator's comment to the mod log without taking an action.
@@ -33,24 +33,23 @@ Two groups of tools are listed. The first group, which both Moderators and Edito
 - **Toggle: Limit new player actions** - Turn on to prevent new players (less than 2 games played) from making new games or being seated in public games.
 - **Restore User** - Remove any pre-existing timeout or ban.
 - **Restore IP** - Remove any pre-existing IP ban.
-[Click here for the Editor-only tool group](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors)
 
 In the upper left corner of the mod panel is a link to broadcast a message to general chat and all games as well as the Discord server. Please use this only when necessary.
 
+Click [here](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors) for the Editor-only tool group
+
 ***Additional notes***
-- ***IPs are obfuscated, and the obfuscation pattern rotated with every site reset.***
-- ***By default, the log only shows 500 entries. 500 more may be called up via a button at the bottom. Use sparingly as this may cause lag.***
-># Reports Panel
+- IPs are obfuscated, and the obfuscation pattern rotated with every site reset.
+- By default, the log only shows 500 entries. 500 more may be called up via the **"get 500 more mod actions"** button at the bottom of the log. Use sparingly as this may cause lag.
+>## Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
 
-Next to the Moderator panel symbol is a yellow chat bubble. If a player has made a report in a game, and no Moderators have clicked on the chat bubble, it will be glowing for all Moderators, even if they were not logged in at the time of the report.  After a Moderator has clicked on it, sending them to the reports page, it will no longer glow until a new report is made.
+A page, only accessible by staff, logging 500 most recent reports. Moderators will be able to view each report's time of creation, game UID, reported player, reporting player, comment, game type, and status of resolution. Moderators may also sort by these fields.
 
-While in the reports panel, Moderators will be able to view each report's date and time of creation, game UID, reported player, reporting player and their comment, game type, and status of resolution.
+If a report has been made and no Moderators have since accessed the log panel, the log icon will be glowing for all Moderators, even if those that weren't logged in at the time of the report. The log icon will stop glowing once any Moderator has accessed the log.
 
 Upon resolving a report, Moderators must use its toggle to show to other Moderators that the report has been handled appropriately.
-
-># Additional On-Site Moderator Tools
-
+>## Additional On-Site Moderator Tools
 - From lobby view, Moderators may view a table's creating player.
 - In the lobby userlist, players marked with a "P-" are private players and will not be seen by the normal playerbase.
 - In a player's profile, Moderators may view that player's obfuscated IP.
@@ -59,7 +58,7 @@ Upon resolving a report, Moderators must use its toggle to show to other Moderat
 - In a game, observing Moderators will bypass the "No Observer Chat" filter when speaking.
 - In a private game, observing Moderators will be able to view chat and even speak.
 
-># AFK Policy
+>## AFK Policy
 
 A policy has been put in place to combat players who become away-from-keyboard(AFK) too often. First, to identify an AFK player, that player must be AFK for a **minimum of three minutes**. If that player has not returned in that time, that player should then be reported to Moderators. Players are then expected to remake, unless the game is ranked and razor-close to ending. If the latter is the case, players should immediately request a Moderator via lobby chat or, more preferably, Discord **#mod-support**. The arriving Moderator must then decide if wins/losses shall be given and which team is the winner.
 
@@ -80,7 +79,7 @@ In certain cases, a player is allowed to leave an active game without punishment
 Sometimes, a player leaves the game in the interest of avoiding a loss. These are to be punished in addition to AFK count. First, count the ragequit among the player's "AFK chain". Determine whatever consequence is required, if any. Before applying it, factor in that the ragequiter intentionally ruined a game for other players by leaving. The resulting punishment should be a ban or an 18 hour timeout at the very least.
 
 
-># Trial Moderators
+>## Trial Moderators
 
 Trial Moderators are users that are being tested for the Moderator role. Trial Moderators are tested on their activity and judgement of reports. This test may last many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
 
@@ -94,7 +93,7 @@ Recruitment for the role begins via a GitHub issue when the Moderator team is la
 
 *Moderators are required to have an active account on both secrethitler.io and its Discord server.  When in game, it is heavily recommended Moderators enable the right sidebar to monitor general chat, and have Discord open.*
 
-># 🔰Editors
+>## 🔰Editors
 
 Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities, Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc.
 
@@ -132,7 +131,7 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Reset server (double click)**
 
-># Being an Active Moderator
+>## Being an Active Moderator
 
 In order the keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity they may be subject to having their role revoked.
 
