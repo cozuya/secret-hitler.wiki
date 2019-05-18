@@ -8,18 +8,18 @@ Enforcement of the rules entails noting violations, warning violators, and punis
 >## Moderator Panel
 ![](https://i.imgur.com/MmDgB6a.png)
 
-A page, only accessible by staff, in the secrethitler.io lobby that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page and can be sorted by Mod/Date/Action/Player/IP/Comment. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
+A page, only accessible by staff via the secrethitler.io lobby, that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page and can be sorted by Mod/Date/Action/Player/IP/Comment. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
 
 Two groups of tools are listed. The first group, which both Moderators and Editors may use, are listed below:
 - **Comment without action** - Adds a Moderator's comment to the mod log without taking an action.
 - **Clear/delete general chat** - Clears the entire general chat. Does not work on any specific player.
-- **Ban user** - Permanently scrambles an account's password, rendering the account inaccessible.
-- **Set as verified** - Manually verify an account with a fake email.
+- **Ban user** - Renders a targeted account inaccessible.
+- **Set as verified** - Manually verify an account.
 - **IP Timeout** - IP bans an account for 18 hours.
 - **Non-IP Timeout** - Bans an account for 18 hours. Does not ban IP.
 - **1 Hour IP Timeout** - IP bans an account for one hour.
 - **6 Hour Non-IP Timeout** - Bans an account for six hours. Does not ban IP.
-- **Delete player cardback** - For cardbacks that violate the ToU.
+- **Delete player cardback** - Removes a player's cardback.
 - **Toggle player private-only** - Turns a player's account from public to private and logs them out.
 - **Delete game** - To use this, go into target game and copy the UID and paste in the player/game box previously mentioned.
 - **Reset game name** - To use this, go into target game and copy the UID and paste in the player/game box.
@@ -44,19 +44,25 @@ Click [here](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors) fo
 >## Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
 
-A page, only accessible by staff, logging 500 most recent reports. Moderators will be able to view each report's time of creation, game UID, reported player, reporting player, comment, game type, and status of resolution. Moderators may also sort by these fields.
+A page, only accessible by staff via the secrethitler.io lobby, logging the 500 most recent reports. Moderators will be able to view each report's time of creation, game UID, reported player, reporting player, comment, game type, and status of resolution. Moderators may also sort by these fields.
 
-If a report has been made and no Moderators have since accessed the log panel, the log icon will be glowing for all Moderators, even if those that weren't logged in at the time of the report. The log icon will stop glowing once any Moderator has accessed the log.
+If a report has been made and no Moderators have since accessed the log panel, the panel's icon will be glowing for all Moderators, even those that weren't logged in at the time of the report. The icon will stop glowing once any Moderator has accessed the log.
 
 Upon resolving a report, Moderators must use its toggle to show to other Moderators that the report has been handled appropriately.
->## Additional On-Site Moderator Tools
+>## Game Specific Tools
 - From lobby view, Moderators may view a table's creating player.
-- In the lobby userlist, players marked with a "P-" are private players and will not be seen by the normal playerbase.
-- In a player's profile, Moderators may view that player's obfuscated IP.
-- In a game, observing Moderators will have a button, labeled "Mod Chat", that allows them to view roles and cards in the chat box. The "Mod Chat" may not appear until the end of the round in which it is activated. *This tool may only be used if there are no Moderator accounts in the game.*
-- In a game, observing Moderators will have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. This is used to end games in which the conclusion is clear but unreachable due to an AFK.
-- In a game, observing Moderators will bypass the "No Observer Chat" filter when speaking.
-- In a private game, observing Moderators will be able to view chat and even speak.
+- In a game, observing Moderators will...
+  - have a button, labeled "Mod Chat", that allows them to view roles and cards via the chat box. *Note: This tool may only be used if there are no Moderators in the game.*
+  - have a button, labeled "Mod end game", that allows them to end the game and choose the winning team.
+  - have a button, labeled "Peek Votes", that allows them to view each player's selected vote. *Note: This also shows player's roles.*
+  - have a button, labeled, "Freeze/Unfreeze", that allows them to halt the progress of the game. *Note: Does not affect chat.*
+  - bypass the "No Observer Chat" filter when speaking.
+  - have access to text commands that manipulate the game. These commands are as follows:
+    - /forcepick {seat #}
+    - /forcevote {seat #} {ja/nein}
+    - /forceskip {seat #}
+    - /forceping {seat #}
+  - in a private game, be able to view chat and player names and even speak.
 
 >## AFK Policy
 
