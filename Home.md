@@ -37,6 +37,12 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog
 
+> ### *Version 1.5.2 released 5-23-2019*
+
+Various Backend Fixes -Vigasaurus
+
+Removes Is Typing Display (Should fix some lag)
+
 > ### *Version 1.5.1 released 5-12-2019*
 
 Some backend changes for security thanks to Vigasaurus
