@@ -152,7 +152,7 @@ This is a deck that cannot occur naturally. Somebody has overclaimed (claimed to
 This is a very good deck for liberals. There will be little to no blame placed on any RRR presidents: they still won't look liberal, but they won't look fas either.
 
 ### 5 blue deck
-This is a fair deck for liberals. You probably half-suspect that somebody _underclaimed_ (drew "RBB" but only claimed "RBB"), but things are still looking fine. You probably play people who played blues quite preferentially over anybody who's claimed RRR though.
+This is a fair deck for liberals. You probably half-suspect that somebody _underclaimed_ (drew "BBB" but only claimed "RBB"), but things are still looking fine. You probably play people who played blues quite preferentially over anybody who's claimed RRR though.
 
 ### 4 blue deck
 This is where things get serious. Since naturally occurring **4 blue** decks are so rare, you assume that any RRR president could have dropped a blue, or that a fascist has underclaimed. You do not nominate or play any president who claimed RRR. _If the game is "rebalanced", this is a deck that cannot occur naturally._
