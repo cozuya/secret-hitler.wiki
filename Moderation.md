@@ -163,8 +163,8 @@ This is to ensure all Moderators are actively helping the site and community, an
 - 🌀benjamin172
 - 🌀EpicPigeon
 - 🌀💙jules
+- 🌀Moira
 - 🌀mufasa
-- 🌀Naizea
 - 🌀rsarvar1a
 - 🌀SilentPlayer
 - 🌀💙Vigasaurus
