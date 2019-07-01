@@ -22,20 +22,40 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 >**Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
 
-**The top 10 players of season 5 are:**
--    nvassOG: 1979
--    minie: 1977
--    Claire0536: 1937
--    Canaris: 1915
--    benjamin172: 1910
--    mufasa: 1905
--    Arrtxi: 1901
--    RyanLockwood: 1892
--    Anzuboi: 1862
--    spite: 1858
+**The top 10 players of season 6 are:**
+- Roxz80: 2001
+- Einstein: 1997
+- Freakin: 1963
+- obama: 1952
+- Metalace: 1950
+- imbapingu: 1920
+- StatReset: 1911
+- Litlefinger: 1910
+- Prohell: 1903
+- acro: 1897
 ***
 
 ## Changelog
+
+> ### *Version 1.6.0 released 7-1-2019*
+
+**The top 10 players of season 6 are:**
+- Roxz80: 2001
+- Einstein: 1997
+- Freakin: 1963
+- obama: 1952
+- Metalace: 1950
+- imbapingu: 1920
+- StatReset: 1911
+- Litlefinger: 1910
+- Prohell: 1903
+- acro: 1897
+
+*Timed Games are Fixed! -Vigasaurus*
+
+Various Bugfixes -Vigasaurus
+
+Multiple moderation improvements
 
 > ### *Version 1.5.2 released 5-23-2019*
 
