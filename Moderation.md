@@ -135,6 +135,8 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Promote to Staff Role - Editor**
 
+ - **Refresh AEM List** - Refreshes AEM userlist without needing to reset server.
+
  - **Reset server (double click)**
 
 >## Being an Active Moderator
