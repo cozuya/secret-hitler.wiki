@@ -34,7 +34,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - acro: 1897
 - wenshan: 1894
 
-**Thanks to coz, jules, moira, cayseron, Bilal, queenie, Shells, raven, madi, and mara for nitro boosting our discord server!**
+**Thanks to coz, jules, moira, Cayseron, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
 ***
 
 ## Changelog
