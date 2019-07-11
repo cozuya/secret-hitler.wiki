@@ -30,12 +30,22 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - Metalace: 1950
 - imbapingu: 1920
 - StatReset: 1911
-- Litlefinger: 1910
 - Prohell: 1903
 - acro: 1897
+- wenshan: 1894
+
+**Thanks to coz, jules, moira, cayseron, Bilal, queenie, Shells, raven, madi, and mara for nitro boosting our discord server!**
 ***
 
 ## Changelog
+
+> ### *Version 1.6.1 released 7-10-2019*
+
+**8 New Emotes!**
+
+**New Unlisted Game Setting**
+
+Game will be hidden from Games List, and will be only accessible via link
 
 > ### *Version 1.6.0 released 7-1-2019*
 
@@ -47,9 +57,9 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - Metalace: 1950
 - imbapingu: 1920
 - StatReset: 1911
-- Litlefinger: 1910
 - Prohell: 1903
 - acro: 1897
+- wenshan: 1894
 
 *Timed Games are Fixed! -Vigasaurus*
 
