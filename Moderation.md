@@ -111,9 +111,13 @@ The additional tools that Editors have access to on site are listed below:
 
  - **Set R (rainbow) wins/losses** - Same with setting a user's wins/losses except this will set their rainbow game's wins/losses.
 
+ - **Rainbow User** - Instantly grants a selected user the appropriate amount of games to achieve rainbow status.
+
  - **Get user IP** - Request the real IP being used by an account. This should only be used in extreme circumstances.
 
- - **Ban & IP ban player for: 18 hours/one week** - Bans an account permanently. Bans its IP for the selected amount of time.
+ - **Ban & IP ban player for 18 hours/one week** - Bans an account permanently. Bans its IP for the selected amount of time.
+
+ - **Ban IP fragment (xxx.xxx or xxx.xxx.xxx) for 18 hours/one week** - Ban a selected IP fragment for the selected amount of time. Must use real, unobfuscated IP.
 
  - **Delete user** - Deletes a specific account from the database. Does not delete profile.
 
