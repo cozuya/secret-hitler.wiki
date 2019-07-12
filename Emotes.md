@@ -2,7 +2,7 @@
 
 ***
 
-### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 1.6.0***
+### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 1.6.1***
 ### **Want to see an emote that we don't currently have? Request it [here!](https://github.com/cozuya/secret-hitler/issues/207)**
 
 ****
