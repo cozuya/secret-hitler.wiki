@@ -80,7 +80,7 @@ Finally comes the consequences. If a player has one AFK in their chain, they are
 
 4th AFK = Ban
 
-In certain cases, a player is allowed to leave an active game without punishment. **Before the first election is voted on,** a player is allowed to leave if they don't have time to play, or there is a seated player they have blacklisted. After the first election is voted on, those excuses may not be used. A player is also allowed to leave during a game in case of an emergency. For any of these situations, the player must contact a Moderator to explain their reason for leaving.
+In certain cases, a player is allowed to leave an active game without punishment. **Before the first election is voted on,** a player is allowed to leave if they don't have time to play, they don't want to play 6p (etc.), or there is a seated player they have blacklisted. After the first election is voted on, those excuses may not be used. A player is also allowed to leave during a game in case of an emergency. For any of these situations, the player must contact a Moderator to explain their reason for leaving.
 
 Sometimes, a player leaves the game in the interest of avoiding a loss. These are to be punished in addition to AFK count. First, count the ragequit among the player's "AFK chain". Determine whatever consequence is required, if any. Before applying it, factor in that the ragequiter intentionally ruined a game for other players by leaving. The resulting punishment should be a ban or an 18 hour timeout at the very least.
 
