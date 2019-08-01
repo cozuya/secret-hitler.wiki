@@ -39,6 +39,16 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog
 
+> ### *Version 1.6.2 released 8-1-2019*
+
+**Majorly reduces chat lag!**
+
+**Fixes Terms of Use formatting**
+
+**Fixes Claim Window not Disappearing at end of game**
+
+**Fixes Various Moderation Features**
+
 > ### *Version 1.6.1 released 7-10-2019*
 
 **8 New Emotes!**
