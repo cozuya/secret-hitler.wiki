@@ -24,9 +24,9 @@ Two groups of tools are listed. The first group, which both Moderators and Edito
 - **1 Hour IP Timeout** - IP bans an account for one hour.
 - **6 Hour Non-IP Timeout** - Bans an account for six hours. Does not ban IP.
 - **Delete player cardback** - Removes a player's cardback.
-- **Toggle player private-only** - Turns a player's account from public to private and logs them out.
-- **Delete game** - To use this, go into target game and copy the UID and paste in the player/game box previously mentioned.
-- **Reset game name** - To use this, go into target game and copy the UID and paste in the player/game box.
+- **Toggle player private-only** - Turns a player's account from public to private and logs them out. Can also be used to untoggle a private-only player. *Note: The toggle stays active for 99 years until untoggled by a Moderator.*
+- **Delete game** - To use this, select the game from the mod panel, or go into target game and copy the UID and paste in the "Player or game name" input box previously mentioned.
+- **Reset game name** - To use this, select the game from the mod panel, or go into target game and copy the UID and paste in the "Player or game name" input box previously mentioned. *Note: Unlisted games do not need to follow the rules on game names.*
 - **Set general chat sticky** - Creates a 'sticky' message that sticks to the top of general chat.  Can be used on broadcasts as well.  To remove a sticky, set sticky with a space in the comment box.
 - **Delete/clear player bio** - Clears a player's profile bio.
 - **Log out user** - Logs a user out of the site.
@@ -36,15 +36,18 @@ Two groups of tools are listed. The first group, which both Moderators and Edito
 - **Toggle: Disable game creation** - Turn on to disable the creation of games. Only use when necessary.
 - **Toggle: Limit new player actions** - Turn on to prevent new players (less than 2 games played) from making new games or being seated in public games.
 - **Restore User** - Remove any pre-existing timeout or ban.
-- **Restore IP** - Remove any pre-existing IP ban.
+- **Restore IP** - Remove any pre-existing IP timeout or ban.
 
 Click [here](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors) for the Editor-only tool group.
 
-In the upper left corner of the mod panel is a link to broadcast a message to general chat and all games as well as the Discord server. An option to *sticky* the broadcast is also given. Please use the broadcast only when necessary.
+In the upper left corner of the mod panel is the broadcast tool used to message to general chat and all games, as well as the Discord server. An option to *sticky* the broadcast is also given. Please use the broadcast only when necessary.
 
 ***Additional notes***
 - IPs are obfuscated, and the obfuscation pattern randomized with every site reset.
+- The "Player or game name" input box is case sensitive.
 - By default, the log only shows 500 entries. 500 more may be called up via the **"get 500 more mod actions"** button at the bottom of the log. Use sparingly as this may cause lag.
+- The top of the panel includes, not only the broadcast tool, but a few other tools for your convenience when navigating the panel.
+- Ideally, most offences should be logged with detailed, but short descriptions so that any other Moderator may learn the quickly.
 
 >## Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
@@ -56,18 +59,19 @@ If a report has been made and no Moderators have since accessed the log panel, t
 Upon resolving a report, Moderators must use its toggle to show to other Moderators that the report has been handled appropriately.
 
 >## Game Specific Tools
-- From lobby view, Moderators may view a table's creating player.
+- From lobby view, Moderators may view each table's creator's username.
 - In a game, observing Moderators will...
   - have a button, labeled "Mod Chat", that allows them to view roles and cards via the chat box. *Note: This tool may only be used if there are no Moderators in the game.*
-  - have a button, labeled "Mod end game", that allows them to end the game and choose the winning team.
+  - have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. *Note: Game deletes in 5 seconds, so make sure to have taken whatever screenshots you need beforehand.*
   - have a button, labeled "Peek Votes", that allows them to view each player's selected vote. *Note: This also shows player's roles.*
-  - have a button, labeled, "Freeze/Unfreeze", that allows them to halt the progress of the game. *Note: Additionally, freezes the remake button, but does not affect chat.*
+  - have a button, labeled, "Freeze/Unfreeze", that allows them to halt the progress of the game. Additionally, freezes the remake button, but does not affect chat. Please remember to unfreeze to allow the game to continue/remake.
   - bypass the "No Observer Chat" filter when speaking.
   - have access to text commands that manipulate the game. These commands are as follows:
     - /forcepick {seat #}
     - /forcevote {seat #} {ja/nein}
     - /forceskip {seat #}
     - /forceping {seat #}
+    - *Note: When forcevoting, please vote last so as not to influence the other players with your vote.*
   - in a private game, be able to view chat and player names and even speak.
 
 >## AFK Policy
