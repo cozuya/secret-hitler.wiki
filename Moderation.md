@@ -7,7 +7,7 @@ Moderators are users that are given special tools to enforce the [Terms of Use](
 
 Enforcement of the rules entails noting violations, warning violators, and punishing any violators if necessary. Typically, violations are to be addressed with a Warning > Timeout > Ban protocol, but there are exceptions as stated in the ToU. If any non-urgent action needs to be taken against a user that is currently in a game, Moderators shall be patient and wait until the game is finished.
 
-When in game, it is heavily recommended Moderators enable the right sidebar to monitor general chat, and have Discord open.
+It is heavily recommended Moderators enable the right sidebar to monitor general chat and have Discord open, when in game, and become familiar with screenshotting tools, such as ShareX, in order to record violations.
 
 >## Moderator Panel
 ![](https://i.imgur.com/MmDgB6a.png)
@@ -59,13 +59,14 @@ If a report has been made and no Moderators have since accessed the log panel, t
 Upon resolving a report, Moderators must use its toggle to show to other Moderators that the report has been handled appropriately.
 
 >## Game Specific Tools
-- From lobby view, Moderators may view each table's creator's username.
+- From lobby view, Moderators may view each table's creator.
 - In a game, observing Moderators will...
   - have a button, labeled "Mod Chat", that allows them to view roles and cards via the chat box. *Note: This tool may only be used if there are no Moderators in the game.*
   - have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. *Note: Game deletes in 5 seconds, so make sure to have taken whatever screenshots you need beforehand.*
   - have a button, labeled "Peek Votes", that allows them to view each player's selected vote. *Note: This also shows player's roles.*
   - have a button, labeled, "Freeze/Unfreeze", that allows them to halt the progress of the game. Additionally, freezes the remake button, but does not affect chat. Please remember to unfreeze to allow the game to continue/remake.
   - bypass the "No Observer Chat" filter when speaking.
+  - be able to select text from the chat box for copying.
   - have access to text commands that manipulate the game. These commands are as follows:
     - /forcepick {seat #}
     - /forcevote {seat #} {ja/nein}
@@ -140,16 +141,16 @@ In order the keep the role of Moderator, one must stay active. This involves inv
 - 📛Stine 
 ### 🔰🌀 **TOTAL ACTIVE MODERATORS: (16)**  
 **We only allow (at most) 20 active Moderators.**
-#### 🔰Editors (4): 
+#### 🔰Editors (5): 
 - 🔰cbell
 - 🔰jdudle3
 - 🔰Max
+- 🔰moira
 - 🔰TheJustStopO
-#### 🌀Moderators (12): 
+#### 🌀Moderators (11): 
 - 🌀benjamin172
 - 🌀💙jules
 - 🌀liberalist
-- 🌀moira
 - 🌀mufasa
 - 🌀Naizea
 - 🌀queenie
