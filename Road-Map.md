@@ -146,6 +146,8 @@
 
 - passing unit tests
 
+### near future: 
+
 - new game mode: Flappy Hitler 
 
 
