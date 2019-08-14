@@ -78,10 +78,6 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 - As a contributor it is also recommended and encouraged to help participate in discussion of bugs, enhancements, and new community policies on the [discord development channel](https://discord.gg/secrethitlerio) as well as on the [GitHub issues page](https://github.com/cozuya/secret-hitler/issues).
 
-## **Group Development Testing Server**
-
-- In addition, the SH.IO Contributor team provides a live development server where potential pull requests of bug fixes and enhancements can be pushed to to test before updating the real site. We would love to have players come help us test these new features when applicable. The dev server site is identical to the local development environment you can set up on your own machine with the ability to test with others rather than on your own for increased collaborative discussions. Those who come to test can participate at https://secrethitlerdev.pw/ The choice is made available to either log in with one click as one of the dev helpers spread across the top or by making your own account. Contributors will announce in #development-contribution on Discord when we are seeking help to test here. Usually the dev server matches the most current version of the master on github as well as the current pull requests being tested for merge. If you have code you would like to see tested on the group dev server just reach out to the Contributors in the #development-contribution channel on discord. Specifically Vigasaurus or Spyro as they have direct access to quickly implement these changes there.
-
 ## **Contributor Role Recognition**
 ***Thank you to all 💙Contributors out there!!!***
 
