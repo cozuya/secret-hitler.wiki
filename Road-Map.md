@@ -146,6 +146,8 @@
 
 - passing unit tests
 
+- new game mode: Flappy Hitler 
+
 
 ### farther future:
 
