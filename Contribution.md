@@ -132,7 +132,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙nth
 - 🌀💙Vigasaurus
 
-#### 💙Contributors (34): 
+#### 💙Contributors (36): 
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
@@ -160,9 +160,11 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - 💙Royal2000H
 - 💙RPYoshi1
 - 💙sethe
-- 💙Spyro
 - 💙Skyrra
+- 💙Spyro
 - 💙straightleft
+- 💙Syr1nge
+- 🔰💙TheJustStopO
 - 💙veggiemanz
 - 🌀💙Vigasaurus
 - 💙voldemort
