@@ -124,11 +124,12 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 #### 📛Owner:
 - 📛coz 
 
-#### Collaborators (6):
+#### Collaborators (7):
 - 🔰cbell
 - 💙Hexicube
 - 🔰jdudle3
 - 🔰Max
+- 🔰moira
 - 💙nth
 - 🌀💙Vigasaurus
 
