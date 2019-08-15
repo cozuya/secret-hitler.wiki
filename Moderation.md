@@ -1,5 +1,16 @@
 ﻿![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 ***
+
+>## Table of Contents
+- [General Guidelines](https://github.com/cozuya/secret-hitler/wiki/Moderation#general-guidelines)
+- [Moderator Panel](https://github.com/cozuya/secret-hitler/wiki/Moderation#moderator-panel)
+- [Reports Panel](https://github.com/cozuya/secret-hitler/wiki/Moderation#reports-panel)
+- [Signup Panel](https://github.com/cozuya/secret-hitler/wiki/Moderation#signup-panel)
+- [Game Specific Tools](https://github.com/cozuya/secret-hitler/wiki/Moderation#game-specific-tools)
+- [AFK Policy](https://github.com/cozuya/secret-hitler/wiki/Moderation#afk-policy)
+- [Trial Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#trial-moderators)
+- [Editors](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors)
+- [Being an Active Moderator](https://github.com/cozuya/secret-hitler/wiki/Moderation#being-an-active-moderator)
 - [Current Moderation Team](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
 
 >## General Guidelines
@@ -7,7 +18,7 @@ Moderators are users that are given special tools to enforce the [Terms of Use](
 
 Enforcement of the rules entails noting violations, warning violators, and punishing any violators if necessary. Typically, violations are to be addressed with a Warning > Timeout > Ban protocol, but there are exceptions as stated in the ToU. If any non-urgent action needs to be taken against a user that is currently in a game, Moderators shall be patient and wait until the game is finished.
 
-It is heavily recommended Moderators enable the right sidebar to monitor general chat and have Discord open, when in game, and become familiar with screenshotting tools, such as ShareX, in order to record violations.
+It is heavily recommended Moderators enable the right sidebar to monitor the general chat and have Discord open, when in-game, and become familiar with screenshotting tools, such as ShareX, in order to record violations.
 
 >## Moderator Panel
 ![](https://i.imgur.com/MmDgB6a.png)
@@ -46,8 +57,8 @@ In the upper left corner of the mod panel is the broadcast tool used to message 
 - IPs are obfuscated, and the obfuscation pattern randomized with every site reset.
 - The "Player or game name" input box is case sensitive.
 - By default, the log only shows 500 entries. 500 more may be called up via the **"get 500 more mod actions"** button at the bottom of the log. Use sparingly as this may cause lag.
-- The top of the panel includes, not only the broadcast tool, but a few other tools for your convenience when navigating the panel.
-- Ideally, most offences should be logged with detailed, but short descriptions so that any other Moderator may learn the quickly.
+- The top of the panel includes not only the broadcast tool but a few other tools for your convenience when navigating the panel.
+- Ideally, most offenses should be logged with detailed, but short descriptions so that any other Moderator may learn them quickly.
 
 >## Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
@@ -58,8 +69,13 @@ If a report has been made and no Moderators have since accessed the log panel, t
 
 Upon resolving a report, Moderators must use its toggle to show to other Moderators that the report has been handled appropriately.
 
+>## Signup Panel
+
+A page, accessible through secrethitler.io lobby, showing the recent signups. Moderators will be able to view the date, username, obfuscated IP, account type and E-mail verification status of the new accounts. The default view is set to Successful Signups for public accounts, but a moderator can toggle the list to access different, helpful views, such as Private Signups.
+
+
 >## Game Specific Tools
-- From lobby view, Moderators may view each table's creator.
+- From the lobby view, Moderators may view each table's creator.
 - In a game, observing Moderators will...
   - have a button, labeled "Mod Chat", that allows them to view roles and cards via the chat box. *Note: This tool may only be used if there are no Moderators in the game.*
   - have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. *Note: Game deletes in 5 seconds, so make sure to have taken whatever screenshots you need beforehand.*
@@ -76,11 +92,11 @@ Upon resolving a report, Moderators must use its toggle to show to other Moderat
   - in a private game, be able to view chat and player names and even speak.
 
 >## AFK Policy
-A policy has been put in place to combat players who become away-from-keyboard(AFK) too often. First, to identify an AFK player, that player must be AFK for a **minimum of three minutes**. If that player has not returned in that time, that player should then be reported to Moderators. Players are then expected to remake, unless the game is ranked and razor-close to ending. If the latter is the case, players should immediately request a Moderator via lobby chat or, more preferably, Discord **#mod-support**. The arriving Moderator must then decide if wins/losses shall be given and which team is the winner. If instead the players remain seated for more than 3 minutes and the AFK player returns in time to continue playing, the AFK is no longer valid.
+A policy has been put in place to combat players who become away-from-keyboard(AFK) too often. First, to identify an AFK player, that player must be AFK for a **minimum of three minutes**. If that player has not returned in that time, that player should then be reported to Moderators. Players are then expected to remake unless the game is ranked and razor-close to ending. If the latter is the case, players should immediately request a Moderator via lobby chat or, more preferably, Discord **#mod-support**. The arriving Moderator must then decide if wins/losses shall be given and which team is the winner. If instead the players remain seated for more than 3 minutes and the AFK player returns in time to continue playing, the AFK is no longer valid.
 
 Next, Moderators must resolve the reports and determine the number of recent AFKs the reported player has. AFKs are to be counted in a chain with 24 hours, at most, in between AFKs. For example, if a second AFK occurs twenty hours after the first and the third AFK occurs ten hours after the second, that is considered a **"3 AFK chain"** because there is less than 24 hours in between AFKs. The determined number of AFKs in the chain period are to be labeled on the most recent AFK report in Discord **#player-reports** by means of "reaction".
 
-Finally comes the consequences. If a player has one AFK in their chain, they are to receive no punishment for said AFK. However, if a player has two AFKs in their chain, that player is to receive a **6 hour timeout.** For a "3 AFK chain" players are to be handed an **18 hour timeout**. For a "4 AFK chain" players are to receive a **BAN**. Any players found evading this rule, yet still AFKing many times throughout the course of a few days, are to be discussed by Moderators to determine appropriate punishment.
+Finally comes the consequences. If a player has one AFK in their chain, they are to receive no punishment for said AFK. However, if a player has two AFKs in their chain, that player is to receive a **6 hour timeout.** For a "3 AFK chain" players are to be handed an **18 hour timeout**. For a "4 AFK chain" players are to receive a **BAN**. Any players found evading this rule, yet still AFKing many times throughout the course of a few days, are to be discussed by Moderators to determine an appropriate punishment.
 
 1st AFK = No Punishment
 
@@ -95,7 +111,7 @@ In certain cases, a player is allowed to leave an active game without punishment
 Sometimes, a player intentionally leaves the game without a good reason to do so. These are to be punished in addition to AFK count. First, count the leave/ragequit among the player's "AFK chain". Determine whatever consequence is required, if any. Before applying it, factor in that the ragequitter intentionally ruined a game for other players by leaving. The resulting punishment should be a ban or an 18 hour timeout at the very least.
 
 >## Trial Moderators
-Trial Moderators are users that are being tested for the Moderator role. Trial Moderators are tested on their activity and judgement of reports. This test may last many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
+Trial Moderators are users that are being tested for the Moderator role. Trial Moderators are tested on their activity and judgement of reports. This test may last for many weeks. If a Trial Moderator fails the test, they are stripped of the Trial Moderator role. If they are, instead, successful in the test, they are promoted to Moderator.
 
 Trial Moderators do not have any special color, special symbol, or elevated standing in userlists and have very limited access to the tools Moderators have as they are not expected to resolve issues on their own. 
 - On-site, Trial Moderators have access to the Reports Panel in the same manner Moderators do. Trial Moderators may also see a table's creating user, view a user's obfuscated IP in that user's profile, and view the Mod Log (but not use any of the Moderator tools).
@@ -129,11 +145,11 @@ The additional tools that Editors have access to on site are listed below:
 - **Promote to Staff Role - Trial Mod**
 - **Promote to Staff Role - Mod**
 - **Promote to Staff Role - Editor**
-- **Refresh AEM List** - Refreshes AEM userlist without needing to reset server.
+- **Refresh AEM List** - Refreshes AEM userlist without needing to reset the server.
 - **Reset server (double click)**
 
 >## Being an Active Moderator
-In order the keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity, they may be subject to having their role revoked. This is to ensure all Moderators are actively helping the site and community, and to make room for those who wish to have the role of Moderator.
+In order to keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity, they may be subject to having their role revoked. This is to ensure all Moderators are actively helping the site and community, and to make room for those who wish to have the role of Moderator.
 ***
 #### 📛Administrators:
 *Administrators are not mods.*
@@ -146,7 +162,7 @@ In order the keep the role of Moderator, one must stay active. This involves inv
 - 🔰jdudle3
 - 🔰Max
 - 🔰moira
-- 🔰TheJustStopO
+- 🔰💙TheJustStopO
 #### 🌀Moderators (12): 
 - 🌀benjamin172
 - 🌀💙jules
