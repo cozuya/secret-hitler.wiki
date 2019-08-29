@@ -39,6 +39,18 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog
 
+> ### *Version 1.6.3 released 8-28-2019*
+
+Temporarily disables "disable game chat" game setting due to various gamebreaking bugs
+
+Fixes casual game setting for timed games
+
+Adds Trivia Mode Preset
+
+Adds User Setting to choose number of Chats shown when truncated
+
+Multiple Moderation Improvements
+
 > ### *Version 1.6.2 released 8-1-2019*
 
 **Majorly reduces chat lag!**
