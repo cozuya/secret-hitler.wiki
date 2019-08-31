@@ -25,31 +25,40 @@ It is heavily recommended Moderators enable the right sidebar to monitor the gen
 
 A page, only accessible by staff via the secrethitler.io lobby, that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page and can be sorted by Mod/Date/Action/Player/IP/Comment. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
 
-Two groups of tools are listed. The first group, which both Moderators and Editors may use, is listed below:
+Various tools are listed and categorized:
 - **Comment without action** - Adds a Moderator's comment to the mod log without taking an action.
-- **Clear/delete general chat** - Clears the entire general chat. Does not work on any specific player.
+
+--Revoke Access--
 - **Ban user** - Renders a targeted account inaccessible.
-- **Set as verified** - Manually verify an account.
-- **IP Timeout** - IP bans an account for 18 hours.
-- **Non-IP Timeout** - Bans an account for 18 hours. Does not ban IP.
-- **1 Hour IP Timeout** - IP bans an account for one hour.
+- **1 Hour IP Timeout** - Bans an IP for one hour.
 - **6 Hour Non-IP Timeout** - Bans an account for six hours. Does not ban IP.
-- **Delete player cardback** - Removes a player's cardback.
-- **Toggle player private-only** - Turns a player's account from public to private and logs them out. Can also be used to untoggle a private-only player. *Note: The toggle stays active for 99 years until untoggled by a Moderator.*
-- **Delete game** - To use this, select the game from the mod panel, or go into target game and copy the UID and paste in the "Player or game name" input box previously mentioned.
-- **Reset game name** - To use this, select the game from the mod panel, or go into target game and copy the UID and paste in the "Player or game name" input box previously mentioned. *Note: Unlisted games do not need to follow the rules on game names.*
-- **Set general chat sticky** - Creates a 'sticky' message that sticks to the top of general chat.  Can be used on broadcasts as well.  To remove a sticky, set sticky with a space in the comment box.
-- **Delete/clear player bio** - Clears a player's profile bio.
+- **IP Timeout** - Bans an IP for 18 hours.
+- **Non-IP Timeout** - Bans an account for 18 hours.
+
+--User Actions--
+- **Set as verified** - Manually verify an account.
+- **Reset player cardback** - Resets a player's cardback to default.
+- **Reset player bio** - Clears a player's profile bio.
+- **Toggle player private-only (Permanent/18 hours)** - Turns a player's account from public to private and logs them out. Can also be used to untoggle a private-only player.
 - **Log out user** - Logs a user out of the site.
-- **Create login bypass key** - Creates a one-time use code for players to bypass any account creation restrictions.
-- **Toggle: Disable account creation** - Turn on to disable account creation. Please only use it when needed and remember to turn it off afterwards. 
-- **Toggle: Disable ipbans including new account restrictions** - Turn on to disable IP bans and new account restrictions. Please make sure this is only switched on as long as necessary.
-- **Toggle: Disable game creation** - Turn on to disable the creation of games. Only use when necessary.
-- **Toggle: Limit new player actions** - Turn on to prevent new players (less than 2 games played) from making new games or being seated in public games.
+
+--Games--
+- **Delete game** - To use this, select the game from the mod panel, or go into target game and copy the UID and paste in the "Player or game name" input box previously mentioned.
+- **Reset game name** - To use this, select the game from the mod panel, or go into target game and copy the UID and paste in the "Player or game name" input box previously mentioned. Does not require use of the "Comment" input box; the game name and creator name will both be listed automatically in the log of this action. *Note: Unlisted games do not need to follow the rules on game names.*
+
+--General Chat--
+- **Set general chat sticky** - Creates a 'sticky' message that sticks to the top of general chat.  Can be applied through broadcasts as well.  To remove a sticky, set sticky with just a space in the comment box.
+- **Clear general chat** - Clears the entire general chat. Does not work on any specific player.
+
+--Grant Access--
 - **Restore User** - Remove any pre-existing timeout or ban.
 - **Restore IP** - Remove any pre-existing IP timeout or ban.
+- **Create login bypass key** - Creates a one-time use code for players to bypass any account creation restrictions. 
 
-Click [here](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors) for the Editor-only tool group.
+- **Toggle: Disable account creation** - Turn on to disable account creation. Only use when necessary.
+- **Toggle: Disable game creation** - Turn on to disable the creation of games. Typically only used minutes before a site reset.
+
+Click [here](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors) for the Editor-only tools.
 
 In the upper left corner of the mod panel is the broadcast tool used to message to general chat and all games, as well as the Discord server. An option to *sticky* the broadcast is also given. Please use the broadcast only when necessary.
 
@@ -58,7 +67,8 @@ In the upper left corner of the mod panel is the broadcast tool used to message 
 - The "Player or game name" input box is case sensitive.
 - By default, the log only shows 500 entries. 500 more may be called up via the **"get 500 more mod actions"** button at the bottom of the log. Use sparingly as this may cause lag.
 - The top of the panel includes not only the broadcast tool but a few other tools for your convenience when navigating the panel.
-- Ideally, most offenses should be logged with detailed, but short descriptions so that any other Moderator may learn them quickly.
+- The toggle actions and **Create login bypass key** action do not make use of the "Player or game name" and "Comment" input boxes.
+- Ideally, most offenses should be logged with detailed, but short descriptions so that any other Moderator may learn of them quickly.
 
 >## Reports Panel
 ![modreport](https://user-images.githubusercontent.com/29495634/30305519-545143be-9741-11e7-9e89-3d994d124e08.png)
@@ -131,13 +141,19 @@ The very nature, in which an Editor is recruited, is mysterious. The current, mo
 The additional tools that Editors have access to on site are listed below:
 - **Set wins/losses** - Instead of a comment, put a number to set a player's wins/losses. Use a "+" or "-" before the number to add to or subtract from the player's wins/losses.
 - **Set R (rainbow) wins/losses** - Same with setting a user's wins/losses except this will set their rainbow game's wins/losses.
+
+--User Actions--
 - **Rainbow User** - Instantly grants a selected user the appropriate amount of games to achieve rainbow status.
 - **Get user IP** - Request the real IP being used by an account. This should only be used in extreme circumstances.
+- **Delete user** - Deletes a specific account from the database. Does not delete profile.
+- **Rename user** - Renames a specific account. Renames the profile as well. Put the desired name in the "Comment" input box.
+- **Delete/reset player profile** - As player profiles are stored separate from username and password, this deletes the specific user's profile.  Should be used to completely reset a player and/or clear all of a player's mark on the game.
+
+--Punishments--
 - **Ban & IP ban player for 18 hours/one week** - Bans an account permanently. Bans its IP for the selected amount of time.
 - **Ban IP fragment (xxx.xxx or xxx.xxx.xxx) for 18 hours/one week** - Ban a selected IP fragment for the selected amount of time. Must use real, unobfuscated IP.
-- **Delete user** - Deletes a specific account from the database. Does not delete profile.
-- **Rename user** - Renames a specific account. Does not change any settings.
-- **Delete/reset player profile** - As player profiles are stored separate from username and password, this deletes the specific user's profile.  Should be used to completely reset a player and/or clear all of a player's mark on the game.
+
+--Roles--
 - **Remove Contributor Role**
 - **Promote to Contributor Role**
 - **Remove Staff Role**
@@ -146,6 +162,7 @@ The additional tools that Editors have access to on site are listed below:
 - **Promote to Staff Role - Mod**
 - **Promote to Staff Role - Editor**
 - **Refresh AEM List** - Refreshes AEM userlist without needing to reset the server.
+
 - **Reset server (double click)**
 
 >## Being an Active Moderator
