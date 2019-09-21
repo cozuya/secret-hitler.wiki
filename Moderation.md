@@ -94,7 +94,7 @@ A page, accessible through secrethitler.io lobby, showing the recent signups. Mo
   - bypass the "No Observer Chat" filter when speaking.
   - be able to select text from the chat box for copying.
   - have access to text commands that manipulate the game. These commands are as follows:
-    - /forcepick {seat #}
+    - /forcepick {president seat #} {chancellor seat #}
     - /forcevote {seat #} {ja/nein}
     - /forceskip {seat #}
     - /forceping {seat #}
