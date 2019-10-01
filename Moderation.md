@@ -28,6 +28,11 @@ A page, only accessible by staff via the secrethitler.io lobby, that serves as t
 Various tools are listed and categorized:
 - **Comment without action** - Adds a Moderator's comment to the mod log without taking an action.
 
+--Warnings--
+- **Issue Warning** - Sends a warning pop-up to the user, provided the person can't be warned directly.
+- **Delete Most Recent Warning** - Deletes the most recent warning on a user.
+- **See Warnings** - Shows the list of previous warnings on an account.
+
 --Revoke Access--
 - **Ban user** - Renders a targeted account inaccessible.
 - **1 Hour IP Timeout** - Bans an IP for one hour.
@@ -91,6 +96,7 @@ A page, accessible through secrethitler.io lobby, showing the recent signups. Mo
   - have a button, labeled "Mod end game", that allows them to end the game and choose the winning team. *Note: Game deletes in 5 seconds, so make sure to have taken whatever screenshots you need beforehand.*
   - have a button, labeled "Peek Votes", that allows them to view each player's selected vote. *Note: This also shows player's roles.*
   - have a button, labeled, "Freeze/Unfreeze", that allows them to halt the progress of the game. Additionally, freezes the remake button, but does not affect chat. Please remember to unfreeze to allow the game to continue/remake.
+  - have a button, labeled, "Delete Game", that allows them to delete an inactive or thrown game. They can enter a specific reason for the action. If the box is left empty, it will automatically label the game as 'dead'.
   - bypass the "No Observer Chat" filter when speaking.
   - be able to select text from the chat box for copying.
   - have access to text commands that manipulate the game. These commands are as follows:
