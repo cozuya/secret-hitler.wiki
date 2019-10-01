@@ -22,22 +22,49 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 >**Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
 
-**The top 10 players of season 6 are:**
-- Roxz80: 2001
-- Einstein: 1997
-- Freakin: 1963
-- obama: 1952
-- Metalace: 1950
-- imbapingu: 1920
-- StatReset: 1911
-- Prohell: 1903
-- acro: 1897
-- wenshan: 1894
+**The top 10 players of season 7 are:**
+   - Canaris: 1956
+   - imbapingu: 1941
+   - liluzivert: 1924
+   - Maximovic96: 1923
+   - rags009: 1920
+   - Olk: 1897
+   - acro: 1887
+   - Freakin: 1882
+   - Kristy: 1882
+   - okboomer: 1879 
 
 **Thanks to moira, GamingKid, Collin, coz, jules, Cayseron, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
 ***
 
 ## Changelog
+> ### *Version 1.6.4 released 10-1-2019*
+
+**The top 10 players of season 7 are:**
+- Canaris: 1956
+- imbapingu: 1941
+- liluzivert: 1924
+- Maximovic96: 1923
+- rags009: 1920
+- Olk: 1897
+- acro: 1887
+- Freakin: 1882
+- Kristy: 1882
+- okboomer: 1879 
+
+Fixes Season End Date on Firefox
+
+Fixes Remake Spam
+
+Fixes Bug where users could ssnoop which other players had voted to remake
+
+Adds the ability to simply type "@mod [message]" in game to ping a moderator on Discord automatically
+
+Adds a Safe For Work User Setting - to minorly conceal some mentions of Hitler
+
+Adds a new on-site warning feature for moderators
+
+Multiple moderation improvements
 
 > ### *Version 1.6.3 released 8-28-2019*
 
