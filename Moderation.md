@@ -53,7 +53,7 @@ Various tools are listed and categorized:
 
 --General Chat--
 - **Set general chat sticky** - Creates a 'sticky' message that sticks to the top of general chat.  Can be applied through broadcasts as well.  To remove a sticky, set sticky with just a space in the comment box.
-- **Clear general chat** - Clears the entire general chat. Does not work on any specific player.
+- **Clear general chat** - Clears the entire general chat. Put the username or select from userlist to clear the chat of a specific player.
 
 --Grant Access--
 - **Restore User** - Remove any pre-existing timeout or ban.
