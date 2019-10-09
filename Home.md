@@ -38,6 +38,17 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 ***
 
 ## Changelog
+
+> ### *Version 1.6.5 released 10-5-2019*
+
+Updates Terms of Use to version 1.4
+
+Fixes Cardbacks not being visible in remakes
+
+Fixes spacing issues for user names and medals in game
+
+Fixes bug where remake votes didn't rescind automatically
+
 > ### *Version 1.6.4 released 10-1-2019*
 
 **The top 10 players of season 7 are:**
