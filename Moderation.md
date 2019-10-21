@@ -186,7 +186,9 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🔰Max
 - 🔰moira
 - 🔰💙TheJustStopO
-#### 🌀Moderators (8): 
+#### 🌀Moderators (10): 
+- 🌀BrunoVieira
+- 🌀EvanMNJD
 - 🌀💙jules
 - 🌀liberalist
 - 🌀mufasa
