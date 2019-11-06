@@ -180,9 +180,8 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 📛Stine 
 ### 🔰🌀 **TOTAL ACTIVE MODERATORS: (18)**  
 **We only allow (at most) 20 active Moderators.**
-#### 🔰Editors (5): 
+#### 🔰Editors (4): 
 - 🔰cbell
-- 🔰jdudle3
 - 🔰Max
 - 🔰moira
 - 🔰💙TheJustStopO
