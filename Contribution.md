@@ -1,16 +1,23 @@
-![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)
+![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 
 ***
+
+# 💙Contribution Guidelines:
+
+***Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a cool color for your name!***
 
 >#### [List of the current Contributors](https://github.com/cozuya/secret-hitler/wiki/Contribution#list-of-the-current-contributors-1)
 
 ## **Contributing Guidelines**
 
-Hello and thanks for considering contributing to this project. Your contribution(s), if significant, may be rewarded with a special contributor status and a special color; more info [here](https://github.com/cozuya/secret-hitler/wiki/Contribution/_edit#contributor-role-recognition). If you're new to programming in general and want to get started, I would recommend the visual studio code editor (not visual studio) and I like my setup which you can find here: https://github.com/cozuya/visual-studio-code-settings-and-snippets
+Hello and thanks for considering contributing to this project. Any accepted PR will be rewarded with a special contributor status on the site and a special color!
+If you're new to programming in general and want to get started, I would recommend the visual studio code editor (not visual studio) and I like my setup which
+you can find here: https://github.com/cozuya/visual-studio-code-settings-and-snippets
 
 I only have the following guidelines:
 
-1. Before working on a feature, a) make sure it's an open, not "suggested" issue on the github issue page and b) it is unassigned. If you start working on something non-trivial, ask in discord dev channel to have it assigned to you.
+1. Before working on a feature, a) make sure its an open, not "suggested" issue on the github issue page and b) it is unassigned. If you start working on
+	something non-trivial, ask in discord dev channel to have it assigned to you.
 
 2. Your code should pass lint.
 
@@ -72,9 +79,18 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - As a contributor it is also recommended and encouraged to help participate in discussion of bugs, enhancements, and new community policies on the [discord development channel](https://discord.gg/secrethitlerio) as well as on the [GitHub issues page](https://github.com/cozuya/secret-hitler/issues).
 
 ## **Contributor Role Recognition**
-***Thank you to all Contributors out there!!!*** Contributors are recognized for their significant contributions to either the site's code, discord, or wiki, and are rewarded with special roles on the game site, discord, and github. On site, Contributor's usernames will be rewarded with a special color. On Discord, Contributors have their own private channel and are also provided 5 different color roles in addition to the default contributor color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
+***Thank you to all 💙Contributors out there!!!***
 
-Discord roles are as follows:
+- Once a successful pull request is merged into this open source code project, as thanks for contributing, the Admin provides special award role status on the Game Site, Discord, and here on GitHub.
+
+### [Secret Hitler.io](https://secrethitler.io)
+
+- On the game website when someone has contributed code to the open source project on GitHub, they get a special color.
+
+### [Discord](https://discord.gg/secrethitlerio)
+
+- On Discord, Contributors have their own private channel. Contributors are also provided 5 different color roles in addition to the default contributor color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
+
    - @💙Contributor - Default Contributor
    - @💜Contributor - Purple 
    - @💗Contributor - Pink 
@@ -82,7 +98,11 @@ Discord roles are as follows:
    - @💚Contributor - Green 
    - @🖤Contributor - Black  
 
-Meanwhile, back here on GitHub, you will notice a new tag next to your name anytime you post here on GitHub with the text: "Contributor". 
+### [GitHub](https://github.com/cozuya/secret-hitler)
+
+- Meanwhile, back here on GitHub, you will notice a new tag next to your name anytime you post here on GitHub with the text: "Contributor". 
+
+- This will help be evident of your prior experience in coding for the site.
 
 ## Collaborators
 
