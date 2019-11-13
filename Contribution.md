@@ -72,17 +72,19 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 - As a contributor it is also recommended and encouraged to help participate in discussion of bugs, enhancements, and new community policies on the [discord development channel](https://discord.gg/secrethitlerio) as well as on the [GitHub issues page](https://github.com/cozuya/secret-hitler/issues).
 
 ## **Contributor Role Recognition**
-***Thank you to all Contributors out there!!!*** Contributors are recognized for their significant contributions to either the site's code, discord, or wiki, and are rewarded with special roles on the game site, discord, and github. On site, Contributor's usernames will be rewarded with a special color. On Discord, Contributors have their own private channel and are also provided 5 different color roles in addition to the default contributor color role already given after a successful contribution to the project on GitHub. Just ping an @🔰Editor when you decide which color is right for you.
+Contributors are recognized for their significant contributions to either the site's code, discord, or wiki, and are rewarded with special roles on the game site, discord, and github.
 
-Discord roles are as follows:
-   - @💙Contributor - Default Contributor
-   - @💜Contributor - Purple 
-   - @💗Contributor - Pink 
-   - @💛Contributor - Yellow 
-   - @💚Contributor - Green 
-   - @🖤Contributor - Black  
+- On site, Contributor's usernames will be rewarded with a special color.
+- On GitHub, you will notice a new tag next to your name anytime you post here on GitHub with the text: "Contributor".
+- On Discord, Contributors have their own private channel and are also provided 5 different color roles in addition to the default contributor color role. Just speak to an 🔰Editor when you decide what color is right for you. There is no limit to how many times you may have your color changed.
 
-Meanwhile, back here on GitHub, you will notice a new tag next to your name anytime you post here on GitHub with the text: "Contributor". 
+Discord Contributor roles are as follows:
+  - @💙Contributor - Default Contributor
+  - @💜Contributor - Purple 
+  - @💗Contributor - Pink 
+  - @💛Contributor - Yellow 
+  - @💚Contributor - Green 
+  - @🖤Contributor - Black   
 
 ## Collaborators
 
