@@ -197,3 +197,17 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀Naizea
 - 🌀queenie
 - 🌀💙Vigasaurus
+
+### 🌟 AEM Hall of Fame 🌟 ###
+The list of current/former moderators that exceeded expectations with their dedication and performance. 
+- benjamin172
+- CayCay
+- 🔰cbell
+- jdudle
+- 🌀💙jules
+- 🔰Max
+- 🔰moira
+- 🌀mufasa
+- SilentPlayer
+- 🔰💙TheJustStopO
+- 🌀💙Vigasaurus
