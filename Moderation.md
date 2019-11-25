@@ -9,9 +9,11 @@
 - [Game Specific Tools](https://github.com/cozuya/secret-hitler/wiki/Moderation#game-specific-tools)
 - [AFK Policy](https://github.com/cozuya/secret-hitler/wiki/Moderation#afk-policy)
 - [Trial Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#trial-moderators)
+- [Senior Moderator and Veteran AEM](https://github.com/cozuya/secret-hitler/wiki/Moderation#senior-moderator-and-veteran-aem)
 - [Editors](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors)
 - [Being an Active Moderator](https://github.com/cozuya/secret-hitler/wiki/Moderation#being-an-active-moderator)
 - [Current Moderation Team](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
+- [AEM Hall of Fame](https://github.com/cozuya/secret-hitler/wiki/Moderation#-aem-hall-of-fame-)
 
 >## General Guidelines
 Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/Terms-of-Use) of secrethitler.io, as well as the rules on its Discord server. Thus, Moderators must be ambassadors for the game and should behave respectfully at all times towards users new and old, other Moderators, and even users receiving a ban.
@@ -139,6 +141,13 @@ Recruitment for the Trial Moderators is announced on-site and on Discord, with a
 
 *Applicants are required to have an active account on both secrethitler.io and its Discord server. All successful applicants are required to have Two-Factor Authentication enabled on their Discord account.*
 
+>## 🌟Senior Moderator and Veteran AEM
+Senior moderator is a recognition role given to the long term members of the AEM team that exceed expectations with their dedication and commitment to the community. Senior moderators do not have any additional responsibilities or any visual difference from other moderators. The decision for who is qualified for this role is made based on many factors like activity, experience, decision-making, consistency, and the overall influence.
+ 
+The Senior Moderators that retire from the team are given the Veteran AEM role. Veteran AEM members can be distinguished with their teal color on Discord. 
+
+Both Senior Moderators and Veteran AEM members are featured in 🌟AEM Hall of Fame🌟.
+
 >## 🔰Editors
 Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities, Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc.
 
@@ -199,7 +208,6 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀💙Vigasaurus
 
 ### 🌟 AEM Hall of Fame 🌟 ###
-The list of current/former moderators that exceeded expectations with their dedication and performance. 
 - benjamin172
 - CayCay
 - 🔰cbell
