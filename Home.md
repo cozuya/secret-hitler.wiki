@@ -34,7 +34,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
    - Kristy: 1882
    - okboomer: 1879 
 
-**Thanks to our current boosters moira and AlbinoBlackHawk, and our past boosters GamingKid, Collin, coz, jules, Cayseron, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
+**Thanks to our current boosters moira and cayseron, and our past boosters AlbinoBlackHawk, GamingKid, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
 ***
 
 ## Changelog
