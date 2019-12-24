@@ -110,7 +110,7 @@ Discord Contributor roles are as follows:
 - 💙nth
 - 🌀💙Vigasaurus
 
-#### 💙Contributors (36): 
+#### 💙Contributors (37): 
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
