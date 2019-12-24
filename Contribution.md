@@ -124,6 +124,7 @@ Discord Contributor roles are as follows:
 - 💙Hexicube
 - 💙Idrissa
 - 💙Invidia
+- 💙intra
 - 💙iounpaladin
 - 💙jbasari
 - 💙JerMej1s
