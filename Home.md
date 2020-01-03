@@ -22,6 +22,21 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 >**Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
 
+**The top 10 players of season 8 are:**
+  - godhemzelve: 2067
+  - Scorcha: 2024
+  - imbapingu: 2013
+  - wenshan: 1945
+  - Rivstar:1937
+  - MaximTheMeme: 1924
+  - RetiredManu: 1906
+  - codingwizard: 1888
+  - trump: 1872
+  - IThanosI: 1870
+ 
+**Thanks to our current boosters moira, AlbinoBlackHawk, cayseron, enokii, EvanMNJD, KingSwirly, Jay, DrDank and Nahu and our past boosters GamingKid, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
+***
+
 **The top 10 players of season 7 are:**
    - Canaris: 1956
    - imbapingu: 1941
@@ -33,9 +48,6 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
    - Freakin: 1882
    - Kristy: 1882
    - okboomer: 1879 
-
-**Thanks to our current boosters moira, AlbinoBlackHawk, cayseron, enokii, EvanMNJD, KingSwirly, Jay and Nahu and our past boosters GamingKid, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
-***
 
 ## Changelog
 
