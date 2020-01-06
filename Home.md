@@ -34,7 +34,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
   - trump: 1872
   - IThanosI: 1870
  
-**Thanks to our current boosters moira, AlbinoBlackHawk, cayseron, enokii, EvanMNJD, KingSwirly, Jay, DrDank and Nahu and our past boosters GamingKid, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
+**Thanks to our current boosters moira, AlbinoBlackHawk, cayseron, enokii, EvanMNJD, KingSwirly, Jay, Namo96, DrDank and Nahu and our past boosters GamingKid, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
 ***
 
 **The top 10 players of season 7 are:**
