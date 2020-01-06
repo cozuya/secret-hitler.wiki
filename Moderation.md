@@ -142,9 +142,9 @@ Recruitment for the Trial Moderators is announced on-site and on Discord, with a
 *Applicants are required to have an active account on both secrethitler.io and its Discord server. All successful applicants are required to have Two-Factor Authentication enabled on their Discord account.*
 
 >## 🌟Senior Moderator and Veteran AEM
-Senior moderator is a recognition role given to the long term members of the AEM team that exceed expectations with their dedication and commitment to the community. Senior moderators do not have any additional responsibilities or any visual difference from other moderators. The decision for who is qualified for this role is made based on many factors like activity, experience, decision-making, consistency, and the overall influence.
+Senior Moderator is a recognition role given to the long term members of the AEM team that exceed expectations with their dedication and commitment to the community. Senior Moderators do not have any additional responsibilities or any visual difference from other moderators. The decision for who is qualified for this role is made based on many factors like activity, experience, decision-making, consistency, and the overall influence.
  
-The Senior Moderators that retire from the team are given the Veteran AEM role. Veteran AEM members can be distinguished with their teal color on Discord. 
+The Senior Moderators that retire from the team are given the Veteran AEM role. Veteran AEM members can be distinguished with their teal color on Discord. On site, Veteran AEM members can choose to toggle between their teal color and their elo color.
 
 Both Senior Moderators and Veteran AEM members are featured in 🌟AEM Hall of Fame🌟.
 
@@ -210,7 +210,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - benjamin172
 - CayCay
 - 🔰cbell
-- jdudle
+- jdudle3
 - 🌀💙jules
 - 🔰Max
 - 🔰moira
