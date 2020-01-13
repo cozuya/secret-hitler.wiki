@@ -103,7 +103,7 @@ Discord Contributor roles are as follows:
 - 📛coz 
 
 #### Collaborators (6):
-- 🔰cbell
+- 🔰💙cbell
 - 💙Hexicube
 - 🔰Max
 - 🔰moira
