@@ -176,6 +176,7 @@ The additional tools that Editors have access to on site are listed below:
 - **Promote to Staff Role - Trial Mod**
 - **Promote to Staff Role - Mod**
 - **Promote to Staff Role - Editor**
+- **Promote to Role - Veteran AEM**
 - **Refresh AEM List** - Refreshes AEM userlist without needing to reset the server.
 
 - **Reset server (double click)**
