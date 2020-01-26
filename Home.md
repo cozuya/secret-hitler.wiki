@@ -39,6 +39,14 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
 
 ## Changelog
 
+> ### *Version 1.6.7 released 1-25-2020*
+
+New feature: Player settable color theming. Check the settings page to change the color palettes.
+
+Multiple Bug Fixes and Improvements
+
+Multiple Moderation Improvements
+
 > ### *Version 1.6.6 released 1-5-2020*
 
 Adds 10 New Emotes
