@@ -2,10 +2,12 @@
 
 ***
 
-### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 1.6.1***
+### **Listed below is all the emotes, along with their commands, that are available on the site as of *Version 1.6.6***
 ### **Want to see an emote that we don't currently have? Request it [here!](https://github.com/cozuya/secret-hitler/issues/207)**
 
 ****
+
+**AngelPanda** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/AngelPanda.png)
 
 **Ban** - ![Ban](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Ban.png)
 
@@ -22,6 +24,10 @@
 **CozFace** - ![CozFace](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/CozFace.png)
 
 **Cucu** - ![Cucu](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Cucu.png)
+
+**DevilPanda** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/DevilPanda.png)
+
+**Eyes** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/Eyes.png)
 
 **FasAngry** -![FasAngry](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FasAngry.png)
 
@@ -51,6 +57,8 @@
 
 **FeelsRiddleMan** - ![FeelsRiddleMan](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/FeelsRiddleMan.png)
 
+**FinChat** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/FinChat.png)
+
 **Grr** - ![Grr](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Grr.png)
 
 **Heart** - ![Heart](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Heart.png)
@@ -60,6 +68,8 @@
 **HeyLibs** - ![HeyLibs](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/HeyLibs.png)
 
 **Hug** - ![Hug](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Hug.png)
+
+**Iconic** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/Iconic.png)
 
 **Ja** - ![Ja](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Ja.png)
  
@@ -95,6 +105,8 @@
  
 **NotHitler** - ![NotHitler](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/NotHitler.png)
 
+**PandaHeil** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/PandaHeil.png)
+
 **Peach** - ![Peach](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Peach.png)
  
 **PBullet** - ![PBullet](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PBullet.png)
@@ -112,10 +124,16 @@
 **PPres** - ![PPres](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/PPres.png)
 
 **Pray** - ![Pray](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Pray.png)
- 
+
+**RateTen** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/RateTen.png)
+
+**RateZero** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/RateZero.png) 
+
 **RedFace** - ![RedFace](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/RedFace.png)
 
-**RIP** - ![RIP](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/RIP.png) 
+**RIP** - ![RIP](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/RIP.png)
+
+**SadHug** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/SadHug.png)
 
 **Salty** - ![Salty](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/Salty.png)
  
@@ -142,6 +160,8 @@
 **ThumbsUp** - ![ThumbsUp](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/ThumbsUp.png)
  
 **TopDeck** - ![TopDeck](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/TopDeck.png)
+
+**Trashy** - ![](https://raw.githubusercontent.com/cozuya/secret-hitler/master/public/images/emotes/Trashy.png)
  
 **VetoPower** - ![VetoPower](https://github.com/cozuya/secret-hitler/blob/master/public/images/emotes/VetoPower.png)
 
