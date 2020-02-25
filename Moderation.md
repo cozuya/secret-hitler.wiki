@@ -188,17 +188,16 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 *Administrators are not mods.*
 - 📛coz 
 - 📛Stine 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (15)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (14)**  
 **We only allow (at most) 20 active Moderators.**
 #### 🔰Editors (4): 
 - 🔰💙cbell
 - 🔰Max
 - 🔰moira
 - 🔰💙TheJustStopO
-#### 🌀Moderators (11): 
+#### 🌀Moderators (10): 
 - 🌀bellz
 - 🌀Bruno
-- 🌀enokii
 - 🌀Evan
 - 🌀💙jules
 - 🌀KingSwirly
