@@ -14,9 +14,6 @@
 **[The Comprehensive Secret Hitler Guide](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide)**
   - Page contributed by Iconic.
 
-**[Emotes](https://github.com/cozuya/secret-hitler/wiki/Emotes)**
-  -  Emotes used in game.
-
 **[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/Terms-of-Use)**
   -  Secret Hitler IO's Terms of Use.
 
