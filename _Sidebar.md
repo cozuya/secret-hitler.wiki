@@ -3,34 +3,37 @@
 ## Pages
 
 **[Home](https://github.com/cozuya/secret-hitler/wiki)**
-  -  Home page for wiki.
+- Home page for wiki.
 
 **[Rules](https://github.com/cozuya/secret-hitler/wiki/Rules)**
-  -  Rules for how to play and basic strategies.
+- How to play and basic strategies.
 
 **[Notes for Newcomers](https://github.com/cozuya/secret-hitler/wiki/Notes-for-Newcomers)**
-  -  Page contributed by gw12346.
+- Guide contributed by gw12346.
 
 **[The Comprehensive Secret Hitler Guide](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide)**
-  - Page contributed by Iconic.
+- Guide contributed by Iconic.
 
 **[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/Terms-of-Use)**
-  -  Secret Hitler IO's Terms of Use.
+- Secret Hitler IO's Terms of Use.
 
 **[About Secret Hitler IO](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)**
-  -  About the game and site.
+- About the game and site.
+
+**[Emote Requests](https://github.com/cozuya/secret-hitler/issues/207)**
+- Want to request an emote?
 
 **[Moderation](https://github.com/cozuya/secret-hitler/wiki/Moderation)**
-  -  Moderation guidelines.
+- Moderation guidelines.
 
 **[Read Me Page](https://github.com/cozuya/secret-hitler/blob/master/README.md)**
-  -  Development read me info.
+- Development read me info.
 
 **[Contribution](https://github.com/cozuya/secret-hitler/wiki/Contribution)**
-  -  Contribution guidelines.
+- Contribution guidelines.
 
 **[Road Map](https://github.com/cozuya/secret-hitler/wiki/Road-Map)**
-  -  Road map of where the game is headed.
+- Road map of where the site is headed.
 
 ***
 ![banner](https://cdn.discordapp.com/attachments/342005757400842242/357989085047947264/banner.jpg)  
