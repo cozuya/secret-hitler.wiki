@@ -23,7 +23,7 @@
 **[Moderation](https://github.com/cozuya/secret-hitler/wiki/Moderation)**
   -  Moderation guidelines.
 
-**[Read Me Page](https://github.com/cozuya/secret-hitler/wiki/Read-Me)**
+**[Read Me Page](https://github.com/cozuya/secret-hitler/blob/master/README.md)**
   -  Development read me info.
 
 **[Contribution](https://github.com/cozuya/secret-hitler/wiki/Contribution)**
