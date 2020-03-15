@@ -104,7 +104,6 @@ Discord Contributor roles are as follows:
 
 #### Collaborators (6):
 - 🔰💙cbell
-- 💙Hexicube
 - 🔰Max
 - 🔰moira
 - 💙nth
