@@ -121,6 +121,7 @@ Discord Contributor roles are as follows:
 - 💙DFinn 
 - 💙goonbee
 - 💙gw12346
+- 💙Hellblaze
 - 💙Hexicube
 - 💙Iconic
 - 💙Idrissa
