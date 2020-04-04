@@ -125,7 +125,6 @@ Discord Contributor roles are as follows:
 - 💙Hexicube
 - 💙Iconic
 - 💙Idrissa
-- 💙Invidia
 - 💙intra
 - 💙iounpaladin
 - 💙jbasari
@@ -134,6 +133,7 @@ Discord Contributor roles are as follows:
 - 🌀💙jules
 - 💙LordVader
 - 💙LoveOken
+- 💙MasterYiPony
 - 💙nth
 - 💙OuchYouHitMe
 - 💙PeeOnBus
