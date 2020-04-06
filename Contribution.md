@@ -115,7 +115,7 @@ Discord Contributor roles are as follows:
 - 💙Aurune
 - 💙banc
 - 💙boot
-- 💙bot/Nth
+- 💙bot/nth
 - 🔰💙cbell
 - 💙conundrum 
 - 💙DFinn 
