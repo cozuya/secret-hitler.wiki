@@ -109,13 +109,13 @@ Discord Contributor roles are as follows:
 - 💙nth
 - 🌀💙Vigasaurus
 
-#### 💙Contributors (41): 
+#### 💙Contributors (40): 
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
 - 💙banc
 - 💙boot
-- 💙bot
+- 💙bot/Nth
 - 🔰💙cbell
 - 💙conundrum 
 - 💙DFinn 
@@ -134,7 +134,6 @@ Discord Contributor roles are as follows:
 - 💙LordVader
 - 💙LoveOken
 - 💙MasterYiPony
-- 💙nth
 - 💙OuchYouHitMe
 - 💙PeeOnBus
 - 💙Petey
