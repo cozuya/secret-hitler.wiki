@@ -26,13 +26,13 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
   - rags009: 1992
   - ChroIIo: 1942
   - Scorcha: 1930
+  - NotFat: 1924
   - ChillMedusa: 1899
   - arteezy: 1886
   - DanGheesling14: 1886
   - olly97: 1882
   - earring: 1854
   - lucaanders: 1854
-  - MaximTheMeme: 1840
  
 **Thanks to our current boosters moira, Wrath, cayseron, enokii, EvanMNJD, KingSwirly, LetsGoPitt, corn ant, ray,  JBizzle and Shrauger, and our past boosters AlbinoBlackHawk, Skate01king, Nahu, GamingKid, DrDank, Jay, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
 ***
