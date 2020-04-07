@@ -4,11 +4,13 @@
 
 # [About Secret Hitler IO](https://secrethitler.io/about)
 
-Need support or have questions about moderation? Check out the #mod-support channel of our Discord. Questions about the site or code? Discord #development is the best bet.You can contact the developer at chris.v.ozols@gmail.com.
+Need support or have questions about moderation? Please use the #mod-support channel of our [Discord](https://discord.gg/secrethitlerio). Questions about the site or code? Use the #development-contribution channel. You can contact the developer at chris.v.ozols@gmail.com.
 
 Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a special color for your username!
 
-Application originally designed and developed from the original board game by [Chris Ozols](http://www.TwoLongOs.com/). Due to a fairly complicated UI and text-driven gameplay this application is not mobile-optimized, but should work OK on mobile devices in theory. Source code available at [GitHub](https://github.com/cozuya/secret-hitler). Bugs/issues? Contact me via [email](mailto:chris.v.ozols@gmail.com), [discord channel](https://discord.gg/secrethitlerio), or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).
+Application designed and developed from the board game by [Chris Ozols](http://www.TwoLongOs.com/), with continuing admin and development support by [Vignesh Joglekar](https://vigneshjoglekar.com/). Source code available at [github](https://github.com/cozuya/secret-hitler). Bugs/issues?  Use our discord, or [open a github issue](https://github.com/cozuya/secret-hitler/issues).
+
+Important note: this site and code is not an official version or associated with the original creators of the board game, but is provided under the game's selected license here.
 
 ### Privacy Policy - general
 
