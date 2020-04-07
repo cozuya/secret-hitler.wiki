@@ -6,7 +6,7 @@
 
 ## **Contributing Guidelines**
 
-Hello and thanks for considering contributing to this project. Your contribution(s), if significant, may be rewarded with a special contributor status and a special color; more info [here](https://github.com/cozuya/secret-hitler/wiki/Contribution/_edit#contributor-role-recognition). If you're new to programming in general and want to get started, I would recommend the visual studio code editor (not visual studio) and I like my setup which you can find here: https://github.com/cozuya/visual-studio-code-settings-and-snippets
+Hello and thanks for considering contributing to this project. Your contribution(s), if significant, may be rewarded with a special contributor status and a special color; more info [here](https://github.com/cozuya/secret-hitler/wiki/Contribution#contributor-role-recognition). If you're new to programming in general and want to get started, I would recommend the visual studio code editor (not visual studio) and I like my setup which you can find here: https://github.com/cozuya/visual-studio-code-settings-and-snippets
 
 I only have the following guidelines:
 
@@ -24,7 +24,7 @@ I only have the following guidelines:
 
 ### **Initial Code Installation/Development Steps:**
 
-- Follow the step-by-step instructions more specifically detailed in the [Read Me](https://github.com/cozuya/secret-hitler/wiki/Read-Me).
+- Follow the step-by-step instructions more specifically detailed in the [Read Me](https://github.com/cozuya/secret-hitler/blob/master/README.md).
 
 ### **Dev Helper Accounts:**
 
