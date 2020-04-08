@@ -34,7 +34,7 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
   - earring: 1854
   - lucaanders: 1854
  
-**Thanks to our current boosters moira, Wrath, cayseron, enokii, EvanMNJD, KingSwirly, LetsGoPitt, corn ant, ray,  JBizzle and Shrauger, and our past boosters AlbinoBlackHawk, Skate01king, Nahu, GamingKid, DrDank, Jay, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
+**Thanks to our current boosters moira, Wrath, cayseron, enokii, EvanMNJD, KingSwirly, LetsGoPitt, corn ant, ray,  JBizzle, Shrauger, and Zillinz and our past boosters AlbinoBlackHawk, Skate01king, Nahu, GamingKid, DrDank, Jay, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
 ***
 
 ## Changelog
