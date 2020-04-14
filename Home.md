@@ -1,21 +1,10 @@
-![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
-
+![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)
+*** 
+![](https://secrethitler.io/images/banner-new.png)
+### Due to recurring high traffic we offer a new server intended for private games. Join [here](https://private.secrethitler.io/).
+*Note: This server is unmoderated and does not support email, Discord, GitHub features.*
 ***
-# **Can you find and stop the Secret Hitler?**
 
-**Welcome to The Secret Hitler GitHub page!**
-
-*Go ahead and fork us and give us a star!*
-
-**To clone this wiki locally, run the following command line in your terminal:**
-
-```bash
-git clone https://github.com/cozuya/secret-hitler.wiki.git
-```
-
-*We appreciate any helpful contributions to help improve this wiki to be most useful to the Secret Hitler.io Community.*
-***
-![banner](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)
 >**Play the [Game!](https://secrethitler.io)**
 
 >**Join us on [Discord!](https://discord.gg/secrethitlerio)**
@@ -34,10 +23,10 @@ git clone https://github.com/cozuya/secret-hitler.wiki.git
   - earring: 1854
   - lucaanders: 1854
  
-**Thanks to our current boosters moira, Wrath, cayseron, enokii, EvanMNJD, KingSwirly, LetsGoPitt, corn ant, ray,  JBizzle, Shrauger, Zillinz, and Scorcha and our past boosters AlbinoBlackHawk, Skate01king, Nahu, GamingKid, DrDank, Jay, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara for nitro boosting our discord server!**
+**Thanks to our current Discord Nitro Boosters: moira, Wrath, cayseron, enokii, EvanMNJD, KingSwirly, LetsGoPitt, corn ant, ray,  JBizzle, Shrauger, Zillinz, and Scorcha and our past Nitro Boosters: AlbinoBlackHawk, Skate01king, Nahu, GamingKid, DrDank, Jay, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!**
 ***
 
-## Changelog
+# Changelog
 
 > ### *Version 1.6.7 released 1-25-2020*
 
