@@ -1,15 +1,17 @@
 ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)
 *** 
 ![](https://secrethitler.io/images/banner-new.png)
-### Due to recurring high traffic we offer a new server intended for private games. Join [here](https://private.secrethitler.io/).
+#### Secret Hitler is a dramatic game of political intrigue and betrayal set in 1930's Germany. Players are secretly divided into two teams - liberals and fascists. Known only to each other, the fascists coordinate to sow distrust and install their cold-blooded leader. The liberals must find and stop the Secret Hitler before it is too late.
+***
+### Due to recurring high-traffic, we offer a new server intended for private games. Enter [here](https://private.secrethitler.io/).
 *Note: This server is unmoderated and does not support email, Discord, GitHub features.*
 ***
 
->**Play the [Game!](https://secrethitler.io)**
-
->**Join us on [Discord!](https://discord.gg/secrethitlerio)**
-
->**Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
+> **Play the [Game!](https://secrethitler.io)**
+>
+> **Join us on [Discord!](https://discord.gg/secrethitlerio)**
+>
+> **Email the [Developer!](mailto:chris.v.ozols@gmail.com)**
 
 **The top 10 players of season 9 are:**
   - rags009: 1992
