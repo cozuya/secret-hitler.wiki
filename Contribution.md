@@ -1,10 +1,15 @@
 ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)
-
 ***
+## Table of Contents
+- [Contributing Guidelines](https://github.com/cozuya/secret-hitler/wiki/Contribution#contributing-guidelines)
+- [Contributing to the Site](https://github.com/cozuya/secret-hitler/wiki/Contribution#contributing-to-the-site)
+- [Contributing to the Wiki](https://github.com/cozuya/secret-hitler/wiki/Contribution#contributing-to-the-wiki)
+- [Discord Development Channel and GitHub Issues Page](https://github.com/cozuya/secret-hitler/wiki/Contribution#discord-development-channel-and-github-issues-pages)
+- [Contributor Role Recognition](https://github.com/cozuya/secret-hitler/wiki/Contribution#contributor-role-recognition)
+- [Collaborators](https://github.com/cozuya/secret-hitler/wiki/Contribution#collaborators)
+- [List of the current Contributors](https://github.com/cozuya/secret-hitler/wiki/Contribution#list-of-the-current-contributors-1)
 
->#### [List of the current Contributors](https://github.com/cozuya/secret-hitler/wiki/Contribution#list-of-the-current-contributors-1)
-
-## **Contributing Guidelines**
+## Contributing Guidelines
 
 Hello and thanks for considering contributing to this project. Your contribution(s), if significant, may be rewarded with a special contributor status and a special color; more info [here](https://github.com/cozuya/secret-hitler/wiki/Contribution#contributor-role-recognition). If you're new to programming in general and want to get started, I would recommend the visual studio code editor (not visual studio) and I like my setup which you can find here: https://github.com/cozuya/visual-studio-code-settings-and-snippets
 
@@ -109,7 +114,7 @@ Discord Contributor roles are as follows:
 - 💙nth
 - 💙Vigasaurus
 
-#### 💙Contributors (40): 
+#### 💙Contributors (41): 
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
@@ -126,6 +131,7 @@ Discord Contributor roles are as follows:
 - 💙Iconic
 - 💙Idrissa
 - 💙intra
+- 💙Invidia
 - 💙iounpaladin
 - 💙jbasari
 - 💙JerMej1s
