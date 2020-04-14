@@ -1,5 +1,4 @@
 ﻿![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
-
 ***
 
 ### General
@@ -24,7 +23,8 @@ In general, most language is acceptable.
 - Anything anti-specific-religion or anti-atheism
 - Hate speech
 - Directed abuse (personal insults, attacks, harassment, doxxing etc.)
-- Overtly sexual content
+- Excessive sexual content
+- Discussions in non-english, except for brief instances and as long as there is no conflict with any other rule
 
 **Explicitly forbidden words:**
 - Highly racist slurs (e.g. n-word) - Likely ban on sight
@@ -39,6 +39,8 @@ In general, most language is acceptable.
 - Talking about an ongoing no-chat game via general chat.
 - Spoiling films, TV shows, or similar without waiting until its season/screening no longer airs.
 - Advertisement, engaging in excessive and unnecessary drama or unwarranted attention seeking/self pity posts.
+- Any usage of bots.
+- Impersonation of any player; impersonating moderators will be treated more harshly. Additionally, account names must not be too similar to other unique usernames without that user's permission.
 
 Anything not listed above is probably fine to use, provided there is no malicious intent or spam.
 
@@ -46,25 +48,28 @@ This also applies to game room names, even if the room is private, unless it is 
 
 ### AFK Policy
 
-AFK players are given 3 minutes to return before they are considered to be violating the rules, and any table waiting on an AFK player to return, is asked to wait those 3 minutes before remaking/leaving.
+AFK players are given 3 minutes to return and continue playing before they are in violation of our ToU. Any room waiting on an AFK player is asked to report the player to moderators and wait those 3 minutes before remaking/leaving. The AFK player is still encouraged to return if the lobby is still active, even if the 3 minutes passed, in which case the AFK will be excused.
 
-Punishments increase according to the number of AFK’s a player has within the 24 hour period following the last valid AFK.
+AFK penalties increase based on the number of AFK's a player has within the 24 hour period following their last valid AFK; if more than 24 hours pass, the chain is reset. The penalties are listed below:
 
-**AFK punishments are as follows:**
 - 1st AFK - No punishment
 - 2nd AFK - 6 hour timeout
 - 3rd AFK - 18 hour timeout
 - 4th AFK - Ban
 
-Before the first election is voted on, a player is allowed to leave without a punishment if they don't have time to play, they don't want to play a specific game mode (6p etc.), or if there is a seated player they have blacklisted. The players must share their reasoning with the rest of the table. After the first election is voted on, those excuses may not be used.
+Any player found to be AFK'ing too frequently, but not being banned by the procedure, may still end up banned.
 
-A player is also allowed to leave during a game in case of an emergency. For any of these situations, the player **MUST** contact a Moderator to explain their reason for leaving.
+In some cases, a player is allowed to leave an active game without punishment. Aside from leaving due to IRL emergencies, a player may leave before the first election is voted on if...
 
-In case a player intentionally leaves a game or threatens to do so, more severe punishments will be applied.
+- they don't have time to play.
+- they don't want to play the selected mode (meta is not a game mode)
+- there is a seated player they have blacklisted. For any of these situations, a player's leave may be excused if they ping a mod before leaving.
+
+Please note - Ragequits will progress a player's AFK chain, in addition to receiving the RQ penalty.
 
 ### Accounts and Cardbacks
 
-Account names strictly follow Language rules. Any account found breaking this rule will be toggled private permanently. Private accounts are not subject to moderation, but can only play in private games.
+Account names strictly follow Language rules. Any account found breaking these rules will be toggled private permanently. Private accounts are not subject to moderation, but can only play in private games.
 
 **Card-backs follow Language rules, and additionally must not contain:**
 - Images from the site that can appear over the card-back or similar enough to cause confusion.
@@ -89,10 +94,11 @@ All players are expected to play fairly and reasonably in ranked (non-casual, no
 - Stating which role card you have (e.g., “old lady”)
 - Using key phrases to share information (e.g., saying “im hit” only as lib)
 - Using key phrases to influence specific people (e.g., saying you will delete your account if you’re lying)
-- Attempts to unfairly influence games (e.g., blacklist threats, report threats, calling for mods over gameplay style)
+- Attempts to unfairly influence games (e.g., blacklist mentions, report threats, calling for mods over gameplay style)
 - Lying as liberal, unless it benefits your team (examples below)
-- Talking in a language that not every player knows, unless explicitly put in the game room name (English is always acceptable)
+- Use of a non-english language, unless explicitly stated in the game room name (this includes speaking in lobby chat while seated in a game)
 - Playing voice chat games, where not every player has access to the voice chat, unless explicitly put in the game room name
+- Communicating with another player while dead.
 
 **Examples of when to lie as liberal (not a complete list):**
 - Claiming BBR when receiving BBB - Discourages fascists from discarding blues
@@ -115,7 +121,7 @@ AEM reserves the right to determine what conduct is considered to be a violation
 
 __**Moderative Actions**__
 
-Below list shows the number of times one may expect to be warned/timedout for a certain infraction.
+The list below shows the number of times one may expect to be warned/timedout for a certain infraction.
 
 Note that the following list is the general template of the expected actions. **Moderators can still skip some, or all actions based on the specific case, history of the player, and if there’s malicious intent.** Infractions, either listed or not listed below, are to be punished based on moderator discretion in accordance with the general ruling.
 
@@ -146,3 +152,6 @@ Spoilers|Twice|Anytime|Once|3 times|
 Spam|Twice|-|Once|Twice|-|
 Other Language Infractions|3 times|-|Twice|Twice|Once|
 Attempts to crash the site etc.||||||Immediately if malicious intent
+
+### Privacy
+Our privacy policy can be found [here](https://secrethitler.io/about)
