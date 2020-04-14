@@ -1,7 +1,5 @@
 # ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
-
 ## Pages
-
 **[Home](https://github.com/cozuya/secret-hitler/wiki)**
 - Home page for wiki.
 
@@ -37,22 +35,6 @@
 
 ***
 ![banner](https://cdn.discordapp.com/attachments/342005757400842242/357989085047947264/banner.jpg)  
-***
-
-**Useful Links:**
-
-**>[Secret Hitler Site](https://secrethitler.io/)**
-
-**>[Discord](https://discord.gg/secrethitlerio)**
-
-**>[Polls](https://secrethitler.io/polls)**
-
-**>[Issues](https://github.com/cozuya/secret-hitler/issues)**  
-
-**>[Pull Requests](https://github.com/cozuya/secret-hitler/pulls)**
-
-**>[Developer Email](mailto:chris.v.ozols@gmail.com)**
-
 ***
 ![Red](https://cdn.discordapp.com/attachments/326820032116162561/375862100251115520/image.jpg)  
 ***
