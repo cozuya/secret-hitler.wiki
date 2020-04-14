@@ -154,4 +154,4 @@ Other Language Infractions|3 times|-|Twice|Twice|Once|
 Attempts to crash the site etc.||||||Immediately if malicious intent
 
 ### Privacy
-Our privacy policy can be found [here](https://secrethitler.io/about)
+Our privacy policy can be found [here](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)
