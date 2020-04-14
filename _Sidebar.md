@@ -32,8 +32,8 @@
 **[Contribution](https://github.com/cozuya/secret-hitler/wiki/Contribution)**
 - Contribution guidelines.
 
-**[Road Map](https://github.com/cozuya/secret-hitler/wiki/Road-Map)**
-- Road map of where the site is headed.
+**[Road Map](https://github.com/cozuya/secret-hitler/blob/master/docs/roadmap.txt)**
+- Road map of the site's development.
 
 ***
 ![banner](https://cdn.discordapp.com/attachments/342005757400842242/357989085047947264/banner.jpg)  
