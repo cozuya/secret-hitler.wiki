@@ -1,6 +1,7 @@
 ***
 ### Due to recurring high-traffic, we offer two temporary servers intended for private games with friends.
-### Enter [here](https://private.secrethitler.io/) or [here](https://beta.secrethitler.io/)!
+**Enter [here](https://private.secrethitler.io/) or [here](https://beta.secrethitler.io/)!**
+
 _Note: These servers are unmoderated, are not permanent, and do not support email, Discord, or GitHub sign-up features._
 ***
 ![](https://secrethitler.io/images/banner-new.png)
