@@ -1,4 +1,3 @@
-# ![header](https://cdn.discordapp.com/attachments/335071937350860801/357617077881667584/hello1234.jpeg)  
 ## Pages
 **[Home](https://github.com/cozuya/secret-hitler/wiki)**
 - Home page for wiki.
@@ -49,5 +48,3 @@
 ![Violet](https://cdn.discordapp.com/attachments/326820032116162561/375862078008983552/image.jpg)  
 ***
 ![Grey](https://cdn.discordapp.com/attachments/326820032116162561/376017422358151180/image.jpg)
-***  
-![Footer](https://cdn.discordapp.com/attachments/326820032116162561/359528294015827971/Footer.jpeg)
