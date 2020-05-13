@@ -136,7 +136,7 @@ Discord Contributor roles are as follows:
 - 💙jbasari
 - 💙JerMej1s
 - 💙JohnCena
-- 🌀💙jules
+- 💙jules
 - 💙LordVader
 - 💙LoveOken
 - 💙MasterYiPony
@@ -151,7 +151,7 @@ Discord Contributor roles are as follows:
 - 💙stevengao
 - 💙straightleft
 - 💙Syr1nge
-- 🔰💙TheJustStopO
+- 💙TheJustStopO
 - 💙ThePenguinCo
 - 💙veggiemanz
 - 💙Vigasaurus
