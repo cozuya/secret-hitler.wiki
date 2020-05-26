@@ -209,8 +209,10 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 
 ### 🌟 AEM Hall of Fame 🌟 ###
 - benjamin172
+- 🌀Bruno
 - CayCay
 - 🔰💙cbell
+- 🌀Evan
 - 🌀jdudle3
 - 💙jules
 - 🔰Max
