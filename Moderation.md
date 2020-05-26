@@ -211,7 +211,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - benjamin172
 - CayCay
 - 🔰💙cbell
-- jdudle3
+- 🌀jdudle3
 - 💙jules
 - 🔰Max
 - 🔰moira
