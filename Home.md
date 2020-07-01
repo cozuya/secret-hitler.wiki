@@ -14,28 +14,72 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 
 >**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
-**The top 10 players of season 9 are:**
-  - rags009: 1992
-  - ChroIIo: 1942
-  - Scorcha: 1930
-  - NotFat: 1924
-  - ChillMedusa: 1899
-  - arteezy: 1886
-  - DanGheesling14: 1886
-  - olly97: 1882
-  - earring: 1854
-  - lucaanders: 1854
+**The top 10 players of season 10 are:**
+ - thijsdB: 2130
+ - imbapingu: 2026
+ - FinalManu: 2018
+ - GodMedusa: 1971
+ - Reich25: 1959
+ - DoubleAgent: 1945
+ - CowsAreCute: 1910
+ - KyleTheHill: 1910
+ - Mell0: 1907
+ - RyanLockwood: 1905
  
-**Thanks to our current Discord Nitro Boosters: Jay, MAKY, JBizzle, enokii, EvanMNJD, KingSwirly, corn ant, Shrauger, KyroKrypt, LameGod29, Rivstar, Scorcha, Wrath, annaherron, liberalist, Kvon, iounpaladin, and carlgauss and our past Nitro Boosters: Zillinz, moira, cayseron, LetsGoPitt, ray, AlbinoBlackHawk, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!**
+**Thanks to our current Discord Nitro Boosters: JBizzle, EvanMNJD, KingSwirly, corn ant, Shrauger, Scorcha, Starvon, annaherron, liberalist, Kvon, GodMedusa, Kashi and carlgauss and our past Nitro Boosters: Zillinz, moira, iounpaladin, cayseron, LameGod29, Rivstar, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!**
 ***
 
 # Changelog
+> ### *Version 1.7 released 7-1-2020*
+New Features:
+
+Emote Selector - emotes now work more similarly to other chat applications: you can type : (a colon) to bring up a list of emotes, and type more to filter down to specific emotes. You can use the arrow keys or mouse to select one and then press enter or tab to have it fill the chat input, or you can continue to type and it will filter that list down to match. All emotes have been changed - they all now start and end with : (a colon), and they are all lowercase.
+
+Practice Game Mode - a casual game mode (no stat/Elo changes), but gameplay rules are enforced. This allows for games just for fun, but with basic gameplay rules enforced. As a result, casual games now have no gameplay rules enforced.
+
+Timer UI Improvements - the timer in-game will be hidden by default, and will only show up in the last 15 seconds or if you click its button. Click the timer to hide it. There is also a new sound when 15 seconds are remaining.
+
+Terms of Use Version 1.5 - a new version of the Terms of Use has been published here.
+
+End-of-game Elo Reward Changes - the Elo calculation formula has changed slightly (nothing major, you likely won't even notice). Elo rewards at the end of the game are now sorted by role, and are more readable.
+
+Remake URLs have changed - remaking a game will no longer simply add "Remake" to the end of the URL, it will instead update a number. e.g. OriginalUID, OriginalUIDRemake1, OriginalUIDRemake2.
+
+Deck/Claim Information Customizations - you can now choose how deck and claim information is presented in your chat. The original way ('RRB' etc) is still the default, and available. However, you can now pick short ('FFL' etc) or full ('fascist, fascist, liberal' etc) as well.
+
+New Disable Observer Chat in-game-only option - observer chat has gained a new option to disable observer chat only during the game. You can still disable observer chat completely as well.
+
+Minor Changes:
+
+Fixed Multiple Discord Login Issues
+
+Fixed Multiple Minor Blind Mode Issues
+
+Changed the look of various pop-ups
+
+Added various error messages
+
+Various other bugs squashed
+***
 > ### *Version 1.6.7 released 1-25-2020*
 New feature: Player settable color theming. Check the settings page to change the color palettes.
 
 Multiple Bug Fixes and Improvements
 
 Multiple Moderation Improvements
+
+**The top 10 players of season 9 are:**
+
+ - rags009: 1992
+ - ChroIIo: 1942
+ - Scorcha: 1930
+ - NotFat: 1924
+ - ChillMedusa: 1899
+ - arteezy: 1886
+ - DanGheesling14: 1886
+ - olly97: 1882
+ - earring: 1854
+ - lucaanders: 1854
 ***
 > ### *Version 1.6.6 released 1-5-2020*
 Adds 10 New Emotes
