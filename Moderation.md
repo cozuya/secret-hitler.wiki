@@ -169,8 +169,8 @@ The additional tools that Editors have access to on site are listed below:
 - **Ban IP fragment (xxx.xxx or xxx.xxx.xxx) for 18 hours/one week** - Ban a selected IP fragment for the selected amount of time. Must use real, unobfuscated IP.
 
 --Roles--
-- **Remove Contributor Role**
-- **Promote to Contributor Role**
+- **Toggle Contributor Role**
+- **Toggle Tourney Mod Role**
 - **Remove Staff Role**
 - **Assign to Staff Role - AEM Alt**
 - **Promote to Staff Role - Trial Mod**
@@ -182,23 +182,24 @@ The additional tools that Editors have access to on site are listed below:
 - **Reset server (double click)**
 
 >## Being an Active Moderator
-In order to keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity, they may be subject to having their role revoked. This is to ensure all Moderators are actively helping the site and community, and to make room for those who wish to have the role of Moderator.
+In order to keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity, they may be subject to having their role revoked. This is to ensure all Moderators are actively helping the site and community and to make room for those who wish to have the role of Moderator.
 ***
 #### 📛Administrators:
 *Administrators are not mods.*
 - 📛coz 
 - 📛Stine 
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (11)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (12)**  
 **We only allow (at most) 20 active Moderators.**
 #### 🔰Editors (3): 
 - 🔰💙cbell
 - 🔰Max
 - 🔰moira
-#### 🌀Moderators (8):
+#### 🌀Moderators (9):
 - 🌀Anji
 - 🌀bellz
 - 🌀Bruno
 - 🌀carlgauss
+- 🌀Evan
 - 🌀jdudle3
 - 🌀Kashi
 - 🌀Scorcha
@@ -209,7 +210,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀Bruno
 - CayCay
 - 🔰💙cbell
-- Evan
+- 🌀Evan
 - 🌀jdudle3
 - 💙jules
 - 🔰Max
