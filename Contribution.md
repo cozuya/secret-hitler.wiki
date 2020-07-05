@@ -114,7 +114,7 @@ Discord Contributor roles are as follows:
 - 💙nth
 - 💙Vigasaurus
 
-#### 💙Contributors (42): 
+#### 💙Contributors (43): 
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
@@ -143,6 +143,7 @@ Discord Contributor roles are as follows:
 - 💙OuchYouHitMe
 - 💙PeeOnBus
 - 💙Petey
+- 💙rifleman
 - 💙Royal2000H
 - 💙RPYoshi1
 - 💙sethe
