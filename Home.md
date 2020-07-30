@@ -11,7 +11,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 > **Play the [Game!](https://secrethitler.io)**
 >
 > **Join us on [Discord!](https://discord.gg/secrethitlerio)**
-
+>
 >**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
 **The top 10 players of season 10 are:**
@@ -25,8 +25,22 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
  - KyleTheHill: 1910
  - Mell0: 1907
  - RyanLockwood: 1905
- 
-**Thanks to our current Discord Nitro Boosters: JBizzle, EvanMNJD, KingSwirly, corn ant, Shrauger, Scorcha, Starvon, annaherron, liberalist, Kvon, GodMedusa, Kashi, carlgauss, and Rivstar and our past Nitro Boosters: Zillinz, moira, iounpaladin, cayseron, LameGod29, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!**
+
+**Discord Nitro Boost Status: 12 Boosters**
+- JBizzle
+- evan
+- corn ant
+- Shrauger
+- anna
+- liberalist
+- Kvon
+- GodMedusa
+- Kashi
+- Rivstar
+- LameGod29
+- Zinnea
+
+**And thanks to our past Nitro Boosters:** carlgauss, Starvon, Scorcha, KingSwirly, Zillinz, moira, iounpaladin, cayseron, LameGod29, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
