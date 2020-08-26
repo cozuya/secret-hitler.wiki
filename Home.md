@@ -26,23 +26,19 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
  - Mell0: 1907
  - RyanLockwood: 1905
 
-**Discord Nitro Boost Status: 14 Boosters**
+**Discord Nitro Boost Status: 10 Boosters**
 - JBizzle
 - evan
 - corn ant
 - Shrauger
 - anna
-- liberalist
 - Kvon
 - GodMedusa
 - Kashi
-- Rivstar
 - LameGod29
-- Zinnea
 - Zillinz
-- Beyond2
 
-**And thanks to our past Nitro Boosters:** carlgauss, Starvon, Scorcha, KingSwirly, moira, iounpaladin, cayseron, LameGod29, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!
+**And thanks to our past Nitro Boosters:** Beyond2, Zinnea, Rivstar, liberalist, carlgauss, Starvon, Scorcha, KingSwirly, moira, iounpaladin, cayseron, LameGod29, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
