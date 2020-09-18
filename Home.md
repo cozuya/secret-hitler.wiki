@@ -31,14 +31,14 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - evan
 - corn ant
 - Shrauger
-- anna
 - Kvon
 - Kashi
 - LameGod29
 - Zillinz
 - Bruno
+- Day
 
-**And thanks to our past Nitro Boosters:** GodMedusa, Beyond2, Zinnea, Rivstar, liberalist, carlgauss, Starvon, Scorcha, KingSwirly, moira, iounpaladin, cayseron, LameGod29, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!
+**And thanks to our past Nitro Boosters:** anna, GodMedusa, Beyond2, Zinnea, Rivstar, liberalist, carlgauss, Starvon, Scorcha, KingSwirly, moira, iounpaladin, cayseron, LameGod29, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
