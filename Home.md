@@ -14,19 +14,19 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 >
 >**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
-**The top 10 players of season 10 are:**
- - thijsdB: 2130
- - imbapingu: 2026
- - FinalManu: 2018
- - GodMedusa: 1971
- - Reich25: 1959
- - DoubleAgent: 1945
- - CowsAreCute: 1910
- - KyleTheHill: 1910
- - Mell0: 1907
- - RyanLockwood: 1905
+**The top 10 players of season 11 are:**
+ - CuSith: 2071
+ - imbapingu: 2068
+ - Starkrush: 1983
+ - Moranki: 1976
+ - near1337: 1940
+ - SexGodMedusa: 1939
+ - 1on1: 1920
+ - SOOOOZE: 1907
+ - NotAnAlt7: 1903
+ - casdude: 1896
 
-**Discord Nitro Boost Status: 10 Boosters**
+**Discord Nitro Boost Status: 7 Boosters**
 - JBizzle
 - evan
 - corn ant
@@ -34,14 +34,23 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - Kashi
 - LameGod29
 - Zillinz
-- Bruno
-- Day
-- Daxi
 
-**And thanks to our past Nitro Boosters:** Kvon, anna, GodMedusa, Beyond2, Wrath, Rivstar, liberalist, carlgauss, Scorcha, KingSwirly, moira, iounpaladin, cayseron, LameGod29, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!
+**And thanks to our past Nitro Boosters:** Daxi, Day, Bruno, Kvon, anna, GodMedusa, Beyond2, Wrath, Rivstar, liberalist, carlgauss, Scorcha, KingSwirly, moira, iounpaladin, cayseron, LameGod29, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
+> ### *Version 1.7.1 released 10-1-2020*
+**New Features:**
+
+**Various New Emotes** - various contributors have graciously added many new emotes, check them all out!
+
+**Adds Keyboard Shortcuts to Replay Menu**
+
+**Adds new user-popup menu to allow better interaction with users**
+
+**Various bug fixes and minor visual changes**
+
+***
 > ### *Version 1.7 released 7-1-2020*
 **New Features:**
 
@@ -72,6 +81,19 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 **Added various error messages**
 
 **Various other bugs squashed**
+
+**The top 10 players of season 10 are:**
+ - thijsdB: 2130
+ - imbapingu: 2026
+ - FinalManu: 2018
+ - GodMedusa: 1971
+ - Reich25: 1959
+ - DoubleAgent: 1945
+ - CowsAreCute: 1910
+ - KyleTheHill: 1910
+ - Mell0: 1907
+ - RyanLockwood: 1905
+
 ***
 > ### *Version 1.6.7 released 1-25-2020*
 New feature: Player settable color theming. Check the settings page to change the color palettes.
