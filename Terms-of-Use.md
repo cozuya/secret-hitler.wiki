@@ -40,7 +40,6 @@ Anything not listed below is probably fine to use, provided there is no maliciou
 
 - Spamming.
 - Harassing or excessively attacking others.
-- Talking about a game as an observer (e.g., possible fascist lines) after a seated player asks you to stop.
 - Discussions in non-English, except for brief instances if there is no conflict with any other rule.
 - Engaging in excessive and unnecessary drama or unwarranted attention seeking/self-pity posts.
 - Impersonating a player -- impersonating a moderator will be treated more harshly.
@@ -107,6 +106,7 @@ These rules are mostly intended for ranked games. Practice games also follow the
   - Stating which role card you have (e.g., “old lady”).
   - Speaking on alt accounts while seated.
   - Talking about an ongoing no-chat game via general or other chat, while seated.
+  - Talking about a game as an observer (e.g., possible fascist lines) after a seated player asks you to stop.
   - Speaking in-game or sharing information in other public chats while dead.
 - Playing voice chat games if not every player is in the voice chat, unless "voice chat" is explicitly labeled in the room name.
 - Use of a non-English language, unless explicitly stated in the game room name
@@ -149,7 +149,7 @@ Suboptimal Plays|Twice|-|Once|Twice|
 Stalling|Twice|-|Twice|Twice|
 Multi-accounting|-|-|-|-|1st Offence
 Cheating|Once|-|-|Once|
-Unfair Influence / Tactics|3 Times|Once|Twice|Twice|
+Unfair Influence / Tactics|3 Times|Once****|Twice|Twice|
 Improper VC Game|3 Times|-|Once|Once|
 Non-English (in gameplay)|3 Times|Twice|Once|Once|
 Attempts to harm the site|||||1st Offence
@@ -159,6 +159,8 @@ Attempts to harm the site|||||1st Offence
 **18hr Timeout may include an IP timeout for same duration if deemed appropriate by mods.
 
 ***Accidental throws/suboptimal plays may receive warnings instead if deemed appropriate by mods.
+
+****Only for instances of threatening to leave an ongoing game over gameplay.
 
 ### Privacy
 Our privacy policy can be found [here](https://github.com/cozuya/secret-hitler/wiki/About-Secret-Hitler)
