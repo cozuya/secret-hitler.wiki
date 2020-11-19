@@ -199,7 +199,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀carlgauss
 - 🌀Evan
 - 🌀💙iounpaladin
-- 🌀jal74
+- 🌀Jal
 - 🌀Jay
 - 🌀jdudle3
 - 🌀Kvon
