@@ -107,9 +107,8 @@ Discord Contributor roles are as follows:
 #### 📛Owner:
 - 📛coz 
 
-#### Collaborators (5):
+#### Collaborators (4):
 - 🔰Bruno
-- 🔰💙cbell
 - 🔰Max
 - 💙nth
 - 💙Vigasaurus
@@ -121,7 +120,7 @@ Discord Contributor roles are as follows:
 - 💙banc
 - 💙boot
 - 💙bot/nth
-- 🔰💙cbell
+- 💙cbell
 - 💙conundrum 
 - 💙DFinn 
 - 💙goonbee
