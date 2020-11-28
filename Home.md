@@ -1,8 +1,5 @@
 ***
-### Due to recurring high-traffic, we offer a temporary server intended for private games with friends.
-**Enter [here](https://private.secrethitler.io/)!**
-
-_Note: This server is unmoderated, and does not support email, Discord, or GitHub sign-up features._
+### [private.secrethitler.io](https://private.secrethitler.io/) will be closing on the 1st of January 2021. We recommend transitioning to the main site if you haven't already.
 ***
 ![](https://secrethitler.io/images/banner-new.png)
 ### Play the hit board game in your browser! Always free and no ads.
