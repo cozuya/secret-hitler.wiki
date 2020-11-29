@@ -23,7 +23,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
  - SOOOOZE: 1907
  - NotAnAlt7: 1903
 
-**Discord Nitro Boost Status: 12 Boosters**
+**Discord Nitro Boost Status: 13 Boosters**
 - JBizzle
 - evan
 - corn ant
