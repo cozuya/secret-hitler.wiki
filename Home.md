@@ -36,6 +36,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - American233
 - Bruno
 - Neknobz
+- Anji
 
 **And thanks to our past Nitro Boosters:** LameGod29, Daxi, Day, anna, GodMedusa, Beyond2, Wrath, Rivstar, liberalist, carlgauss, Scorcha, KingSwirly, moira, iounpaladin, cayseron, Jay, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, jules, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
