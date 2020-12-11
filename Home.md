@@ -23,7 +23,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
  - SOOOOZE: 1907
  - NotAnAlt7: 1903
 
-**Discord Nitro Boost Status: 16 Boosters**
+**Discord Nitro Boost Status: 15 Boosters**
 - JBizzle
 - evan
 - corn ant
@@ -33,7 +33,6 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - secretwoa
 - SadNixon
 - Kvon
-- American233
 - Bruno
 - Neknobz
 - Anji
@@ -41,10 +40,31 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - olivier
 - Jay
 
-**And thanks to our past Nitro Boosters:** LameGod29, Daxi, Day, anna, GodMedusa, Beyond2, Wrath, Rivstar, liberalist, carlgauss, Scorcha, KingSwirly, moira, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
+**And thanks to our past Nitro Boosters:** American223, LameGod29, Daxi, Day, anna, GodMedusa, Beyond2, Wrath, Rivstar, liberalist, carlgauss, Scorcha, KingSwirly, moira, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
+> ### *Version 1.7.2 released 12-8-2020*
+**New Features:**
+
+**Adds Keyboard Shortcuts to Games** - 1/2/3 for discarding a card as president, 1/2 for playing a card as chancellor, and j/n for voting "ja" or "nein" on a government. A 2s delay is applied to prevent accidental card selections, and is optionally applied to voting. These shortcuts are disabled by default; enable them in your game settings.
+
+**Execution Confirmation Menu** - a popup to confirm your shot in-game, to prevent trigger slips, is now present (can be disabled in settings)
+
+**Reverse Investigation in Replays** - reverse investigation now properly displays in replays
+
+**Minor Changes:**
+
+**Adds Merriweather font**
+
+**Practice games no longer count towards profile winrate**
+
+**Various bug fixes and minor visual changes**
+
+**Various new emotes**
+
+**Various moderation improvements**
+***
 > ### *Version 1.7.1 released 10-1-2020*
 **New Features:**
 
