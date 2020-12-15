@@ -107,7 +107,8 @@ Discord Contributor roles are as follows:
 #### 📛Owner:
 - 📛coz 
 
-#### Collaborators (4):
+#### Collaborators (5):
+- 🔰Anji
 - 🔰Bruno
 - 🔰Max
 - 💙nth
