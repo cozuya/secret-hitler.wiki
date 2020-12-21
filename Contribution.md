@@ -107,10 +107,11 @@ Discord Contributor roles are as follows:
 #### 📛Owner:
 - 📛coz 
 
-#### Collaborators (5):
+#### Collaborators (6):
 - 🔰Anji
 - 🔰Bruno
 - 🔰Max
+- 🔰moira
 - 💙nth
 - 💙Vigasaurus
 
@@ -140,7 +141,7 @@ Discord Contributor roles are as follows:
 - 💙LordVader
 - 💙LoveOken
 - 💙MasterYiPony
-- 💙moira
+- 🔰💙moira
 - 💙OuchYouHitMe
 - 💙PeeOnBus
 - 💙Petey
