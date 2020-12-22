@@ -194,7 +194,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🔰Anji
 - 🔰Bruno
 - 🔰Max
-- 🔰moira
+- 🔰💙moira
 #### 🌀Moderators (11):
 - 🌀carlgauss
 - 🌀Evan
