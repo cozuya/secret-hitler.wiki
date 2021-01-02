@@ -9,12 +9,14 @@ Most violations will be addressed with a Warning > Timeout > Ban protocol, unles
 
 Any malicious activity (e.g., trying to crash the site) or attempts to intentionally subvert rules using gaps in rulings or loopholes will be considered breaking the rules.
 
-To request mod assistance you may ping @Moderator in the #mod-support channel of our Discord server. While seated in game, you may also ping @mod followed by a space and the message (e.g., @mod 6 is afk), or you may report a player directly by double-clicking their user name and filling out the report modal.
+Any usage of bots that automate actions or chats is not allowed unless approved by the Admin/Editors.
+
+To request mod assistance you may ping @Moderator in the #mod-support channel of our Discord server. While seated in game, you may also ping @mod followed by a space and the message (e.g., @mod 6 is afk), or you may report a player directly by clicking their username and then clicking the Report button and filling out the report modal.
 
 ### Language and Behavior
 These rules apply to ranked, practice, casual, and custom games. Unlisted games will not follow any of these rules unless the link is shared publicly.
 
-These rules also apply to game room names, even if the room is private. Forbidden room names will be reset and their creating users will be warned.
+These rules also apply to game room names, even if the room is private. Forbidden room names will be reset and appropriate action will be taken.
 
 Anything not listed below is probably fine to use, provided there is no malicious intent or spam.
 
@@ -22,23 +24,21 @@ Anything not listed below is probably fine to use, provided there is no maliciou
 
 - Hate speech
   - Anything racist, sexist, homophobic, transphobic, anti-specific-religion, or anti-atheism.
-  - Anything ableist or derogatory to people with disablities, when excessively insulting a player.
+  - Anything ableist or derogatory to people with disabilities, when excessively insulting a player.
 - Excessive sexual content.
 - Posting links to anything harmful or NSFW.
-- Encouraging/glorifying self-harm or harm of others, including malicious, directed use of "die", "kys", etc.
+- Encouraging/glorifying harm or self-harm of others, including malicious, directed use of "die", "kys", etc. [please seek help from a professional or the authorities.](https://en.wikipedia.org/wiki/List_of_suicide_crisis_lines)
 
 **Explicitly Forbidden Words:**
 
 - N word -- likely ban on sight
-- "Faggot" -- clearly homophobic use will be treated under forbidden language rules.
-- "Ape" or similar, when excessively insulting a player -- clearly racist use will be treated under forbidden language rules.
+- F Slur -- likely timeout on sight
 - "Retard"
-- "Cunt" 
 - Words that are equivalent to those listed above (e.g., "libtard" for "retard").
 
 **Forbidden behavior:**
 
-- Spamming.
+- Spamming - sending the same or similar messages repetitively such that it prevents or hinders discussion (including copypastas).
 - Harassing or excessively attacking others.
 - Discussions in non-English, except for brief instances if there is no conflict with any other rule.
 - Engaging in excessive and unnecessary drama or unwarranted attention seeking/self-pity posts.
@@ -80,7 +80,7 @@ In some cases, a player is allowed to leave an active game without punishment. A
 - they don't want to play the selected mode (meta is not a game mode),
 - there is a seated player they have blacklisted.
 
-For any emergency situations, a player's leave may be excused if they inform a mod before their next game and within a reasonable timeframe.
+For any emergency situations, a player's leave may be excused **if they inform a mod before their next game and within a reasonable timeframe.**
 
 **Ragequits**
 
@@ -94,6 +94,8 @@ These rules are mostly intended for ranked games. Practice games also follow the
 - Intentionally playing to lose (gamethrowing).
 - Intentional suboptimal play, unless non-maliciously in a practice game.
 - Stalling when the majority of players are decided on a play and are asking to move on.
+-Playing voice chat games if not every player is in the voice chat, unless "voice chat" is explicitly labeled in the room name.
+-Use of a non-English language, unless explicitly stated in the game room name
 - Cheating
   - Multi-accounting/rigging -- ban on first offence.
   - Showing private information (e.g., screenshot of cards or role).
@@ -104,19 +106,20 @@ These rules are mostly intended for ranked games. Practice games also follow the
   - Fake ragequitting/loss dodging/refusing to play -- 6 hour timeout if about gameplay.
   - Threatening ragequit/loss dodge/refusal to play -- 1 hour timeout if about gameplay.
   - Stating which role card you have (e.g., “old lady”).
-  - Speaking on alt accounts while seated.
   - Talking about an ongoing no-chat game via general or other chat, while seated.
-  - Talking about a game as an observer (e.g., possible fascist lines) after a seated player asks you to stop.
   - Speaking in-game or sharing information in other public chats while dead.
-- Playing voice chat games if not every player is in the voice chat, unless "voice chat" is explicitly labeled in the room name.
-- Use of a non-English language, unless explicitly stated in the game room name
+- **The two rules below are punished the same way Unfair Influences/Tactics would be, but won't cause a game to be remade and will be considered separately from unfair influence instances:**
+  - Speaking on alt accounts while seated.
+  - Talking about a game as an observer ( eg., possible fascist lines) after a seated player asks you to stop.
 
-**Lying as liberal may be treated as a violation, unless it benefits your team. Examples of when to lie as liberal (not a complete list):**
+**Lying as liberal may be treated as a violation, unless it benefits your team. Any conflicts (e.g., BRR vs RR) started by a liberal must be resolved before the next government, unless you can prove it is beneficial to maintain it. However, lies in general should be resolved by the time the deck ends, or when hitler zone starts.**
+
+**Examples of when to lie as liberal (not a complete list):**
 
 - Claiming BBR when receiving BBB (discourages fascists from discarding blues).
 - Claiming BR when receiving BB (testing to see if hitler is president).
 - Claiming a liberal is fascist on investigation (fake conflicting to get reactions).
-- Any conflicts (e.g., BRR vs RR) started by a liberal must be resolved before the next government, unless you can prove it is beneficial to maintain it. However, lies in general should be resolved by the time the deck ends, or when hitler zone starts.
+- Discarding blue policies to attain powers or give powers to a president, provided that the actual cards are claimed and the intention is made clear to the table.
 
 **The following is permitted:**
 
