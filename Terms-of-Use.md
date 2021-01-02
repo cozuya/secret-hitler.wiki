@@ -27,7 +27,7 @@ Anything not listed below is probably fine to use, provided there is no maliciou
   - Anything ableist or derogatory to people with disabilities, when excessively insulting a player.
 - Excessive sexual content.
 - Posting links to anything harmful or NSFW.
-- Encouraging/glorifying harm or self-harm of others, including malicious, directed use of "die", "kys", etc. [please seek help from a professional or the authorities.](https://en.wikipedia.org/wiki/List_of_suicide_crisis_lines)
+- Encouraging/glorifying harm or self-harm of others, including malicious, directed use of "die", "kys", etc. If you or someone you know is at risk of self-harm, [please seek help from a professional or the authorities.](https://en.wikipedia.org/wiki/List_of_suicide_crisis_lines)
 
 **Explicitly Forbidden Words:**
 
@@ -75,7 +75,7 @@ AFK penalties increase based on the number of AFKs a player has within the 24 ho
 
 Any player found to be AFK'ing too frequently, but not being banned by the procedure, may still end up banned.
 
-In some cases, a player is allowed to leave an active game without punishment. Aside from leaving due to IRL emergencies, a player may leave before the first election is voted on if...
+In some cases, a player is allowed to leave an active game without punishment. Aside from leaving due to IRL emergencies, a player may leave **before the first election is voted on** if...
 - they don't have time to play,
 - they don't want to play the selected mode (meta is not a game mode),
 - there is a seated player they have blacklisted.
@@ -92,16 +92,18 @@ These rules are mostly intended for ranked games. Practice games also follow the
 **The following is not permitted:**
 
 - Intentionally playing to lose (gamethrowing).
-- Intentional suboptimal play, unless non-maliciously in a practice game.
+- Intentional suboptimal play (e.g., spite-playing, outing lines without intention to lose), unless non-maliciously in a practice game.
 - Stalling when the majority of players are decided on a play and are asking to move on.
--Playing voice chat games if not every player is in the voice chat, unless "voice chat" is explicitly labeled in the room name.
--Use of a non-English language, unless explicitly stated in the game room name
+- Playing voice chat games if not every player is in the voice chat, unless "voice chat" is explicitly labeled in the room name.
+- Use of a non-English language, unless explicitly stated in the game room name.
 - Cheating
   - Multi-accounting/rigging -- ban on first offence.
   - Showing private information (e.g., screenshot of cards or role).
   - Privately communicating game-related information to another player (including phrases with hidden meanings).
 - Unfair Influence/Tactics (game may be remade if players believe game was unfairly influenced)
   - Using tactics not possible in person (e.g., claiming misclick on card selection or on shot. This does not include correcting misclaims.)
+  - Making promises to players if they play to certain goals (e.g., buying votes).
+  - Using code phrases to influence specific people (e.g., pinky promises).
   - Abuse of game systems/features to influence players (e.g., blacklist mentions, threatening mod intervention, saying you will delete your account if you're lying).
   - Fake ragequitting/loss dodging/refusing to play -- 6 hour timeout if about gameplay.
   - Threatening ragequit/loss dodge/refusal to play -- 1 hour timeout if about gameplay.
@@ -128,7 +130,7 @@ These rules are mostly intended for ranked games. Practice games also follow the
 - Having a discussion on what to do, even if it takes a long time, unless this conflicts with the stalling rule.
 
 ### Disclaimer
-Moderators reserve the right to interpret this ruleset and determine what conduct is considered to be a violation. If a Moderator asks that you not do something, continuing such action may be punishable. All moderative actions are taken as a team and all moderative actions taken are open to peer-review and discussion amongst the team, so as to prevent biased, rushed, or inconsistent actions. If you believe you have been unfairly punished, please calmly contact @Moderator in the #mod-support channel of our Discord server.
+**Moderators reserve the right to interpret this ruleset and determine what conduct is considered to be a violation. If a Moderator asks that you not do something, continuing such action may be punishable.** All moderative actions are taken as a team and all moderative actions taken are open to peer-review and discussion amongst the team, so as to prevent biased, rushed, or inconsistent actions. If you believe you have been unfairly punished, please calmly contact @Moderator in the #mod-support channel of our Discord server.
 
 <ins>**Moderative Actions**</ins>
 
@@ -142,6 +144,7 @@ Offense|Warning|1hr*|6hr|18hr**|Ban
 :---:|:---:|:---:|:---:|:---:|:---:
 Doxxing|Twice|-|Once|Once|Immediately if extreme
 N-Word|-|-|-|1st Offence|1st / 2nd offence
+F-Slur|-|-|Once|Twice|
 Forbidden Language|Twice|-|Once|Once|
 Forbidden Words|Twice|-|Twice|Twice|
 Forbidden Behavior|3 Times|Twice|Twice|Twice|
