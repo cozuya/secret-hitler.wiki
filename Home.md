@@ -11,17 +11,17 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 >
 >**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
-**The top 10 players of season 11 are:**
- - CuSith: 2071
- - imbapingu: 2068
- - Starkrush: 1983
- - Ohrami2: 1980
- - Moranki: 1976
- - near1337: 1940
- - SexGodMedusa: 1939
- - 1on1: 1920
- - SOOOOZE: 1907
- - NotAnAlt7: 1903
+**The top 10 players of season 12 are:**
+ - pinguREFORMED: 2150
+ - Mell0: 2046
+ - Ohrami2: 2016
+ - DaddyRiddler: 1974
+ - thijsdb: 1968
+ - LyingLizard: 1935
+ - Freekin: 1930
+ - NotKexhiluz: 1929
+ - RichRobby: 1913
+ - CucuOnly: 1912
 
 **Discord Nitro Boost Status: 17 Boosters**
 - moira
@@ -46,6 +46,62 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 ***
 
 # Changelog
+> ### *Version 1.7.3 released 1-2-2021*
+**New Features:**
+
+**Adds card-based claim menu with order claiming for peek to change to the new format, the order-claiming is only available in the new mode for now.**
+
+**Adds @mod pings to general chat - Please still use in-game pings for game-specific issues, when applicable.**
+
+**Minor Changes:**
+
+**Removes Google Analytics in favor or more privacy-friendly**
+
+**Custom games now correctly don't count towards winrate**
+
+**Fixes execution verification modal**
+
+**Various new Emotes**
+
+**Various moderation changes**
+
+**Various changes to routing**
+
+**The top 10 players of season 12 are:**
+ - pinguREFORMED: 2150
+ - Mell0: 2046
+ - Ohrami2: 2016
+ - DaddyRiddler: 1974
+ - thijsdb: 1968
+ - LyingLizard: 1935
+ - Freekin: 1930
+ - NotKexhiluz: 1929
+ - RichRobby: 1913
+ - CucuOnly: 1912
+
+> ### *Version 1.7.1 released 10-1-2020* 
+**New Features:**
+
+**Various New Emotes - various contributors have graciously added many new emotes, check them all out!**
+
+**Adds Keyboard Shortcuts to Replay Menu**
+
+**Adds new user-popup menu to allow better interaction with users**
+
+**Various bug fixes and minor visual changes**
+
+**The top 10 players of season 11 are:**
+ - CuSith: 2071
+ - imbapingu: 2068
+ - Starkrush: 1983
+ - Ohrami2: 1980
+ - Moranki: 1976
+ - near1337: 1940
+ - SexGodMedusa: 1939
+ - 1on1: 1920
+ - SOOOOZE: 1907
+ - NotAnAlt7: 1903
+
 > ### *Version 1.7.2 released 12-8-2020*
 **New Features:**
 
