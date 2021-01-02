@@ -111,7 +111,7 @@ Discord Contributor roles are as follows:
 - 🔰Anji
 - 🔰Bruno
 - 🔰Max
-- 🔰moira
+- 🔰💙moira
 - 💙nth
 - 📛💙Vig
 
