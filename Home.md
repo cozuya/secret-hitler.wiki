@@ -1,5 +1,5 @@
 ***
-### [private.secrethitler.io](https://private.secrethitler.io/) will be closing on the 1st of January 2021. We recommend transitioning to the main site if you haven't already.
+#### The [private-only game server](https://private.secrethitler.io/) is now closed. Please transition to the [main site](https://secrethitler.io) if you haven't already.
 ***
 ![](https://secrethitler.io/images/banner-new.png)
 ### Play the hit board game in your browser! Always free and no ads.
