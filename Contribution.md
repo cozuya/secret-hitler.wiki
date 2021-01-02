@@ -113,7 +113,7 @@ Discord Contributor roles are as follows:
 - 🔰Max
 - 🔰moira
 - 💙nth
-- 💙Vigasaurus
+- 📛💙Vig
 
 #### 💙Contributors (45):
 - 💙ArtiePendrag
@@ -157,7 +157,7 @@ Discord Contributor roles are as follows:
 - 💙TheJustStopO
 - 💙ThePenguinCo
 - 💙veggiemanz
-- 💙Vigasaurus
+- 📛💙Vig
 - 💙voldemort
 - 💙Wi1son
 - 💙0x696c4f
