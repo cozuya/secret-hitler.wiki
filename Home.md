@@ -79,29 +79,6 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
  - RichRobby: 1913
  - CucuOnly: 1912
 
-> ### *Version 1.7.1 released 10-1-2020* 
-**New Features:**
-
-**Various New Emotes - various contributors have graciously added many new emotes, check them all out!**
-
-**Adds Keyboard Shortcuts to Replay Menu**
-
-**Adds new user-popup menu to allow better interaction with users**
-
-**Various bug fixes and minor visual changes**
-
-**The top 10 players of season 11 are:**
- - CuSith: 2071
- - imbapingu: 2068
- - Starkrush: 1983
- - Ohrami2: 1980
- - Moranki: 1976
- - near1337: 1940
- - SexGodMedusa: 1939
- - 1on1: 1920
- - SOOOOZE: 1907
- - NotAnAlt7: 1903
-
 > ### *Version 1.7.2 released 12-8-2020*
 **New Features:**
 
@@ -133,6 +110,18 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 **Adds new user-popup menu to allow better interaction with users**
 
 **Various bug fixes and minor visual changes**
+
+**The top 10 players of season 11 are:**
+ - CuSith: 2071
+ - imbapingu: 2068
+ - Starkrush: 1983
+ - Ohrami2: 1980
+ - Moranki: 1976
+ - near1337: 1940
+ - SexGodMedusa: 1939
+ - 1on1: 1920
+ - SOOOOZE: 1907
+ - NotAnAlt7: 1903
 
 ***
 > ### *Version 1.7 released 7-1-2020*
