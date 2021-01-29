@@ -107,15 +107,14 @@ Discord Contributor roles are as follows:
 #### 📛Owner:
 - 📛coz 
 
-#### Collaborators (6):
+#### Collaborators (5):
 - 🔰Anji
 - 🔰Bruno
-- 🔰Max
 - 🔰💙moira
 - 💙nth
 - 📛💙Vig
 
-#### 💙Contributors (45):
+#### 💙Contributors (44):
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
@@ -127,7 +126,6 @@ Discord Contributor roles are as follows:
 - 💙DFinn 
 - 💙goonbee
 - 💙gw12346
-- 💙Hellblaze
 - 💙Hexicube
 - 💙Iconic
 - 💙Idrissa
