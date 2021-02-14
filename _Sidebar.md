@@ -11,6 +11,9 @@
 **[The Comprehensive Secret Hitler Guide](https://github.com/cozuya/secret-hitler/wiki/The-Comprehensive-Secret-Hitler-Guide)**
 - Guide contributed by Iconic.
 
+**[Fascist Guide](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide)**
+- Guide contributed by djderie.
+
 **[Terms of Use](https://github.com/cozuya/secret-hitler/wiki/Terms-of-Use)**
 - Secret Hitler IO's Terms of Use.
 
