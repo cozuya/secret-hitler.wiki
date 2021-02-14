@@ -16,35 +16,37 @@ This guide is written for anyone who wants to improve their game as a fascist, o
 
 ## Table of Contents
 
-- [secrethitler-guide](https://github.com/realDerekTan/secrethitler-guide#secrethitler-guide)
-  - [What is it?](https://github.com/realDerekTan/secrethitler-guide#what-is-it)
-  - [Why use it?](https://github.com/realDerekTan/secrethitler-guide#why-use-it)
-  - [Who is this guide for?](https://github.com/realDerekTan/secrethitler-guide#who-is-this-guide-for)
-  - [Table of Contents](https://github.com/realDerekTan/secrethitler-guide#table-of-contents)
-  - [Definitions](https://github.com/realDerekTan/secrethitler-guide#definitions)
-  - [General Advice](https://github.com/realDerekTan/secrethitler-guide#general-advice)
-  - [Objectives of a Fascist](https://github.com/realDerekTan/secrethitler-guide#objectives-of-a-fascist)
-  - [Making Suboptimal Plays](https://github.com/realDerekTan/secrethitler-guide#making-suboptimal-plays)
-  - [Playing the Meta](https://github.com/realDerekTan/secrethitler-guide#playing-the-meta)
-  - [Playing Blues vs Playing Reds](https://github.com/realDerekTan/secrethitler-guide#playing-blues-vs-playing-reds)
-  - [When to Safely Drop Blues](https://github.com/realDerekTan/secrethitler-guide#when-to-safely-drop-blues)
-  - [How to Play as Hitler](https://github.com/realDerekTan/secrethitler-guide#how-to-play-as-hitler)
-  - [Strategic conflicting (silent drop vs card conf vs inv conf)](https://github.com/realDerekTan/secrethitler-guide#strategic-conflicting-silent-drop-vs-card-conf-vs-inv-conf)
-  - [What to do on inv](https://github.com/realDerekTan/secrethitler-guide#what-to-do-on-inv)
-  - [Cucu](https://github.com/realDerekTan/secrethitler-guide#cucu)
-  - [What to do on SE](https://github.com/realDerekTan/secrethitler-guide#what-to-do-on-se)
-  - [What to do if you get the gun](https://github.com/realDerekTan/secrethitler-guide#what-to-do-if-you-get-the-gun)
-  - [How to get away with murder (i.e. killing a lib)](https://github.com/realDerekTan/secrethitler-guide#how-to-get-away-with-murder-ie-killing-a-lib)
-  - [Strategic outing](https://github.com/realDerekTan/secrethitler-guide#strategic-outing)
-  - [What to do in a 3v3](https://github.com/realDerekTan/secrethitler-guide#what-to-do-in-a-3v3)
-  - [What to do in a 3v2 (fascist majority)](https://github.com/realDerekTan/secrethitler-guide#what-to-do-in-a-3v2-fascist-majority)
-  - [How to trick libs into thinking you're liberal (how not to out)](https://github.com/realDerekTan/secrethitler-guide#how-to-trick-libs-into-thinking-youre-liberal-how-not-to-out)
-  - [Other fascist strategies](https://github.com/realDerekTan/secrethitler-guide#other-fascist-strategies)
-  - [Things to avoid doing](https://github.com/realDerekTan/secrethitler-guide#things-to-avoid-doing)
-  - [Learning to accept defeat](https://github.com/realDerekTan/secrethitler-guide#learning-to-accept-defeat)
-  - [Final Words](https://github.com/realDerekTan/secrethitler-guide#final-words)
-  - [Additional Resources](https://github.com/realDerekTan/secrethitler-guide#additional-resources)
-  - [Acknowledgements](https://github.com/realDerekTan/secrethitler-guide#acknowledgements)
+- [Fascist-guide](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide)
+  - [What is it?](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#what-is-it)
+  - [Why use it?](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#why-use-it)
+  - [Who is this guide for?](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#who-is-this-guide-for)
+  - [Table of Contents](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#table-of-contents)
+  - [Definitions](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#definitions)
+  - [General Advice](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#general-advice)
+  - [Objectives of a Fascist](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#objectives-of-a-fascist)
+  - [Making Controversial Plays](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#making-controversial-plays)
+  - [Playing the Meta](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#playing-the-meta)
+  - [Playing Blues vs Playing Reds](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#playing-blues-vs-playing-reds)
+  - [When to Safely Drop Blues](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#when-to-safely-drop-blues)
+  - [How to Play as Hitler](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#how-to-play-as-hitler)
+  - [Strategic conflicting (silent drop vs card conf vs inv conf)](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#strategic-conflicting-silent-drop-vs-card-conf-vs-inv-conf)
+  - [What to do on inv](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#what-to-do-on-inv)
+  - [Cucu](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#cucu)
+  - [What to do on SE](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#what-to-do-on-se)
+  - [What to do if you get the gun](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#what-to-do-if-you-get-the-gun)
+  - [How to get away with murder (i.e. killing a lib)](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#how-to-get-away-with-murder-ie-killing-a-lib)
+  - [Strategic outing](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#strategic-outing)
+  - [What to do in a 3v3](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#what-to-do-in-a-3v3)
+  - [What to do in a 3v2 (fascist majority)](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#what-to-do-in-a-3v2-fascist-majority)
+  - [How to trick libs into thinking you're liberal (how not to out)](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#how-to-trick-libs-into-thinking-youre-liberal-how-not-to-out)
+  - [Other fascist strategies](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#other-fascist-strategies)
+  - [Things to do as both roles](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#things-to-do-as-both-roles)
+  - [Things to avoid doing](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#things-to-avoid-doing)
+  - [Learning to accept defeat](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#learning-to-accept-defeat)
+  - [Final Words](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#final-words)
+  - [Additional Resources](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#additional-resources)
+  - [Acknowledgements](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#acknowledgements)
+  - [Additional Tips From Scorcha](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#additional-tips-from-scorcha)
 
 ## Definitions
 
@@ -257,7 +259,7 @@ A fun meta that I personally enjoy playing is called the for/against meta. You f
 
 ## Playing Blues vs Playing Reds
 
-At the start of the game, as a regular fascist you will know what the lines are. You then immediately need to calculate what your win condition is, and formulate a plan to proceed. If you're Hitler, just play blues whenever you can. Refer to the [How to Play as Hitler](https://github.com/realDerekTan/secrethitler-guide#how-to-play-as-hitler) section for more guidance. And also, always play blues early with your co-fas if you're in gov together. An RRR or conf does no good, as it freezes both of you out of the game.
+At the start of the game, as a regular fascist you will know what the lines are. You then immediately need to calculate what your win condition is, and formulate a plan to proceed. If you're Hitler, just play blues whenever you can. Refer to the [How to Play as Hitler](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#how-to-play-as-hitler) section for more guidance. And also, always play blues early with your co-fas if you're in gov together. An RRR or conf does no good, as it freezes both of you out of the game.
 
 Generally, this is the rule of thumb for the most popular 1526 meta. It is assumed that you are fascist and seated in 1526, as 347 do not get to play in the early game.
 
@@ -333,7 +335,7 @@ Note: If you silent dropped on RRB to get the SE, you cannot claim RRR on the bo
 
 Inexperienced Hitlers are often afraid to ask for the SE, since they have to be elected chancellor to win instantly. Getting the SE, although beneficial, does not end the game immediately. However, you should still campaign for SE nonetheless, a majority of games are still won through Hitler getting the SE, even if a heil doesn't happen. Remember that getting the SE as Hitler is still a fascist with a potential gun! Your co-fascists will very likely support you if you are a valid candidate for the SE, and if two other players support you, you are very likely to get the SE. If you manage to trick a liberal into supporting you, then you immediately get the SE because you + the liberal + your 2 co-fas means 4 people support your gov. Golden rule applies, and you get a passing gov!
 
-The reasons behind this: If you get the SE, you get a passing gov. That means you will get the gun (execution power) 90% of the time because you will drop the blue unless you draw RBB. Therefore, you have a great opportunity to equalize the game by killing a lib and having a 3v3. Usually when you get the gun, your fascists will tell you their identities, and you will then TD the game, as you have enough votes to block any gov from passing. This results in great winning chances for you, as will be discussed in a later section, [What to do in a 3v3](https://github.com/realDerekTan/secrethitler-guide#what-to-do-in-a-3v3). If your teammates find out you're about to shoot one of them, they will also out and tell you who to shoot. Either way, very good odds in your favour. Always remember, the first person that outs to you is almost certainly your fascist. Do not be stupid and shoot that person, because once liberals realize that lines are outed, the liberals will spam chat and claim to be your fascist in order to trick you. Just remember that if they out to you, they know your identity as Hitler. They are your FASCIST. The sure way to guarantee killing a liberal is to wait for multiple people to out, and kill the players excluded from both lines, as they are confirmed liberals.
+The reasons behind this: If you get the SE, you get a passing gov. That means you will get the gun (execution power) 90% of the time because you will drop the blue unless you draw RBB. Therefore, you have a great opportunity to equalize the game by killing a lib and having a 3v3. Usually when you get the gun, your fascists will tell you their identities, and you will then TD the game, as you have enough votes to block any gov from passing. This results in great winning chances for you, as will be discussed in a later section, [What to do in a 3v3](https://github.com/cozuya/secret-hitler/wiki/Fascist-Guide#what-to-do-in-a-3v3). If your teammates find out you're about to shoot one of them, they will also out and tell you who to shoot. Either way, very good odds in your favour. Always remember, the first person that outs to you is almost certainly your fascist. Do not be stupid and shoot that person, because once liberals realize that lines are outed, the liberals will spam chat and claim to be your fascist in order to trick you. Just remember that if they out to you, they know your identity as Hitler. They are your FASCIST. The sure way to guarantee killing a liberal is to wait for multiple people to out, and kill the players excluded from both lines, as they are confirmed liberals.
 
 There have been occasions where the Hitler gambit has been attempted. It happens when Hitler gets the gun, and a liberal outs themselves to Hitler, claiming to be their fascist to trick Hitler into shooting his own fascist.
 
