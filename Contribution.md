@@ -114,7 +114,7 @@ Discord Contributor roles are as follows:
 - 💙nth
 - 📛💙Vig
 
-#### 💙Contributors (44):
+#### 💙Contributors (45):
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
@@ -124,6 +124,7 @@ Discord Contributor roles are as follows:
 - 💙cbell
 - 💙conundrum 
 - 💙DFinn 
+- 💙djdairy
 - 💙goonbee
 - 💙gw12346
 - 💙Hexicube
