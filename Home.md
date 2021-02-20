@@ -51,14 +51,25 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 ***
 
 # Changelog
+> ### Version 1.7.4 released 2-12-2021
+_**New Features:**_
+
+**New Valentines themed banner and role cards - Thanks to jules and Kvon for these! Hopefully we can keep them coming for other seasonal events.**
+
+**Emote Only games - Emote only games are here! Enable them in your casual or custom games to only allow chats to use emotes.**
+
+**Crispy HD Emotes + Lots of new/reworked emotes - Thanks to jules and rifleman for all the work on these, you can now use lots of upgraded, improved, and new emotes, with more on the way!**
+
+**Send feedback from site directly - you can now send semi-anonymous feedback requests directly from the site header - ToU still applies, of course.**
+
 > ### *Version 1.7.3 released 1-2-2021*
-**New Features:**
+_**New Features:**_
 
 **Adds card-based claim menu with order claiming for peek to change to the new format, the order-claiming is only available in the new mode for now.**
 
 **Adds @mod pings to general chat - Please still use in-game pings for game-specific issues, when applicable.**
 
-**Minor Changes:**
+_**Minor Changes:**_
 
 **Removes Google Analytics in favor of more privacy-friendly [Plausible Analytics](https://plausible.io/)**
 
@@ -85,7 +96,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
  - CucuOnly: 1912
 
 > ### *Version 1.7.2 released 12-8-2020*
-**New Features:**
+_**New Features:**_
 
 **Adds Keyboard Shortcuts to Games** - 1/2/3 for discarding a card as president, 1/2 for playing a card as chancellor, and j/n for voting "ja" or "nein" on a government. A 2s delay is applied to prevent accidental card selections, and is optionally applied to voting. These shortcuts are disabled by default; enable them in your game settings.
 
@@ -93,7 +104,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 
 **Reverse Investigation in Replays** - reverse investigation now properly displays in replays
 
-**Minor Changes:**
+_**Minor Changes:**_
 
 **Adds Merriweather font**
 
@@ -106,7 +117,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 **Various moderation improvements**
 ***
 > ### *Version 1.7.1 released 10-1-2020*
-**New Features:**
+_**New Features:**_
 
 **Various New Emotes** - various contributors have graciously added many new emotes, check them all out!
 
@@ -130,7 +141,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 
 ***
 > ### *Version 1.7 released 7-1-2020*
-**New Features:**
+_**New Features:**_
 
 **Emote Selector** - emotes now work more similarly to other chat applications: you can type : (a colon) to bring up a list of emotes, and type more to filter down to specific emotes. You can use the arrow keys or mouse to select one and then press enter or tab to have it fill the chat input, or you can continue to type and it will filter that list down to match. All emotes have been changed - they all now start and end with : (a colon), and they are all lowercase.
 
@@ -148,7 +159,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 
 **New Disable Observer Chat in-game-only option** - observer chat has gained a new option to disable observer chat only during the game. You can still disable observer chat completely as well.
 
-**Minor Changes:**
+_**Minor Changes:**_
 
 **Fixed Multiple Discord Login Issues**
 
