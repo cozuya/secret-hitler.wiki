@@ -8,7 +8,7 @@ Need support or have questions about moderation? Please use the #mod-support cha
 
 Want to [contribute](https://github.com/cozuya/secret-hitler/blob/master/CONTRIBUTING.md) to this open source product?  Check out the github page and issues - any accepted [pull request](https://github.com/cozuya/secret-hitler/pulls) will get you a special color for your username!
 
-Application designed and developed from the board game by [Chris Ozols](http://www.TwoLongOs.com/), with continuing admin and development support by [Vignesh Joglekar](https://vigneshjoglekar.com/). Source code available at [github](https://github.com/cozuya/secret-hitler). Bugs/issues?  Use our discord, or [open a github issue](https://github.com/cozuya/secret-hitler/issues).
+Application designed and developed from the board game by [Chris Ozols](http://www.TwoLongOs.com/), with continuing admin and development support by [Vignesh Joglekar](https://vigneshjoglekar.com?utm_medium=plug&utm_source=sh.io-wiki). Source code available at [github](https://github.com/cozuya/secret-hitler). Bugs/issues?  Use our discord, or [open a github issue](https://github.com/cozuya/secret-hitler/issues).
 
 Important note: this site and code is not an official version or associated with the original creators of the board game, but is provided under the game's selected license here.
 
