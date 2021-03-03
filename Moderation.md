@@ -216,6 +216,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀Evan
 - jdudle3
 - 💙jules
+- 🌀Kvon
 - Max
 - 🔰💙moira
 - mufasa
