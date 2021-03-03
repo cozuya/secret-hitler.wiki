@@ -31,7 +31,6 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - Kashi
 - SadNixon
 - Kvon
-- Anji
 - olivier
 - Jay
 - Scorcha
@@ -45,8 +44,9 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - PAZ10
 - jdudle3
 - Ploy
+- ashleychapman
 
-**And thanks to our past Nitro Boosters:** ashleychapman, woa, Zillinz, carlgauss, moira, Bruno, jules, stevengao, Wrath, Neknobz, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
+**And thanks to our past Nitro Boosters:** Anji, woa, Zillinz, carlgauss, moira, Bruno, jules, stevengao, Wrath, Neknobz, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
