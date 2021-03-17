@@ -148,7 +148,7 @@ Discord Contributor roles are as follows:
 - 💙rifleman
 - 💙Royal2000H
 - 💙RPYoshi1
-- 💙SadNixon
+- 🌀💙SadNixon
 - 💙sethe
 - 💙Skyrra
 - 💙Spyro
