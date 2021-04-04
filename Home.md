@@ -11,17 +11,17 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 >
 >**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
-**The top 10 players of season 12 are:**
- - pinguREFORMED: 2150
- - Mell0: 2046
- - Ohrami2: 2016
- - DaddyRiddler: 1974
- - thijsdb: 1968
- - LyingLizard: 1935
- - Freekin: 1930
- - NotKexhiluz: 1929
- - RichRobby: 1913
- - CucuOnly: 1912
+**The top 10 players of season 13 are:**
+ - godhemzelve: 2077
+ - Mell0: 2018
+ - carlgauss: 1953
+ - BuIbasaur: 1941
+ - eclowna: 1904
+ - Flexing: 1902
+ - Morientes: 1873
+ - 007Bunny: 1865
+ - MaximTheMeme: 1865
+ - imbapingu: 1858
 
 **Discord Nitro Boost Status: 17 Boosters**
 - evan
@@ -46,6 +46,28 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 ***
 
 # Changelog
+> ### Version 1.7.5 released 4-1-2021
+_**New Features:**_
+
+**New Easter themed banner - Thanks again to jules for this!**
+
+**Silent games now have silent pings - no longer can you abuse pings in silent games to signal others**
+
+**Various bug fixes and minor changes - courtesy of various new first-time contributors :)**
+
+**The top 10 players of season 13 are:**
+ - godhemzelve: 2077
+ - Mell0: 2018
+ - carlgauss: 1953
+ - BuIbasaur: 1941
+ - eclowna: 1904
+ - Flexing: 1902
+ - Morientes: 1873
+ - 007Bunny: 1865
+ - MaximTheMeme: 1865
+ - imbapingu: 1858
+
+
 > ### Version 1.7.4 released 2-12-2021
 _**New Features:**_
 
