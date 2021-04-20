@@ -210,7 +210,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🔰Anji
 - benjamin172
 - 🔰Bruno
-- carlgauss
+- 🌀carlgauss
 - CayCay
 - 💙cbell
 - 🌀Evan
@@ -226,4 +226,4 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - SilentPlayer
 - 💙TheJustStopO
 - 📛💙Vig
-- ZillinzLib
+- 🌀ZillinzLib
