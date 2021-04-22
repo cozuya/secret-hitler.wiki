@@ -33,7 +33,7 @@ Anything not listed below is probably fine to use, provided there is no maliciou
 
 - N word -- likely ban on sight
 - F Slur -- likely timeout on sight
-- "Retard"
+- R word
 - Words that are equivalent to those listed above (e.g., "libtard" for "retard").
 
 **Forbidden behavior:**
@@ -104,6 +104,7 @@ These rules are mostly intended for ranked games. Practice games also follow the
   - Using tactics not possible in person (e.g., claiming misclick on card selection or on shot. This does not include correcting misclaims.)
   - Making promises to players if they play to certain goals (e.g., buying votes).
   - Using code phrases to influence specific people (e.g., pinky promises).
+  - Using certain phrases to share information (e.g., saying "im hit" only as liberal).
   - Abuse of game systems/features to influence players (e.g., blacklist mentions, threatening mod intervention, saying you will delete your account if you're lying).
   - Fake ragequitting/loss dodging/refusing to play -- 6 hour timeout if about gameplay.
   - Threatening ragequit/loss dodge/refusal to play -- 1 hour timeout if about gameplay.
@@ -114,20 +115,20 @@ These rules are mostly intended for ranked games. Practice games also follow the
   - Speaking on alt accounts while seated.
   - Talking about a game as an observer ( eg., possible fascist lines) after a seated player asks you to stop.
 
-**Lying as liberal may be treated as a violation, unless it benefits your team. Any conflicts (e.g., BRR vs RR) started by a liberal must be resolved before the next government, unless you can prove it is beneficial to maintain it. However, lies in general should be resolved by the time the deck ends, or when hitler zone starts.**
+**Lying as liberal may be treated as a violation, unless it benefits your team. Any conflicts (e.g., BRR vs RR) started by a liberal must be resolved before the next government, unless you can prove it is beneficial to maintain it. However, not resolving lies by the time the current deck ends or when hitler zone starts (whichever comes first) will be treated as suboptimal play.**
 
 **Examples of when to lie as liberal (not a complete list):**
 
 - Claiming BBR when receiving BBB (discourages fascists from discarding blues).
 - Claiming BR when receiving BB (testing to see if hitler is president).
 - Claiming a liberal is fascist on investigation (fake conflicting to get reactions).
-- Discarding blue policies to attain powers or give powers to a president, provided that the actual cards are claimed and the intention is made clear to the table.
 
 **The following is permitted:**
 
 - Ignoring “meta” or “correct order” of play.
 - Using a personal meta, as long as there is no conflict with any other rule.
 - Having a discussion on what to do, even if it takes a long time, unless this conflicts with the stalling rule.
+- Discarding blue policies to attain powers or give powers to a president, provided that if a claim is made, the intention is expressed clearly to the table
 
 ### Disclaimer
 **Moderators reserve the right to interpret this ruleset and determine what conduct is considered to be a violation. If a Moderator asks that you not do something, continuing such action may be punishable.** All moderative actions are taken as a team and all moderative actions taken are open to peer-review and discussion amongst the team, so as to prevent biased, rushed, or inconsistent actions. If you believe you have been unfairly punished, please calmly contact @Moderator in the #mod-support channel of our Discord server.
