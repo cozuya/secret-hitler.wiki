@@ -23,7 +23,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
  - MaximTheMeme: 1865
  - imbapingu: 1858
 
-**Discord Nitro Boost Status: 15 Boosters**
+**Discord Nitro Boost Status: 14 Boosters**
 - Bruno
 - evan
 - corn ant
@@ -38,9 +38,8 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - woa
 - Umami
 - Kvon
-- nematoda
 
-**And thanks to our past Nitro Boosters:** godhemzelve, Kexhiluz, TanClub, JAL, Olivier, jdudle3, Jay, Iconic, JBizzle, Ploy, PAZ10, nsavant, Anji, Zillinz, carlgauss, moira, jules, stevengao, Wrath, Neknobz, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
+**And thanks to our past Nitro Boosters:** nematoda, godhemzelve, Kexhiluz, TanClub, JAL, Olivier, jdudle3, Jay, Iconic, JBizzle, Ploy, PAZ10, nsavant, Anji, Zillinz, carlgauss, moira, jules, stevengao, Wrath, Neknobz, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
