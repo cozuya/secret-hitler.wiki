@@ -132,7 +132,7 @@ Discord Contributor roles are as follows:
 - 💙Idrissa
 - 💙intra
 - 💙Invidia
-- 🌀💙iounpaladin
+- 💙iounpaladin
 - 💙jbasari
 - 💙JerMej1s
 - 💙JohnCena
