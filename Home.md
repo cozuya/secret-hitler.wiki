@@ -11,17 +11,17 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 >
 >**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
-**The top 10 players of season 13 are:**
- - godhemzelve: 2077
- - Mell0: 2018
- - carlgauss: 1953
- - BuIbasaur: 1941
- - eclowna: 1904
- - Flexing: 1902
- - Morientes: 1873
- - 007Bunny: 1865
- - MaximTheMeme: 1865
- - imbapingu: 1858
+**The top 10 players of season 14 are:**
+- noooothitler: 1983
+- imbapingu: 1926
+- Ohrami3: 1911
+- ChroIIo: 1889
+- NotMell0: 1888
+- hemmie: 1881
+- evilGon: 1871
+- enobii: 1864
+- nach022: 1843
+- SOOOOZE: 1843
 
 **Discord Nitro Boost Status: 16 Boosters**
 - evan
@@ -45,6 +45,32 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 ***
 
 # Changelog
+> ### Version 1.8 released 7-1-2021
+_**New Features:**_
+
+**Lots of replay improvements - view game settings, deck order, card draw order, and more! Thanks to iounpaladin for this!**
+
+**New summer themed fascist cards - Thanks to Kvon for these!**
+
+**2 new emotes - Thanks to iounpaladin for these!**
+
+**LOTS of moderation improvements - Thanks to iounpaladin for these!**
+
+**Various bug fixes**
+
+**The top 10 players of season 14 are:**
+- noooothitler: 1983
+- imbapingu: 1926
+- Ohrami3: 1911
+- ChroIIo: 1889
+- NotMell0: 1888
+- hemmie: 1881
+- evilGon: 1871
+- enobii: 1864
+- nach022: 1843
+- SOOOOZE: 1843
+
+
 > ### Version 1.7.5 released 4-1-2021
 _**New Features:**_
 
