@@ -50,6 +50,8 @@ _**New Features:**_
 
 **Lots of replay improvements - view game settings, deck order, card draw order, and more! Thanks to iounpaladin for this!**
 
+**New Summer themed banner - Thanks to Jules for creating it and Vig for adding our dancing crab friends!**
+
 **New summer themed fascist cards - Thanks to Kvon for these!**
 
 **2 new emotes - Thanks to iounpaladin for these!**
