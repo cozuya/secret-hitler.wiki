@@ -195,7 +195,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🔰Anji
 - 🔰Bruno
 - 🔰💙moira
-#### 🌀Moderators (12):
+#### 🌀Moderators (11):
 - 🌀0livier
 - 🌀Bubbles546
 - 🌀carlgauss
