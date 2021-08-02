@@ -6,6 +6,7 @@
 - [Contributing to the Wiki](https://github.com/cozuya/secret-hitler/wiki/Contribution#contributing-to-the-wiki)
 - [Discord Development Channel and GitHub Issues Page](https://github.com/cozuya/secret-hitler/wiki/Contribution#discord-development-channel-and-github-issues-pages)
 - [Contributor Role Recognition](https://github.com/cozuya/secret-hitler/wiki/Contribution#contributor-role-recognition)
+- [Developers](https://github.com/cozuya/secret-hitler/wiki/Contribution#developers)
 - [Collaborators](https://github.com/cozuya/secret-hitler/wiki/Contribution#collaborators)
 - [List of the current Contributors](https://github.com/cozuya/secret-hitler/wiki/Contribution#list-of-the-current-contributors-1)
 
@@ -91,14 +92,16 @@ Discord Contributor roles are as follows:
   - @💚Contributor - Green 
   - @🖤Contributor - Black   
 
+## Developers
+
+- The Developer role is given to the trusted Contributors who actively work to improve the project. Unlike Contributor, the Developer title may be removed if a Contributor is not present to help out, or is deemed untrustworthy.
+- On Discord, Developers have a separate role given to them. This role can be pinged to inform developers of urgent bugs or crashes. Developers also have access to a channel where they can privately discuss the future features, or any confidential problems that may arise.
+
 ## Collaborators
 
 - Collaborators are given special increased access to GitHub functions such as merging Pull Requests into the master branch as well as editing the wiki directly within the application using the Editing mode.
-
 - Collaborators are trusted by the 📛Owner to remain above reproach in their presence on the game site, discord, and on GitHub. 
-
-- Collaborator is a role similar to 🔰Editor in that it will not be normally assigned to just any helpful player.        🌀Moderators and 💙Contributors are very respected for the work they do, however, I hold my Editors and Collaborators to much higher standards and the level of depth of trust and relationship between us must be great, as these roles have much more power than their alternatives. 
-
+- Collaborator is a role similar to 🔰Editor in that it will not be normally assigned to just any helpful player. 🌀Moderators and 💙Contributors are very respected for the work they do, however, I hold my Editors and Collaborators to much higher standards and the level of depth of trust and relationship between us must be great, as these roles have much more power than their alternatives. 
 - Current Editors/Very Actively Dependable Contributors are the most likely to be asked to help collaborate on this Project on GitHub.
 
 ***
@@ -107,13 +110,20 @@ Discord Contributor roles are as follows:
 #### 📛Owner:
 - 📛coz 
 
-#### Collaborators (5):
+#### Collaborators (6):
 - 🔰Anji
 - 🔰Bruno
+- Max
 - 🔰💙moira
 - 💙nth
 - 📛💙Vig
 
+#### Developers (4):
+- 💙iounpaladin
+- 💙rifleman
+- 💙stevengao
+- 📛💙Vig
+ 
 #### 💙Contributors (47):
 - 💙ArtiePendrag
 - 💙Auengun
