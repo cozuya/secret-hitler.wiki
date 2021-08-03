@@ -23,7 +23,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - nach022: 1843
 - SOOOOZE: 1843
 
-**Discord Nitro Boost Status: 15 Boosters**
+**Discord Nitro Boost Status: 14 Boosters**
 - evan
 - Chrauger
 - Kashi
