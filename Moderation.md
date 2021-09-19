@@ -223,6 +223,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🔰💙moira
 - mufasa
 - queenie
+- 🌀💙SadNixon
 - Scorcha
 - SilentPlayer
 - 💙TheJustStopO
