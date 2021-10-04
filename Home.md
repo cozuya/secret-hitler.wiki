@@ -11,17 +11,17 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 >
 >**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
-**The top 10 players of season 14 are:**
-- noooothitler: 1983
-- imbapingu: 1926
-- Ohrami3: 1911
-- ChroIIo: 1889
-- NotMell0: 1888
-- hemmie: 1881
-- evilGon: 1871
-- enobii: 1864
-- nach022: 1843
-- SOOOOZE: 1843
+**The top 10 players of season 15 are:**
+- SourceTa1k: 1937
+- godhemzelve: 1935
+- ReformedG: 1883
+- evilGon: 1865
+- Tempest1K: 1864
+- NotAFasc: 1825
+- illusory: 1808
+- Godxevoir: 1808
+- imbapingu: 1802
+- Hidden110: 1800
 
 **Discord Nitro Boost Status: 9 Boosters**
 - evan
