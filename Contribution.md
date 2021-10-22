@@ -124,7 +124,7 @@ Discord Contributor roles are as follows:
 - 💙stevengao
 - 📛💙Vig
  
-#### 💙Contributors (47):
+#### 💙Contributors (48):
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
@@ -166,6 +166,7 @@ Discord Contributor roles are as follows:
 - 💙straightleft
 - 💙Syr1nge
 - 💙TheJustStopO
+- 💙themeeman
 - 💙ThePenguinCo
 - 💙veggiemanz
 - 📛💙Vig
