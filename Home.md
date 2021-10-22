@@ -38,6 +38,26 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 ***
 
 # Changelog
+>### Version 1.8.1 released 10-22-2021
+_**New Features:**_
+
+**Line guessing - observe a game in progress and use the /g command to guess lines - at the end of the game, guesses are revealed! Fun. Feature thanks to themeeman.**
+
+**New indigo coloring for top players (2100+ elo)**
+
+**The top 10 players of season 15 are:**
+
+- SourceTa1k: 1937
+- godhemzelve: 1935
+- ReformedG: 1883
+- evilGon: 1865
+- Tempest1K: 1864
+- NotAFasc: 1825
+- illusory: 1808
+- Godxevoir: 1808
+- imbapingu: 1802
+- Hidden110: 1800
+
 > ### Version 1.8 released 7-1-2021
 _**New Features:**_
 
