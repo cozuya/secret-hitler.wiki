@@ -195,14 +195,13 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🔰Anji
 - 🔰Bruno
 - 🔰💙moira
-#### 🌀Moderators (8):
+#### 🌀Moderators (7):
 - 🌀0livier
 - 🌀carlgauss
 - 🌀Evan
 - 🌀godhemzelve
 - 🌀💙Kvon
 - 🌀nvassOG
-- 🌀Rivstar
 - 🌀💙SadNixon
 
 ### 🌟 AEM Hall of Fame 🌟 ###
