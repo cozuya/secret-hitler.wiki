@@ -189,15 +189,16 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 📛coz 
 - 📛Stine 
 - 📛💙Vig
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (10)**  
+### 🔰🌀 **TOTAL ACTIVE MODERATORS: (11)**  
 **We only allow (at most) 20 active Moderators.**
 #### 🔰Editors (2): 
 - 🔰Anji
 - 🔰💙moira
-#### 🌀Moderators (8):
+#### 🌀Moderators (9):
 - 🌀0livier
 - 🌀carlgauss
 - 🌀Evan
+- 🌀godhemzelve
 - 🌀💙Kvon
 - 🌀limemorgana
 - 🌀nvassOG
