@@ -33,11 +33,11 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - Kvon
 - keia
 - moira
-- carlgauss
 - rsar
 - Bruno
+- jules
 
-**And thanks to our past Nitro Boosters:** Ilia Silantev, Ava, Bubbles546, JAL, bezzo, clairebear, MotorProtein, Scorcha, Matias, woa, Nitarek, corn ant,  nematoda, Umami, godhemzelve, Kexhiluz, TanClub, Olivier, jdudle3, Jay, Iconic, JBizzle, Ploy, PAZ10, nsavant, Anji, Zillinz, jules, stevengao, Wrath, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
+**And thanks to our past Nitro Boosters:** carlgauss, Ilia Silantev, Ava, Bubbles546, JAL, bezzo, clairebear, MotorProtein, Scorcha, Matias, woa, Nitarek, corn ant,  nematoda, Umami, godhemzelve, Kexhiluz, TanClub, Olivier, jdudle3, Jay, Iconic, JBizzle, Ploy, PAZ10, nsavant, Anji, Zillinz, stevengao, Wrath, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
