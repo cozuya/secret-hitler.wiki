@@ -212,6 +212,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - CayCay
 - 💙cbell
 - 🌀Evan
+- 🌀godhemzelve
 - 💙iounpaladin
 - jdudle3
 - 💙jules
