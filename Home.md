@@ -11,36 +11,37 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 >
 >**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
-**The top 10 players of season 15 are:**
-- SourceTa1k: 1937
-- godhemzelve: 1935
-- ReformedG: 1883
-- evilGon: 1865
-- Tempest1K: 1864
-- NotAFasc: 1825
-- illusory: 1808
-- Godxevoir: 1808
-- imbapingu: 1802
-- Hidden110: 1800
+**The top 10 players of season 16 are:**
+- Godxevoir: 2001
+- Gamesolver: 1978
+- ClownGamer: 1952
+- casdude: 1922
+- DocD: 1853
+- noooothitler: 1850
+- olly97: 1838
+- lucaanders: 1811
+- hecetox249: 1806
+- akaIi: 1803
 
-**Discord Nitro Boost Status: 12 Boosters**
+**Discord Nitro Boost Status: 10 Boosters**
 - evan
 - Chrauger
 - Kashi
 - SadNixon
-- LameGod29
 - ashleychapman
-- Kvon
 - keia
 - moira
 - rsar
-- Bruno
 - jules
+- Ilia Silantev
 
-**And thanks to our past Nitro Boosters:** carlgauss, Ilia Silantev, Ava, Bubbles546, JAL, bezzo, clairebear, MotorProtein, Scorcha, Matias, woa, Nitarek, corn ant,  nematoda, Umami, godhemzelve, Kexhiluz, TanClub, Olivier, jdudle3, Jay, Iconic, JBizzle, Ploy, PAZ10, nsavant, Anji, Zillinz, stevengao, Wrath, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
+**And thanks to our past Nitro Boosters:** Bruno, Kvon, LameGod29, carlgauss, Ava, Bubbles546, JAL, bezzo, clairebear, MotorProtein, Scorcha, Matias, woa, Nitarek, corn ant,  nematoda, Umami, godhemzelve, Kexhiluz, TanClub, Olivier, jdudle3, Jay, Iconic, JBizzle, Ploy, PAZ10, nsavant, Anji, Zillinz, stevengao, Wrath, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
 ***
 
 # Changelog
+>### Version 1.8.2 released 11-5-2021
+**Some fixes to line guessing, other small changes**
+
 >### Version 1.8.1 released 10-22-2021
 _**New Features:**_
 
