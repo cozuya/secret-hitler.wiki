@@ -112,7 +112,7 @@ Discord Contributor roles are as follows:
 
 #### Collaborators (6):
 - 🔰Anji
-- 🔰Bruno
+- 💙iounpaladin
 - Max
 - 🔰💙moira
 - 💙nth
