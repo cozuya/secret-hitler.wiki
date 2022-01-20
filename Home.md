@@ -16,12 +16,12 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - Gamesolver: 1978
 - ClownGamer: 1952
 - casdude: 1922
+- Elevate: 1872
 - DocD: 1853
 - noooothitler: 1850
 - olly97: 1838
 - lucaanders: 1811
 - hecetox249: 1806
-- akaIi: 1803
 
 **Discord Nitro Boost Status: 10 Boosters**
 - evan
