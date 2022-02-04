@@ -1,6 +1,4 @@
 ***
-#### The [private-only game server](https://private.secrethitler.io/) is now closed. Please transition to the [main site](https://secrethitler.io) if you haven't already.
-***
 ![](https://secrethitler.io/images/banner-new.png)
 ### Play the hit board game in your browser! Always free and no ads.
 _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 1930's Germany. Players are secretly divided into two teams - liberals and fascists. Known only to each other, the fascists coordinate to sow distrust and install their cold-blooded leader. The liberals must find and stop the Secret Hitler before it is too late.**_
@@ -9,7 +7,7 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 >
 > **Join us on [Discord!](https://discord.gg/secrethitlerio)**
 >
->**Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
+> **Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
 **The top 10 players of season 16 are:**
 - Godxevoir: 2001
@@ -23,21 +21,6 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 - lucaanders: 1811
 - hecetox249: 1806
 
-**Discord Nitro Boost Status: 11 Boosters**
-- evan
-- Chrauger
-- Kashi
-- SadNixon
-- ashleychapman
-- keia
-- moira
-- rsar
-- jules
-- cayseron
-- godhemzelve
-
-**And thanks to our past Nitro Boosters:** Ilia Silantev, Bruno, Kvon, LameGod29, carlgauss, Ava, Bubbles546, JAL, bezzo, clairebear, MotorProtein, Scorcha, Matias, woa, Nitarek, corn ant,  nematoda, Umami, Kexhiluz, TanClub, Olivier, jdudle3, Jay, Iconic, JBizzle, Ploy, PAZ10, nsavant, Anji, Zillinz, stevengao, Wrath, American223, Daxi, Day, anna, GodMedusa, Beyond2, Rivstar, liberalist, KingSwirly, iounpaladin, cayseron, MAKY, enokii, LetsGoPitt, ray, AlbinoBlackHawk, KyroKrypt, Skate01king, Nahu, GamingKid, DrDank, Collin, coz, Bilal, queenie, Shells, Raven, madi, and mara!
-***
 
 # Changelog
 >### Version 1.8.2 released 11-5-2021
