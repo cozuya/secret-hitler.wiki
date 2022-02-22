@@ -23,6 +23,21 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 
 
 # Changelog
+>### Version 1.9 released 2-22-2022
+_**New Features:**_
+
+**Badges - users now have the ability to earn several badges for various achievements and milestones. These are permanent to your account, and are visible to anyone viewing your profile. Badges are a great way to keep track of your milestones on the site! Some track games played or won, while others track other statistics such as Elo. There are also special badges for our volunteer moderators and contributors -- thank you!
+Thanks to Paladin for these changes, and to Jules for the beautiful badge artwork!**
+
+**Badge details - earned badges will show specific additional information, including when they were earned, and which game earned it for you (as applicable).**
+
+**Enhances Profiles - user profiles now show additional information, and as such have the capability for sections to be collapsed and expanded as you see fit.**
+
+**Improved match counting - matches are now counted separately, and can be viewed as such on your profile.**
+
+**XP System:**
+**XP System Details: Instead of Experienced players being those who have played 50 games, experience will be determined via Experience Points (XP), which can be gained in Standard matches (ranked or practice). You will gain more XP for winning but will still gain XP for losing, just less.**
+
 >### Version 1.8.2 released 11-5-2021
 **Some fixes to line guessing, other small changes**
 
