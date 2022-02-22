@@ -35,7 +35,7 @@ Thanks to Paladin for these changes, and to Jules for the beautiful badge artwor
 
 **Improved match counting - matches are now counted separately, and can be viewed as such on your profile.**
 
-**XP System: Instead of Experienced players being those who have played 50 games, experience will be determined via Experience Points (XP), which can be gained in Standard matches (ranked or practice). You will gain more XP for winning but will still gain XP for losing, just less.**
+**XP System - Instead of Experienced players being those who have played 50 games, experience will be determined via Experience Points (XP), which can be gained in Standard matches (ranked or practice). You will gain more XP for winning but will still gain XP for losing, just less.**
 
 >### Version 1.8.2 released 11-5-2021
 **Some fixes to line guessing, other small changes**
