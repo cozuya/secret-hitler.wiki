@@ -135,6 +135,7 @@ Discord Contributor roles are as follows:
 - 💙conundrum 
 - 💙DFinn 
 - 💙djdairy
+- 💙Gambo
 - 💙goonbee
 - 💙gw12346
 - 💙Hexicube
