@@ -183,12 +183,11 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 📛🌀💙moira
 - 📛💙Vig
 
-### 🌀 **TOTAL ACTIVE MODERATORS: (10)**  
+### 🌀 **TOTAL ACTIVE MODERATORS: (9)**  
 **We only allow (at most) 20 active Moderators.**
 #### 📛🌀💙 Head of the Moderator Team: 
 - 📛🌀💙moira
-#### 🌀Moderators (9):
-- 🌀0livier
+#### 🌀Moderators (8):
 - 🌀carlgauss
 - 🌀ecana
 - 🌀Evan
