@@ -82,7 +82,7 @@ Contributors are recognized for their significant contributions to either the si
 
 - On site, Contributor's usernames will be rewarded with a special color.
 - On GitHub, you will notice a new tag next to your name anytime you post here on GitHub with the text: "Contributor".
-- On Discord, Contributors have their own private channel and are also provided 5 different color roles in addition to the default contributor color role. Just speak to an 🔰Editor when you decide what color is right for you. There is no limit to how many times you may have your color changed.
+- On Discord, Contributors have their own private channel and are also provided 5 different color roles in addition to the default contributor color role. Just speak to Moira or Vig when you decide what color is right for you. There is no limit to how many times you may have your color changed.
 
 Discord Contributor roles are as follows:
   - @💙Contributor - Default Contributor
@@ -100,21 +100,21 @@ Discord Contributor roles are as follows:
 ## Collaborators
 
 - Collaborators are given special increased access to GitHub functions such as merging Pull Requests into the master branch as well as editing the wiki directly within the application using the Editing mode.
-- Collaborators are trusted by the 📛Owner to remain above reproach in their presence on the game site, discord, and on GitHub. 
-- Collaborator is a role similar to 🔰Editor in that it will not be normally assigned to just any helpful player. 🌀Moderators and 💙Contributors are very respected for the work they do, however, I hold my Editors and Collaborators to much higher standards and the level of depth of trust and relationship between us must be great, as these roles have much more power than their alternatives. 
-- Current Editors/Very Actively Dependable Contributors are the most likely to be asked to help collaborate on this Project on GitHub.
+- Collaborators are trusted by the Owner to remain above reproach in their presence on the game site, discord, and on GitHub. 
+- Collaborator is a role similar to 📛Administrator in that it will not be normally assigned to just any helpful player. 🌀Moderators and 💙Contributors are very respected for the work they do, however, I hold my Administrator and Collaborators to much higher standards and the level of depth of trust and relationship between us must be great, as these roles have much more power than their alternatives. 
+- Very Actively Dependable Contributors are the most likely to be asked to help collaborate on this Project on GitHub.
 
 ***
 ### List of the current Contributors
 
-#### 📛Owner:
-- 📛coz 
+#### 📛Administrator/Owner:
+- 📛coz
 
 #### Collaborators (6):
-- 🔰Anji
+- Anji
 - 💙iounpaladin
 - Max
-- 🔰💙moira
+- 📛🌀💙moira
 - 💙nth
 - 📛💙Vig
 
@@ -124,7 +124,7 @@ Discord Contributor roles are as follows:
 - 💙stevengao
 - 📛💙Vig
  
-#### 💙Contributors (48):
+#### 💙Contributors (47):
 - 💙ArtiePendrag
 - 💙Auengun
 - 💙Aurune
@@ -142,7 +142,6 @@ Discord Contributor roles are as follows:
 - 💙Iconic
 - 💙Idrissa
 - 💙intra
-- 💙Invidia
 - 💙iounpaladin
 - 💙jbasari
 - 💙JerMej1s
@@ -152,7 +151,7 @@ Discord Contributor roles are as follows:
 - 💙LordVader
 - 💙LoveOken
 - 💙MasterYiPony
-- 🔰💙moira
+- 📛🌀💙moira
 - 💙OuchYouHitMe
 - 💙PeeOnBus
 - 💙Petey
