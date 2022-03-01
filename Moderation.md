@@ -9,11 +9,10 @@
 - [Game Specific Tools](https://github.com/cozuya/secret-hitler/wiki/Moderation#game-specific-tools)
 - [AFK Policy](https://github.com/cozuya/secret-hitler/wiki/Moderation#afk-policy)
 - [Trial Moderators](https://github.com/cozuya/secret-hitler/wiki/Moderation#trial-moderators)
-- [Senior Moderator and Veteran AEM](https://github.com/cozuya/secret-hitler/wiki/Moderation#senior-moderator-and-veteran-aem)
-- [Editors](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors)
+- [Senior Moderator and Veteran Staff](https://github.com/cozuya/secret-hitler/wiki/Moderation#senior-moderator-and-veteran-staff)
 - [Being an Active Moderator](https://github.com/cozuya/secret-hitler/wiki/Moderation#being-an-active-moderator)
 - [Current Moderation Team](https://github.com/cozuya/secret-hitler/wiki/Moderation#administrators)
-- [AEM Hall of Fame](https://github.com/cozuya/secret-hitler/wiki/Moderation#-aem-hall-of-fame-)
+- [Staff Hall of Fame](https://github.com/cozuya/secret-hitler/wiki/Moderation#-staff-hall-of-fame-)
 
 >## General Guidelines
 Moderators are users that are given special tools to enforce the [Terms of Use](https://github.com/cozuya/secret-hitler/wiki/Terms-of-Use) of secrethitler.io, as well as the rules on its Discord server. Thus, Moderators must be ambassadors for the game and should behave respectfully at all times towards users new and old, other Moderators, and even users receiving a ban.
@@ -25,7 +24,7 @@ It is heavily recommended Moderators enable the right sidebar to monitor the gen
 >## Moderator Panel
 ![](https://i.imgur.com/MmDgB6a.png)
 
-A page, only accessible by staff via the secrethitler.io lobby, that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page and can be sorted by Mod/Date/Action/Player/IP/Comment. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool. Moderators should mention a reason for every action taken, even if they are just using the **"Delete game"** function to remove clutter. 
+A page, only accessible by staff via the secrethitler.io lobby, that serves as the core of on-site Moderator activity. A log of all Moderator actions dominates the right side of the page and can be sorted by Mod/Date/Action/Player/IP/Comment. Along the left side of the page is a list of all online players and their IPs, all Moderator tools, a "Player or game name" input box, and a "Comment" input box. Moderators will use these input boxes to target a user or game name and attach a description before selecting a tool. 
 
 Various tools are listed and categorized:
 - **Comment without action** - Adds a Moderator's comment to the mod log without taking an action.
@@ -64,8 +63,6 @@ Various tools are listed and categorized:
 
 - **Toggle: Disable account creation** - Turn on to disable account creation. Only use when necessary.
 - **Toggle: Disable game creation** - Turn on to disable the creation of games. Typically only used minutes before a site reset.
-
-Click [here](https://github.com/cozuya/secret-hitler/wiki/Moderation#editors) for the Editor-only tools.
 
 In the upper left corner of the mod panel is the broadcast tool used to message to general chat and all games, as well as the Discord server. An option to *sticky* the broadcast is also given. Please use the broadcast only when necessary.
 
@@ -141,19 +138,15 @@ Recruitment for the Trial Moderators is announced on-site and on Discord, with a
 
 *Applicants are required to have an active account on both secrethitler.io and its Discord server. All successful applicants are required to have Two-Factor Authentication enabled on their Discord account.*
 
->## 🌟Senior Moderator and Veteran AEM
-Senior Moderator is a recognition role given to the long term members of the AEM team that exceed expectations with their dedication and commitment to the community. Senior Moderators do not have any additional responsibilities or any visual difference from other moderators. The decision for who is qualified for this role is made based on many factors like activity, experience, decision-making, consistency, and the overall influence.
+>## 🌟Senior Moderator and Veteran Staff
+Senior Moderator is a recognition role given to the long term members of the Moderator team that exceed expectations with their dedication and commitment to the community. Senior Moderators do not have any additional responsibilities or any visual difference from other moderators. The decision for who is qualified for this role is made based on many factors like activity, experience, decision-making, consistency, and the overall influence.
  
-The Senior Moderators that retire from the team are given the Veteran AEM role. Veteran AEM members can be distinguished with their light blue color on Discord. On site, Veteran AEM members can choose to toggle between this color and elo color. They can also hide their elo just like moderators!
+The Senior Moderators that retire from the team are given the Veteran Staff role. Veteran Staff members can be distinguished with their light blue color on Discord. On site, Veteran Staff members can choose to toggle between this color and elo color. They can also hide their elo just like moderators!
 
-Both Senior Moderators and Veteran AEM members are featured in 🌟AEM Hall of Fame🌟.
+Both Senior Moderators and Veteran Staff members are featured in 🌟Staff Hall of Fame🌟.
 
->## 🔰Editors
-Editors are a tier above Moderators and therefore have more tools and overall influence. On top of Moderator responsibilities, Editors are also expected to lead and shape the community and its Moderator team. This may be done by reworking rules, discussing the viability of new features, managing the site's Wiki, GitHub, and Discord, etc.
+>## Admin Actions
 
-The very nature, in which an Editor is recruited, is mysterious. The current, most prominent rumor is that a Moderator is promoted to Editor by the goddess, Themis, after making a blood sacrifice and reciting the entire screenplay of *Invasion of the Body Snatchers (1956)* from memory.
-
-The additional tools that Editors have access to on site are listed below:
 - **Set wins/losses** - Instead of a comment, put a number to set a player's wins/losses. Use a "+" or "-" before the number to add to or subtract from the player's wins/losses.
 - **Set R (rainbow) wins/losses** - Same with setting a user's wins/losses except this will set their rainbow game's wins/losses.
 
@@ -172,12 +165,11 @@ The additional tools that Editors have access to on site are listed below:
 - **Toggle Contributor Role**
 - **Toggle Tourney Mod Role**
 - **Remove Staff Role**
-- **Assign to Staff Role - AEM Alt**
+- **Assign to Staff Role - Staff Alt**
 - **Promote to Staff Role - Trial Mod**
 - **Promote to Staff Role - Mod**
-- **Promote to Staff Role - Editor**
-- **Promote to Role - Veteran AEM**
-- **Refresh AEM List** - Refreshes AEM userlist without needing to reset the server.
+- **Promote to Role - Veteran Staff**
+- **Refresh Staff List** - Refreshes Staff userlist without needing to reset the server.
 
 - **Reset server (double click)**
 
@@ -185,15 +177,16 @@ The additional tools that Editors have access to on site are listed below:
 In order to keep the role of Moderator, one must stay active. This involves investigating player reports, using the Mod log, and taking part in Moderator discussions/votes on Discord. If a Moderator appears to be lacking in activity, they may be subject to having their role revoked. This is to ensure all Moderators are actively helping the site and community and to make room for those who wish to have the role of Moderator.
 ***
 #### 📛Administrators:
-*Administrators are not mods.*
+*Administrators are not mods unless specified otherwise.*
 - 📛coz 
 - 📛Stine 
+- 📛🌀💙moira
 - 📛💙Vig
-### 🔰🌀 **TOTAL ACTIVE MODERATORS: (11)**  
+
+### 🌀 **TOTAL ACTIVE MODERATORS: (10)**  
 **We only allow (at most) 20 active Moderators.**
-#### 🔰Editors (2): 
-- 🔰Anji
-- 🔰💙moira
+#### 📛🌀💙 Head of the Moderator Team: 
+- 📛🌀💙moira
 #### 🌀Moderators (9):
 - 🌀0livier
 - 🌀carlgauss
@@ -205,8 +198,8 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀nvassOG
 - 🌀💙SadNixon
 
-### 🌟 AEM Hall of Fame 🌟 ###
-- 🔰Anji
+### 🌟 Staff Hall of Fame 🌟 ###
+- Anji
 - benjamin172
 - Bruno
 - 🌀carlgauss
@@ -220,7 +213,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - KingSwirly
 - 🌀💙Kvon
 - Max
-- 🔰💙moira
+- 📛🌀💙moira
 - mufasa
 - queenie
 - 🌀💙SadNixon
