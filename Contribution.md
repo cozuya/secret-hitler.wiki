@@ -111,7 +111,7 @@ Discord Contributor roles are as follows:
 - 📛coz
 
 #### 📛🦖💙 Head of the Development Team/Site Admin:
-- 📛🦖💙Vig
+- 📛💙Vig
 
 #### Collaborators (6):
 - Anji
@@ -119,11 +119,11 @@ Discord Contributor roles are as follows:
 - Max
 - 📛🌀💙moira
 - 💙nth
-- 📛🦖💙Vig
+- 📛💙Vig
 
 #### Developers (2):
 - 💙iounpaladin
-- 📛🦖💙Vig
+- 📛💙Vig
  
 #### 💙Contributors (47):
 - 💙ArtiePendrag
@@ -170,7 +170,7 @@ Discord Contributor roles are as follows:
 - 💙themeeman
 - 💙ThePenguinCo
 - 💙veggiemanz
-- 📛🦖💙Vig
+- 📛💙Vig
 - 💙voldemort
 - 💙Wi1son
 - 💙0x696c4f
