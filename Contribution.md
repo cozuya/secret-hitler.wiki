@@ -101,7 +101,7 @@ Discord Contributor roles are as follows:
 
 - Collaborators are given special increased access to GitHub functions such as merging Pull Requests into the master branch as well as editing the wiki directly within the application using the Editing mode.
 - Collaborators are trusted by the Owner to remain above reproach in their presence on the game site, discord, and on GitHub. 
-- Collaborator is a role similar to 📛Administrator in that it will not be normally assigned to just any helpful player. 🌀Moderators and 💙Contributors are very respected for the work they do, however, I hold my Administrator and Collaborators to much higher standards and the level of depth of trust and relationship between us must be great, as these roles have much more power than their alternatives. 
+- Collaborator is a role similar to 📛Administrator in that it will not be normally assigned to just any helpful player. 🌀Moderators and 💙Contributors are very respected for the work they do, however, I hold my Administrators and Collaborators to much higher standards and the level of depth of trust and relationship between us must be great, as these roles have much more power than their alternatives. 
 - Very Actively Dependable Contributors are the most likely to be asked to help collaborate on this Project on GitHub.
 
 ***
@@ -110,19 +110,20 @@ Discord Contributor roles are as follows:
 #### 📛Administrator/Owner:
 - 📛coz
 
+#### 📛🦖💙 Head of the Development Team/Site Admin:
+- 📛🦖💙Vig
+
 #### Collaborators (6):
 - Anji
 - 💙iounpaladin
 - Max
 - 📛🌀💙moira
 - 💙nth
-- 📛💙Vig
+- 📛🦖💙Vig
 
-#### Developers (4):
+#### Developers (2):
 - 💙iounpaladin
-- 💙rifleman
-- 💙stevengao
-- 📛💙Vig
+- 📛🦖💙Vig
  
 #### 💙Contributors (47):
 - 💙ArtiePendrag
@@ -169,7 +170,7 @@ Discord Contributor roles are as follows:
 - 💙themeeman
 - 💙ThePenguinCo
 - 💙veggiemanz
-- 📛💙Vig
+- 📛🦖💙Vig
 - 💙voldemort
 - 💙Wi1son
 - 💙0x696c4f
