@@ -9,6 +9,25 @@ _**Secret Hitler is a dramatic game of political intrigue and betrayal set in 19
 >
 > **Suggestions? Bug reports? Contact us in the _#development-contribution_ channel on our Discord server, or open a [GitHub issue](https://github.com/cozuya/secret-hitler/issues).**
 
+#Welcome to Version 1.9.2 and Season 18!!
+
+_**New Features:**__
+-> Pronouns setting - you can now choose to display your pronouns on your profile through your settings - to set yours as ones not available in settings, message a moderator!
+
+-> Improved Blacklist - your blacklist now shows the date you blacklisted someone, as well as letting you save a reason to help you keep your blacklist organized. (A new and improved UI for this is on the way, and coming soon)
+
+**The top 10 players of season 17 are:**
+1- Godxevoir: 2035
+2- pinguREFORMED: 1946
+3- johnscoutman: 1843
+4- 007Bunny: 1819
+5- godhemzelve: 1817
+6- carlgauss: 1813
+7- thenavneet: 1804
+8- alwaysHigh: 1800
+9- scorcha333: 1798
+10- ClownGamer: 1796
+
 **The top 10 players of season 16 are:**
 - Godxevoir: 2001
 - Gamesolver: 1978
