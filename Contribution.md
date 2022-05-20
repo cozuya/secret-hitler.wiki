@@ -152,7 +152,7 @@ Discord Contributor roles are as follows:
 - 🌀💙Kvon
 - 💙LordVader
 - 💙LoveOken
-- 💙MasterYiPony
+- 💙smashMineGame
 - 📛🌀💙moira
 - 💙OuchYouHitMe
 - 💙PeeOnBus
