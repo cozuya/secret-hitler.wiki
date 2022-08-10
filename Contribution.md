@@ -149,7 +149,7 @@ Discord Contributor roles are as follows:
 - 💙JerMej1s
 - 💙JohnCena
 - 💙jules
-- 🌀💙Kvon
+- 💙Kvon
 - 💙LordVader
 - 💙LoveOken
 - 💙smashMineGame
