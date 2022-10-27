@@ -115,14 +115,14 @@ Discord Contributor roles are as follows:
 
 #### Collaborators (6):
 - Anji
-- 🌀💙iounpaladin
+- 💙iounpaladin
 - Max
 - 📛🌀💙moira
 - 💙nth
 - 📛💙Vig
 
 #### Developers (2):
-- 🌀💙iounpaladin
+- 💙iounpaladin
 - 📛💙Vig
  
 #### 💙Contributors (48):
@@ -144,7 +144,7 @@ Discord Contributor roles are as follows:
 - 💙Iconic
 - 💙Idrissa
 - 💙intra
-- 🌀💙iounpaladin
+- 💙iounpaladin
 - 💙jbasari
 - 💙JerMej1s
 - 💙JohnCena
