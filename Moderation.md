@@ -190,9 +190,9 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 #### 🌀Moderators (11):
 - 🌀AhoyMatey
 - 🌀carlgauss
+- 🌀chorkadork 
 - 🌀Evan
 - 🌀godhemzelve
-- 🌀💙iounpaladin
 - 🌀JusNextLib
 - 🌀limemorgana
 - 📛🌀💙moira
@@ -209,7 +209,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 💙cbell
 - 🌀Evan
 - 🌀godhemzelve
-- 🌀💙iounpaladin
+- 💙iounpaladin
 - jdudle3
 - 💙jules
 - KingSwirly
