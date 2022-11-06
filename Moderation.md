@@ -203,6 +203,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀Sorrose
 
 ### 🌟 Staff Hall of Fame 🌟 ###
+- 🌀AhoyMatey
 - Anji
 - benjamin172
 - Bruno
@@ -214,6 +215,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 💙iounpaladin
 - jdudle3
 - 💙jules
+- 🌀JusNextLib
 - KingSwirly
 - 💙Kvon
 - 🌀limemorgana
