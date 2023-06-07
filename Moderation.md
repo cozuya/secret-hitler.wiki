@@ -181,6 +181,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 📛coz 
 - 📛Stine 
 - 📛🌀💙moira
+- 📛🌀godhemzelve
 - 📛💙Vig
 
 ### 🌀 **TOTAL ACTIVE MODERATORS: (12)**  
@@ -192,7 +193,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀AhoyMatey
 - 🌀carlgauss
 - 🌀chorkadork 
-- 🌀godhemzelve
+- 📛🌀godhemzelve
 - 🌀JusNextLib
 - 🌀limemorgana
 - 📛🌀💙moira
@@ -210,7 +211,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - CayCay
 - 💙cbell
 - Evan
-- 🌀godhemzelve
+- 📛🌀godhemzelve
 - 💙iounpaladin
 - jdudle3
 - 💙jules
