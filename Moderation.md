@@ -184,11 +184,11 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 📛🌀godhemzelve
 - 📛💙Vig
 
-### 🌀 **TOTAL ACTIVE MODERATORS: (12)**  
+### 🌀 **TOTAL ACTIVE MODERATORS: (11)**  
 **We only allow (at most) 20 active Moderators.**
 #### 📛🌀💙 Head of the Moderator Team: 
 - 📛🌀💙moira
-#### 🌀Moderators (12):
+#### 🌀Moderators (11):
 - 🌀abcdeFthis
 - 🌀AhoyMatey
 - 🌀carlgauss
@@ -199,7 +199,6 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 📛🌀💙moira
 - 🌀nvassOG
 - 🌀💙SadNixon
-- 🌀skinnyjosh
 - 🌀Sorrose
 
 ### 🌟 Staff Hall of Fame 🌟 ###
@@ -210,6 +209,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀carlgauss
 - CayCay
 - 💙cbell
+- 🌀chorkadork 
 - Evan
 - 📛🌀godhemzelve
 - 💙iounpaladin
@@ -227,6 +227,7 @@ In order to keep the role of Moderator, one must stay active. This involves inve
 - 🌀💙SadNixon
 - Scorcha
 - SilentPlayer
+- 🌀Sorrose
 - 💙TheJustStopO
 - 📛💙Vig
 - ZillinzLib
